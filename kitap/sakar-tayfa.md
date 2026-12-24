@@ -1,6 +1,6 @@
 # SAKAR TAYFA
 
-*Bir babanın oğluna anlattığı masal*
+*Birinci kitap: Bir Bardak Su*
 
 ## İçindekiler
 
@@ -16,141 +16,193 @@
 
 ## 1. Yine mi Sen?
 
-Güvertede sabahın tuzu vardı. Gece boyunca nemi içine çeken tahtalar, rüzgâr her dokunduğunda yaşlı bir dede gibi gıcırdıyordu.
+Bir varmış, bir yokmuş. Deniz çokmuş, kara yokmuş. Balıkların berber, martıların tellal olduğu zamanda, Talih Kuşu adında bir gemi varmış.
+
+Bu geminin yelkeni kırk yamalı, direği kırk düğümlüymüş. Kırk fırtına görmüş, kırkından da sağ çıkmış.
+
+Ama bu gemi bir Doruk görmemişmiş.
 
 DANGIRT!
 
-Kova devrildi. Su, güvertede kendine bir yol aradı, bulamayınca da her yere birden gitti.
+Kova devrildi. Su, güvertede kendine bir yol aradı, bulamayınca her yere birden gitti.
 
-Usta elindeki çekici hemen bırakmadı. Bir an havada tuttu, sanki kızmakla gülmek arasında hangisini seçeceğini o çekiçle tartıyordu.
+Usta tokmağını havada tuttu. Kızsa mı, gülse mi, karar veremedi.
 
 "Yine mi sen?"
 
-Doruk cevap vermedi. Dizlerinin üstüne çökmüş, iki tahtanın arasındaki karanlığa bakıyordu. Orada, bir tırnak ucu kadar bir şey kendi kendine parlıyordu. Oysa güneş daha bulutun arkasındaydı.
+"Baba, ben aslında..." dedi Doruk.
 
-Akman ağın ucunu bağlamayı bitirmeden, başını bile kaldırmadan konuştu:
+"Bırak, boş ver," dedi Akman. Ağını örüyordu, başını bile kaldırmadı. "Çocuk işte."
 
-"Bırak, boş ver."
+Dümendeki Kaya güldü.
 
-Usta'nın çekici yere indi.
+"Usta, oğlun güverteyi bu hafta dördüncü kez yıkıyor. Limana pırıl pırıl varacağız."
 
-Dümenin başındaki Kaya, tek kaşını kaldırdı.
+Doruk cümlesini bitiremedi. Zaten unutmuştu. Dizlerinin üstüne çökmüş, iki tahtanın arasına bakıyordu.
 
-"Usta, oğlun güverteyi yine kendi usulünce yıkıyor. Bu gidişle limana pırıl pırıl varırız."
+Orada, karanlıkta, bir şey parlıyordu.
 
-Doruk parmaklarını tahtaların arasına soktu. Bir şeye değdi. Soğuktu, deniz suyundan bile soğuk. Çekti, çıkmadı. Bir daha çekti, yine çıkmadı. Üçüncüde *tık* diye bir ses geldi ve şey avucuna düştü.
+Parmağını soktu. Çekti, çıkmadı. Bir daha çekti, yine çıkmadı. Üçüncüde...
 
-Küçük, yassı, ortası delik bir taştı. İçinde, şişeye kapatılmış bir ateş böceği gibi bir ışık gidip geliyordu.
+TIK!
 
-"Sakla onu," dedi omzunun üstünden ince bir ses.
+Avucuna yassı bir taş düştü. Ortası delikti. İçinde, şişeye girmiş ateş böceği gibi bir ışık geziniyordu.
 
-Bu İnci'ydi. Onu Doruk'tan başka kimse görmezdi. Yuvarlak bir yüzü, pembe yanakları, kıvırcık saçları vardı. Kanatları bir kelebeğinkinden biraz büyük, bir martınınkinden epey küçüktü.
+"Sakla onu!" dedi ince bir ses.
+
+Bu, İnci'ydi. Yuvarlak yüzlü, pembe yanaklı, kıvırcık saçlı bir periydi. Kanatları vardı ama en çok Doruk'un omzunda yolculuk ederdi. Onu Doruk'tan başka kimse görmezdi.
 
 Doruk taşı cebine attı.
 
-Tam o sırada kıç köşkünün kapısı açıldı.
+⁂
 
-Reis bağırmazdı, bağırmaya ihtiyacı da yoktu. Sesi alçaktı. Ama yelken bezinden, halattan, tahtadan geçip gemideki herkesin kulağına aynı anda varırdı. Kızıl sakalı göğsüne kadar inerdi. Tayfanın inancına göre o sakalın içinde yedi denizin yedi sırrı saklıydı.
+Tam o sırada geminin arkasındaki köşkün kapısı açıldı.
+
+Reis'ti bu. Geminin kaptanı. Kızıl sakalı göğsüne kadar inerdi. Reis hiç bağırmazdı. Alçacık sesle konuşurdu, yine de bütün gemi duyardı. Balıklar bile.
 
 "Bir bardak su," dedi Reis.
 
-Hepsi bu kadardı. Kapı yeniden kapandı.
+Kapı kapandı.
 
-Güvertedeki bütün başlar aynı anda döndü: Kaya'nın başı, Akman'ın başı, direğin tepesindeki Alemdar'ın başı, hatta filikanın gölgesinde uyuklayan Korkut'un başı bile. Hepsi, sanki aralarında anlaşmışlar gibi, Doruk'ta durdu.
+Bütün başlar aynı anda döndü. Usta'nın başı, Kaya'nın başı, Akman'ın başı. Hatta direğin tepesindeki Alemdar'ın başı.
 
-Usta oğlunun omzuna elini koydu.
+Hepsi Doruk'a bakıyordu.
 
-"Bir bardak su, oğlum. Bir bardak. Ambar, mutfak, Reis. Başka hiçbir yere uğramak yok. Tamam mı?"
+"Olmaz," dedi Kaya.
+
+"Olur," dedi Usta. Eğildi, oğlunun gözlerinin içine baktı. "Bir bardak su, oğlum. Mutfaktan alacaksın, Reis'e vereceksin. Otuz adım. Sağa sola bakmak yok."
 
 "Tamam baba."
 
-Ve Doruk yola çıktı.
+"Yukarı aşağı bakmak da yok."
+
+"Tamam baba."
+
+Doruk mutfaktan bir bardak su aldı. Ağzına kadar doldurdu. İki eliyle tuttu. Gözünü bardaktan ayırmadan yürüdü.
+
+Bir adım. İki adım. Üç adım.
+
+Peki bardak?
+
+Bardak dimdik!
 
 ⁂
 
-Gemide bir bardak suyun yolu otuz adımdı. Doruk o sabah bu yolu kırk dakikada, üç kazayla ve bir efsaneyle yürüdü.
+Dördüncü adımda tepesinden bir martı geçti.
 
-İlk kaza grandi direğinin dibinde oldu.
+Gagasında bir şey parladı.
 
-Alemdar, direğin tepesinde rüzgârın yırttığı bir yelken bağını onarıyordu. Doruk aşağıdan geçerken bir martı alçaldı. Gagasında, Doruk'un cebindeki taşa benzeyen bir şey parladı. Doruk martıyı gözleriyle izledi, bu arada ayağıyla da yerdeki halata takıldı. Halatın öbür ucu Alemdar'ın beline bağlıydı.
+Doruk yukarı baktı. Yalnızca bir kerecik. Yalnızca azıcık.
 
-Bir an sonra Alemdar direğin tepesinde baş aşağı sallanıyordu.
+Ayağı yerdeki halata takıldı. Halatın bir ucu yerdeydi. Öbür ucu Alemdar'ın belindeydi. Alemdar da direğin tepesinde yelken bağlıyordu.
 
-"İndirelim seni!" diye seslendi Doruk.
+VIIIIJJJT!
 
-"İnmem," dedi Alemdar. "Bağ bitmedi."
+Alemdar direkten aşağı uçtu. Halat gerildi. Alemdar yere bir karış kala durdu, sonra yaylandı, yine yukarı çıktı. Aşağı. Yukarı. Aşağı. Yukarı.
 
-Ve baş aşağı, yüzü kıpkırmızı, dişlerinin arasında bir ip, bağı bitirdi. Alemdar kafasına bir iş koyduysa, o iş ya biterdi ya da dünya dururdu. O gün de dünya durmadı.
+"İndirelim seni!" diye bağırdı Doruk.
 
-İkinci kaza filikanın yanında oldu.
+"İnmem!" dedi Alemdar, yukarı giderken.
 
-Korkut gölgede yan yatmış, kimsenin dinlemediği bir hikâyeyi kendi kendine anlatıyordu: bin korsanı tek başına nasıl kaçırdığını. Bu hikâyede korsanların sayısı her anlatışta biraz artardı. Doruk ambardan doldurduğu testiyle yanından geçerken İnci kulağına fısıldadı:
+"Neden?"
 
-"Bak, denizde bir şey yüzüyor!"
+"Bağ bitmedi!" dedi Alemdar, aşağı inerken.
 
-Doruk baktı. Testi eğildi. Testideki su Korkut'un yüzüne şıpırdadı.
+Ve baş aşağı sallana sallana, her yukarı çıkışında bir düğüm atarak bağı bitirdi. Alemdar bir işe başladı mı bitirirdi. Dünya ters dönse bitirirdi. O gün dünya sahiden tersti.
 
-"TUFAN!" diye haykırdı Korkut. "Gemi batıyor! Herkes canını kurtarsın!"
-
-Kendi canını kurtarmak için de üç saniyede boş bir turşu fıçısının içine girdi. İçeriden boğuk sesi geliyordu:
-
-"Ben korkmuyorum! Tedbir alıyorum!"
-
-Testide su kalmamıştı. Doruk mutfağa yöneldi.
-
-Üçüncü kaza, en büyüğüydü.
-
-Ocakçı'nın mutfağı geminin karnındaydı. Gemideki en sıcak, en dar ve en güzel kokan yer orasıydı. Kazanlar fokurdar, tavandan sarımsak ve kuru biber dizileri sarkar, raflarda ne olduğunu bir tek Ocakçı'nın bildiği kırk çeşit kavanoz dururdu. Ocakçı o sırada ince bir bıçakla bir havucu gül biçiminde oyuyordu. Kimse bunu istememişti. Ama Ocakçı, bir tabağa çirkin bir havuç koymaktansa denize atlamayı tercih ederdi.
-
-Doruk içeri girdi. Kazandan yükselen buhar tam tepede bir atın biçimini aldı. Kanatlı bir atın.
-
-"Tulpar," dedi İnci, gözleri parlayarak. "Destanlardaki kanatlı at. Sahibini rüzgârdan hızlı taşır."
-
-Doruk buhardan atı okşamak için elini uzattı. Eli buhara değil, kırmızı biber dolu kavanoza değdi. Kavanoz devrildi, biber havalandı ve mutfak bir anda kırmızı bir sisle doldu.
-
-HAPŞU!
-
-HAPŞU!
-
-HAAAPŞUUU!
-
-Gül biçimli havuç, Ocakçı'nın üçüncü hapşırığıyla kazana uçtu.
-
-Ocakçı gözlerini sildi, burnunu sildi, sonra yavaşça Doruk'a döndü. Kızgındı, kızgın olmasına. Ama Doruk'un saçına, kaşlarına, kirpiklerine kadar kırmızıya boyanmış hâlini görünce dudağının ucu titredi.
-
-"Evlat," dedi, "bu merakın bir gün ya bizi batıracak ya da bize bir hazine buldurtacak. Hangisi önce gelir, bilmiyorum."
-
-Sonra bir bardak suyu kendi doldurdu ve Doruk'un eline verdi. Bardağı tutan küçük elleri kendi iri ellerinin arasına aldı ve sıkıca kapattı.
-
-"Gözlerin nereye giderse gitsin, ellerin bardakta kalsın."
+Peki bardak? Bardak yan yattı. Suyun yarısı havaya uçtu.
 
 ⁂
 
-Doruk mutfaktan çıktığında güvertede bir kurul toplanmıştı.
+Havaya uçan su, kocaman bir kavis çizdi ve Korkut'un suratına indi.
 
-Usta'nın tezgâhının başında hepsi oradaydı: fıçıdan yeni çıkmış, üstü başı turşu kokan Korkut; hâlâ başı dönen Alemdar; kollarını kavuşturmuş Kaya ve hiçbir şey söylemeyen Akman.
+ŞLAP!
 
-"Bu çocukta nazar var," dedi Korkut, işaret parmağını havaya kaldırarak. "Ya da cin. Belki ikisi birden. Bunun tek bir çaresi var: hoca."
+Korkut gölgede uyuyordu. Rüyasında bin korsanla dövüşüyor, bini de kaçıyordu. Birden gözünü açtı. Yüzü ıslaktı.
 
-Kaya güldü. "Hangi hoca?"
+"BATIYORUZ!"
 
-"Bizim hoca! Kırk yolda kırk kitap bitirip kırk köyün suyunda pişen çorbayı içmiş hoca! Bir okudu mu, bir üfledi mi..."
+Fırladı. Gördüğü ilk fıçıya atladı. Kapağını da üstüne çekti.
 
-"Okusun bakalım," dedi Kaya. "Belki seni de okur, fıçıya girmekten kurtulursun."
+Fıçıda turşu vardı.
 
-Usta bir şey demedi. Oğluna baktı, sonra oğlunun elindeki bardağa. Bardak doluydu. Doruk'un gözleri ise yine bir yerlere dalmıştı: denize, ufka, belki de bir tek kendisinin gördüğü bir şeye.
+"Korkut Amca," dedi Doruk, fıçıya tıklatarak. "Batmıyoruz. Ben aslında..."
 
-Akman da bir yere bakıyordu: Doruk'un cebine. Kumaşın arasından belli belirsiz bir ışık gidip geliyordu.
+"Ben korkmuyorum!" dedi fıçı. "Tedbir alıyorum!"
 
-Akman bir şey söylemedi. Akman hiçbir zaman ilk konuşan olmazdı.
+Sonra kapak azıcık aralandı. İçeriden bir el çıktı. Elde bir salatalık vardı.
+
+"Turşu da güzelmiş," dedi fıçı.
 
 ⁂
 
-Kıç köşkünde Reis, masasının başında suyunu bekliyordu.
+Doruk mutfağa geri döndü. Bardağı yeniden doldurması gerekiyordu.
 
-Beklerken yeleğinin cebinden küçük bir şey çıkardı ve avucunda tuttu. Yassıydı, ortası delikti. İçinde bir ışık gidip geliyordu.
+Ocakçı o sırada bir havucu gül biçiminde oyuyordu. Dilini dudağının kenarına sıkıştırmıştı, nefes bile almıyordu. Bir çorba güzel kokmalı, bir havuç güzel durmalıydı. Ocakçı böyle bir adamdı.
 
-Reis bir süre ona baktı. Sonra kızıl sakalını sıvazladı, taşı cebine geri koydu ve sanki hiçbir şey olmamış gibi haritasına döndü.
+"Dokunma," dedi, arkasına bakmadan.
+
+"Dokunmam."
+
+Doruk dokunmadı. Ama kazandan buhar yükseliyordu. Buhar tavana varınca kıvrıldı, kabardı ve bir ata benzedi. Kanatlı bir ata!
+
+"Tulpar!" diye fısıldadı İnci. "Destanlardaki kanatlı at! Rüzgârdan hızlı koşar!"
+
+Doruk elini uzattı. Azıcık. Okşayacaktı, o kadar.
+
+Buhar okşanmaz. Doruk'un eli atın içinden geçti ve rafa çarptı. Rafta bir kavanoz vardı. Kavanozda kırmızı biber.
+
+PAT!
+
+Mutfak kıpkırmızı bir bulutla doldu.
+
+"Ha..." dedi Ocakçı.
+
+"Haa..." dedi Doruk.
+
+"HAAAPŞUUU!"
+
+Havuçtan gül, Ocakçı'nın elinden fırladı, kapıdan çıktı, merdiveni aştı, güverteyi geçti ve fıçıdan başını yeni çıkarmış olan Korkut'un tam ağzına girdi.
+
+Hart.
+
+"Havuç da güzelmiş," dedi Korkut.
+
+Bulut dağıldı. Ocakçı kıpkırmızıydı. Doruk da kıpkırmızıydı; saçı, kaşı, kirpiği, her yeri. Yalnız gözleri görünüyordu.
+
+Ocakçı bağırmak için ağzını açtı. Doruk'a baktı. Bıyığı titredi. Sonra gülmemek için kepçeyi ısırdı.
+
+"Evlat," dedi en sonunda. "Bu merak bir gün ya bizi batıracak ya bize hazine buldurtacak."
+
+Bardağı kendi eliyle doldurdu. Doruk'un iki elini bardağın çevresine sardı, üstünden de kendi kocaman elleriyle bastırdı.
+
+"Gözün nereye giderse gitsin," dedi. "Elin bardakta kalsın."
+
+⁂
+
+Doruk güverteye çıktı. Bardak ağzına kadar dolu, Doruk tepeden tırnağa kırmızıydı.
+
+Karşısında üç kişi duruyordu. Alemdar'ın başı hâlâ dönüyordu. Korkut turşu kokuyordu. Kaya da kollarını kavuşturmuş, seyrediyordu.
+
+"Bu çocuk kıpkırmızı!" dedi Korkut ve bir adım geri kaçtı. "Buna nazar değmiş! Ya da cin çarpmış! Ya da ikisi birden!"
+
+"Ben aslında..." dedi Doruk.
+
+"Bunu hocaya götürelim! Bizim hocaya! Kırk yolda kırk kitap bitirmiş, kırk köyün suyunda pişen çorbayı içmiş hocaya!"
+
+Ve Doruk'u, bardağıyla birlikte, kolundan tuttukları gibi götürdüler.
+
+⁂
+
+Reis köşkünde oturmuş, suyunu bekliyordu.
+
+Beklerken yeleğinin cebinden küçük bir şey çıkardı. Yassı bir taştı. Ortası delikti. İçinde bir ışık geziniyordu.
+
+Tıpkı Doruk'unki gibi.
+
+Işık o sabah her zamankinden parlaktı. Reis taşa baktı. Kapıya baktı. Yine taşa baktı.
+
+"Hm," dedi Reis.
 
 Su hâlâ gelmemişti.
 
@@ -164,7 +216,7 @@ Korkut bir kolundan tuttu, Alemdar öbür kolundan. Doruk'un ayakları yerden ke
 
 "Hocaya!" dedi Korkut.
 
-"Ama su..." dedi Doruk.
+"Ama ben aslında..." dedi Doruk.
 
 Kimse dinlemedi. Merdivenlerden indiler. Pat pat pat! Bir köşeden döndüler. Korkut kafasını kirişe vurdu. GÜM!
 
@@ -176,7 +228,7 @@ Hoca, geminin en dibinde otururdu. Kırk yolda kırk kitap bitirmiş, kırk köy
 
 Önünde üç mum yanıyordu. Yanında bakır bir tas duruyordu.
 
-Hoca, Doruk'a baktı. Sonra Doruk'un saçına baktı. Saçı hâlâ kıpkırmızıydı. Ocakçı'nın biberi sabahtan beri oradaydı.
+Hoca, Doruk'a baktı. Sonra Doruk'un saçına baktı. Saçı kıpkırmızıydı. Ocakçı'nın biberi olduğu gibi duruyordu.
 
 "Hımm," dedi Hoca. "Kızıl saç. Kötü. Çok kötü. Bunda cin var."
 
@@ -234,7 +286,7 @@ Peki bardak? Bardak dimdik! Bir damla bile dökülmedi.
 
 Yine kollarından tuttular. Yine ayakları yerden kesildi.
 
-"Ama su..." dedi Doruk.
+"Ama ben aslında..." dedi Doruk.
 
 Yine kimse dinlemedi.
 
@@ -248,7 +300,9 @@ Doruk'un ayağı fırladı ve Korkut'un dizine geldi.
 
 "Ah!" dedi Korkut.
 
-"Refleksler sağlam," dedi Hekim.
+"Bacak sağlam," dedi Hekim.
+
+"Benimki değil," dedi Korkut.
 
 Tam o sırada İnci, Doruk'un kulağına fısıldadı:
 
@@ -304,9 +358,17 @@ Ama bomboştu.
 
 Doruk koridorda tek başına kaldı. Elindeki boş bardağa baktı.
 
-Sabahtan beri bir bardak su taşıyordu. Bir direk, bir fıçı, bir mutfak, bir hoca ve bir hekim görmüştü. Reis ise hâlâ suyunu bekliyordu.
+"Kimse beni dinlemiyor," dedi.
 
-"Ambar," dedi İnci. "Ambarda testiler var."
+"Ben dinliyorum," dedi İnci.
+
+"Sen sayılmazsın. Seni kimse görmüyor."
+
+"Demek ki ikimizin de derdi aynı," dedi İnci.
+
+Doruk buna azıcık güldü. Sonra burnunu çekti, sırtını dikleştirdi. Reis hâlâ suyunu bekliyordu.
+
+"Ambar!" dedi İnci. "Ambarda testiler var!"
 
 Ambar karanlıktı. Duvarın dibinde yan yana on testi duruyordu. Hepsi aynı boydaydı. Hepsi aynı renkteydi.
 
@@ -322,7 +384,9 @@ Hangisini dersiniz?
 
 ## 3. Zeytin Tadında
 
-Doruk testiyi kucakladı. Ağırdı. İçinde bir şey çalkalandı.
+Hangisini aldığını sen biliyorsun. Doruk bilmiyordu.
+
+Testiyi kucakladı. Ağırdı. İçinde bir şey çalkalandı.
 
 Lık... lık...
 
@@ -356,7 +420,7 @@ Reis masasına eğilmiş, bir haritaya bakıyordu. Kızıl sakalı haritanın ü
 
 "Suyunuz, Reis'im."
 
-Reis başını kaldırdı. Doruk'a baktı. Doruk'un kıpkırmızı saçına baktı. Sonra testiye baktı.
+Reis başını kaldırdı. Doruk'a baktı. Doruk'un kırmızı kaşlarına baktı. Sonra testiye baktı.
 
 Hiçbir şey sormadı. Testiyi aldı, tıpasını çıkardı ve kafasına dikti.
 
@@ -364,7 +428,7 @@ Lık. Lık. Lık.
 
 Durdu.
 
-Gözleri yavaş yavaş büyüdü. Yanakları yavaş yavaş şişti. Hoca'nınkinden de büyük, davuldan da büyük. Kızıl sakalının uçlarından altın renkli damlalar süzülmeye başladı.
+Gözleri yavaş yavaş büyüdü. Yanakları yavaş yavaş şişti. Hoca'nınkinden de çok, davuldan da çok. Kızıl sakalının uçlarından altın renkli damlalar süzülmeye başladı.
 
 Doruk yutkundu. İnci, Doruk'un kulağının arkasına saklandı.
 
@@ -452,9 +516,17 @@ Reis, Doruk'a baktı. Kızgın değildi. Doruk onu ilk defa böyle görüyordu: 
 
 "Kimse aşağı bakmadı ki."
 
+Doruk biraz durdu. Sonra ekledi:
+
+"Söyleyecektim. Ama kimse..."
+
+Cümlesini bitirmedi. Alışmıştı.
+
 Reis bir süre sustu. Sonra kızıl sakalının arasında bir şey kıpırdadı. Doruk önce bunun bir yağ damlası olduğunu sandı. Değildi. Reis gülümsüyordu.
 
-"Babana söyle," dedi Reis. "Yarın şafakta ikiniz de buraya gelin."
+Reis yapışık taşları Doruk'un avucuna koydu ve parmaklarını üstüne kapattı.
+
+"Sen buldun," dedi. "Sende kalsın. Yarın şafakta babanla buraya gel."
 
 Sonra Doruk'un eline bir bardak verdi.
 
@@ -494,7 +566,7 @@ Yatağının yanındaki küçük yuvarlak pencereden denize baktı. Deniz kapkar
 
 Bir ışık. Sonra bir tane daha. Sonra yüzlercesi. Sıra sıra, pencere pencere.
 
-Cebindeki taş da onlarla birlikte yandı ve söndü. Yandı ve söndü.
+Yastığının altındaki taşlar da onlarla birlikte yandı ve söndü. Yandı ve söndü.
 
 İnci, Doruk'un omzuna kondu. Sesi çok küçüktü:
 
@@ -538,21 +610,25 @@ Kaya öyle bir güldü ki duvara yaslanmak zorunda kaldı. Reis'in tek kaşı bi
 
 ⁂
 
-Reis balık derisi haritayı masaya serdi. İki taşı ortasına koydu. Taşlar birbirine yapışmıştı, ikisi tek bir ışıkla yanıyordu.
+Reis balık derisi haritayı masaya serdi. Doruk taşları haritanın ortasına koydu. İkisi hâlâ birbirine yapışıktı, tek bir ışıkla yanıyorlardı.
 
 Sonra anlattı. Reis az konuşurdu. Ama o sabah çok konuştu.
 
-Eski Türkler yada taşı denen bir taşa inanırmış. Yadacı denen bilgeler o taşı avuçlarına alır; rüzgâra, yağmura, kara seslenirlermiş. Gökten yağmur isterler, yağmur yağarmış. Rüzgâra "dur" derler, rüzgâr dururmuş.
+Çok eskiden, atalarımız at sırtında gezerken, yada taşı diye bir taş varmış. Onu herkes kullanamazmış. Yalnızca yadacılar bilirmiş dilini. Yadacı taşı avucuna alır, "Yağ!" dermiş, yağmur yağarmış. "Dur!" dermiş, rüzgâr dururmuş.
 
-Bu denizin dibinde de bir zamanlar bir şehir varmış. Adı Yadakent'miş. Yadakent'in yadacılarının üç taşı varmış. Taşların ortası delikmiş ki su içinden geçsin, taş ıslık gibi ötsün. Üç taş bir arada ötünce deniz uslu bir kedi gibi yatar, bu sulardan geçen her gemi selametle yoluna gidermiş.
+"Çorbayı da ısıtır mıymış?" diye sordu Doruk.
 
-Sonra bir gece büyük bir fırtına kopmuş. Taşlar dağılmış. Yadakent uykuya dalmış, ışıkları birer birer sönmüş. O günden beri bu sular huysuzmuş.
+"Hm," dedi Reis. Bunu kırk yılda hiç düşünmemişti.
+
+Bu denizin dibinde de bir zamanlar bir şehir varmış. Adı Yadakent'miş. Yadakent'in yadacılarının üç taşı varmış. Üçünün de ortası delikmiş. Su o deliklerden geçince taşlar ıslık çalarmış. Üçü bir arada ıslık çalınca deniz uslu bir kedi gibi yatarmış.
+
+Sonra bir gece büyük bir fırtına kopmuş. Taşlar dağılmış. Yadakent uykuya dalmış, ışıkları birer birer sönmüş. Deniz de o günden beri huysuzmuş. Uykusunu alamamış çocuk gibi.
 
 "Dedemin dedesi," dedi Reis, "birinci taşı balık ağında buldu. Ben de kırk yıldır öbürlerini arıyorum. Kırk yıl. Kırk deniz. Kırk liman."
 
-Avucunu açtı. Doruk'a baktı.
+Doruk'a baktı.
 
-"Ve ikincisi, bütün o kırk yıl boyunca kendi gemimin güvertesindeymiş."
+"İkincisi ise kendi gemimdeymiş. Ayağımın altında."
 
 Usta öne eğildi. Gözlerini kıstı.
 
@@ -560,9 +636,9 @@ Usta öne eğildi. Gözlerini kıstı.
 
 Kaya ıslık çaldı.
 
-"Demek taş bin yıldır o tahtanın içindeymiş. Biz de üstünde bin kere yürüdük."
+"Demek taş o tahtanın arasına sıkışıp gelmiş. Biz de bir yıldır üstünde yürüyoruz."
 
-"Bin kere yürüdünüz," diye fısıldadı İnci, Doruk'un kulağına. "Ama bir kere bile aşağı bakmadınız."
+"Yürüdünüz de," diye fısıldadı İnci, Doruk'un kulağına, "hiç aşağı baktınız mı?"
 
 ⁂
 
@@ -588,7 +664,9 @@ Reis bardağa baktı. Bir yudum aldı.
 
 "Hm," dedi. "Şekeri az."
 
-Paşa'nın üstüne yalnızca birkaç damla sıçradı. Ama bu, Paşa'nın kırk yılda gördüğü en büyük felaketti. Bütün tüylerini kabarttı ve bir hafta boyunca Doruk'la konuşmadı.
+Paşa'nın üstüne yalnızca birkaç damla sıçradı. Ama bu, Paşa'nın kırk yılda gördüğü en büyük felaketti. Bütün tüylerini kabarttı.
+
+"Şekeri az!" dedi. "Şekeri az!"
 
 ⁂
 
@@ -606,7 +684,7 @@ Reis, Doruk'a baktı. Sonra kapının dışında bekleyen tayfasını düşünd�
 
 O sabah gemi rotasını güneye çevirdi.
 
-Güvertede kimse konuşmuyordu. Yalnızca direğin tepesinde bir martı çığlık attı. Gagasında küçük bir şey parlıyordu.
+Güvertede kimse konuşmuyordu. Direğin tepesinde bir martı oturuyordu. Gagasında küçük bir şey parlıyordu.
 
 Ama o sırada herkes güneye bakıyordu.
 
@@ -618,15 +696,15 @@ Doruk bile.
 
 Üç gün boyunca deniz uslu durdu. Dördüncü gün huysuzlandı.
 
-Önce rüzgâr döndü. Sonra gökyüzü kurşun rengine büründü. Sonra ufukta yedi kara kaya belirdi. Yan yana, omuz omuza durmuşlardı. Yedi kardeş gibi. Yedi kardeş, yedisi de inatçı.
+Önce rüzgâr döndü. Sonra gökyüzü karardı. Sonra ufukta yedi kara kaya belirdi. Omuz omuza durmuşlardı. Yedi kardeş, yedisi de inatçı.
 
-Kaya üç gecedir uyumamıştı. Haritaları, gelgit çizelgelerini, rüzgâr defterlerini didik didik etmiş, kusursuz bir plan yapmıştı. Tam öğle vakti, sular en yüksekken, ikinci ile üçüncü kardeşin arasından geçeceklerdi.
+Kaya üç gecedir uyumamıştı. Kırk sayfalık bir plan yapmıştı. Nereden döneceklerini, kaç nefeste döneceklerini, dönerken kimin nereye tutunacağını bile yazmıştı.
 
-Plan kâğıt üstünde mükemmeldi.
+Plan mükemmeldi.
 
 Sonra sis çöktü.
 
-Öyle bir sis ki Kaya kendi burnunu göremiyordu. Haritayı yüzüne yapıştırdı, yine göremedi.
+Öyle bir sis ki Kaya kendi burnunu göremiyordu. Planı yüzüne yapıştırdı, yine göremedi.
 
 "Plan mükemmeldi," dedi Kaya. "Ama deniz okumamış."
 
@@ -664,7 +742,7 @@ Martı takkeyle kaldı. Takke de martıyla.
 
 Yukarıda bir yelken bağı koptu. Yelken bir bayrak gibi şaklamaya başladı. Böyle giderse direği kıracaktı.
 
-Alemdar hiçbir şey söylemedi. Dişlerinin arasına bir ip aldı ve tırmandı. Rüzgâr onu bir yana savurdu, bir yana. Bir ara direğe tek eliyle tutunuyordu.
+Alemdar hiçbir şey söylemedi. Dişlerinin arasına bir ip aldı ve tırmandı. Rüzgâr onu bir sağa savurdu, bir sola. Bir ara direğe tek eliyle tutunuyordu.
 
 "İn aşağı!" diye bağırdı Usta.
 
@@ -684,19 +762,27 @@ Suyun altında, çok derinde, belli belirsiz ışıklar vardı. Tek tek değil, 
 
 Cebindeki taşlar ısındı.
 
-"Işıklar!" diye bağırdı Doruk. "Işıkları takip edin! Altta bir yol var!"
+"Işık var!" diye bağırdı Doruk. "Aşağıda bir yol var!"
 
-Kimse dinlemedi. Ne de olsa Doruk her zaman bir şey görürdü.
+Kimse dönmedi. Ne de olsa Doruk her zaman bir şey görürdü.
 
-Yalnız Kaya döndü. Doruk'a baktı. Sonra elindeki işe yaramaz haritaya baktı.
+"Ben aslında..." dedi Doruk. Sesi rüzgârda kayboldu.
+
+Durdu. Derin bir nefes aldı. Ve ömründe ilk defa, avazı çıktığı kadar bağırdı:
+
+"BENİ DİNLEYİN!"
+
+Kazanlar bile durdu.
+
+Kaya döndü. Doruk'a baktı. Sonra elindeki kırk sayfalık plana baktı.
 
 Kaya'nın aklı ona "Suyun altındaki ışığa güvenilmez," diyordu. Ama Kaya bir şeyi daha biliyordu. Bu çocuk, gemide kimsenin bakmadığı yere bakan tek kişiydi. Ve şimdiye kadar baktığı her yerden bir şey çıkmıştı.
 
-Kaya haritasını katlayıp cebine koydu.
+Kaya kırk sayfanın kırkını da rüzgâra bıraktı. Dümene yapıştı.
 
-"Dümen!" diye gürledi. "Çocuğun dediğini yapın!"
+"Dinliyorum," dedi. "Söyle, ne tarafa?"
 
-Doruk küpeşteden sarktı ve işaret etti: "Biraz sola! Şimdi düz! Sağa, sağa!"
+Doruk küpeşteden sarktı ve yolu gösterdi: "Biraz sola! Şimdi düz! Sağa, sağa!"
 
 Gemi ışıkları takip etti. Sağdan kara bir kaya geçti. O kadar yakındı ki Akman elini uzatsa dokunurdu. Soldan bir tane daha.
 
@@ -810,7 +896,13 @@ Cümlesini bitirmedi. Kollarını sıvadı. Usta kazana halat ve ağırlık bağ
 
 ⁂
 
-Kazana üç kişi sığıyordu: Reis, Doruk ve Akman.
+Kazana üç kişi sığıyordu: Reis, Akman ve Doruk.
+
+Usta, Doruk'un beline bir halat bağladı. Düğümü çekti. Bir daha çekti. Sonra bir düğüm daha attı.
+
+"Baba," dedi Doruk, "bu yedinci düğüm."
+
+"Biliyorum," dedi Usta. Ve sekizinciyi attı.
 
 "Ben de gelirim!" dedi Korkut. Sonra biraz düşündü. "Ama biri de yukarıda tedbir almalı."
 
@@ -830,11 +922,11 @@ Aşağısı önce yeşildi. Sonra mavi oldu. Sonra lacivert.
 
 Doruk, Hekim'in iskeletinden beri el sallamak konusunda biraz çekingendi. Ama ahtapota dayanamadı, el salladı. Bu sefer hiçbir şey kopmadı.
 
-Sonra kazan kuma oturdu.
+Sonra kazan durdu. Dibe bir karış kalmıştı.
 
-Kocaman bir kapının basamağına inmişlerdi.
+Tam önlerinde kocaman bir kapı vardı.
 
-Kapı taştandı. Üstü midye kabuklarıyla, mercanlarla süslenmişti. Tam ortasında üç yuvarlak oyuk vardı. Üçgen biçiminde dizilmişlerdi. Her biri tam bir avuç büyüklüğündeydi.
+Kapı taştandı. Üstünü midyeler, mercanlar kaplamıştı. Alt kenarında yan yana üç yuvarlak oyuk vardı. Her biri tam bir taş büyüklüğündeydi.
 
 Kapının arkasında Yadakent uyuyordu. Kubbeleri yosun tutmuştu. Pencerelerinin çoğu karanlıktı.
 
@@ -882,11 +974,19 @@ Ama üçüncü oyuk boştu. Kapı açılmadı. Biraz bekledi, sanki üçüncü t
 
 Reis gözlerini kapadı. Kırk yıl. Kırk deniz. Kırk liman. Ve bir taş eksik.
 
+Doruk ne diyeceğini bilemedi. O yüzden bir şey demedi. Elini uzattı, Reis'in kocaman elini tuttu.
+
+Reis şaşırdı. Ama elini çekmedi.
+
 Doruk boş oyuğa baktı. Uzun uzun.
 
-"Bunu bir yerde görmüştük," diye fısıldadı İnci cepten.
+"Ben aslında..." dedi yavaşça. "Ben aslında bunun bir tanesini daha görmüştüm."
 
-Doruk biliyordu. Bir taş görmüştü. Ama avuçta değil. Cepte değil. Havada. Hep havada. Daha ilk gün, direğin dibinde, kafasını kaldırıp baktığında...
+Reis döndü. Akman döndü. Orfoz bile geri döndü.
+
+Nerede görmüştü? Avuçta değil. Cepte değil. Havada. Daha ilk gün, elinde bardakla yürürken, başını kaldırıp yukarı baktığında...
+
+Sen de görmüştün. Hatırladın mı?
 
 Doruk'un gözleri kocaman açıldı.
 
@@ -904,7 +1004,7 @@ O martıyı herkes tanıyordu.
 
 İlk günden beri gemiyi takip ediyordu. Direğe konar, ekmek kırıntısı çalar, Korkut'un kafasına ara sıra beyaz bir hediye bırakırdı. Şimdi bir de Hoca'nın takkesini giyiyordu.
 
-Gagasında da bir taş vardı. Ortası delik, içinde bir ışık gidip gelen bir taş.
+Bir de gagasında bir taş vardı. Ortası delik, içinde ışık gezinen bir taş.
 
 Herkes o martıyı görmüştü. Ama kimse gagasına bakmamıştı.
 
@@ -938,7 +1038,7 @@ Sonra Ocakçı mutfaktan çıktı. Elinde gümüş bir tabak vardı. Tabakta gü
 
 "Hiçbir martı buna dayanamaz," dedi.
 
-Martı indi. Balığı yedi. Kılçığını bıraktı. Taşı bırakmadı. Ve tek bir teşekkür etmeden uçup gitti.
+Martı indi. Taşı sol ayağının altına koydu. Balığı yedi. Kılçığını tabağın kenarına düzgünce bıraktı. Taşı yeniden gagasına aldı ve teşekkür bile etmeden uçup gitti.
 
 Ocakçı boş tabağa baktı. Kızgın değildi. Kırgındı.
 
@@ -958,7 +1058,7 @@ Reis ağın içinde, kızıl sakalı deliklerden sarkmış, bir süre durdu.
 
 "Hm," dedi.
 
-Paşa da tüneğinden onayladı: "Hm!"
+"Zeytin tadında!" diye bağırdı Paşa, köşkün penceresinden.
 
 ⁂
 
@@ -972,7 +1072,7 @@ Kimse onu dinlemedi.
 
 Öbürü Doruk'tu.
 
-Doruk sabahtan beri koşmaktan yorulmuştu. Ocakçı ona bir bardak su vermişti. Güvertenin ortasına oturmuş, bardağı dizlerinin arasına almış, denize bakıyordu.
+Doruk güvertenin ortasında, elinde bir bardak suyla oturuyordu. Suyu Reis'e götürecekti. Reis'in ağdan çıkmasını bekliyordu. Beklerken de denize dalıp gitmişti.
 
 Aslında denize değil, denizin altına bakıyordu. Yadakent'in sönmüş pencerelerini düşünüyordu. O pencerelerin arkasında kimler vardı? Uyuyorlar mıydı? Rüya görüyorlar mıydı? Rüyalarında bir gemi görüyorlar mıydı?
 
@@ -1026,7 +1126,7 @@ Yadakent'in pencereleri yandı. Bir değil, on değil, bin değil. Hepsi.
 
 Sonra kapı açıldı.
 
-İçeriden biri çıktı. Sudan yapılmış gibiydi. Saçları deniz otu gibi dalgalanıyor, gözleri iki inci tanesi gibi parlıyordu. Eski Türkler, her suyun bir koruyucusu olduğuna inanır, ona su iyesi derlerdi. Doruk ilk defa birini görüyordu.
+İçeriden biri çıktı. Sudan yapılmış gibiydi. Saçları deniz otu gibi dalgalanıyor, gözleri iki inci tanesi gibi parlıyordu. "Su iyesi," diye fısıldadı Reis. "Her suyun bir koruyucusu vardır. Dedem anlatırdı."
 
 Su iyesi kazana yaklaştı. Şişe dibinden içeri baktı. Reis'e baktı ve başını eğdi. Akman'a baktı ve başını eğdi.
 
@@ -1056,9 +1156,35 @@ Reis, Doruk'u yanına çağırdı.
 
 Bir an sustu.
 
-"Bir gemiye en çok böyle bir göz lazım. Bugünden sonra Doruk, bu geminin gözcüsüdür."
+"Bugünden sonra Doruk, bu geminin gözcüsüdür."
 
-Kimse ne diyeceğini bilemedi. Sonra Korkut alkışladı. Sonra Alemdar. Sonra herkes.
+Korkut alkışladı. Sonra Alemdar. Sonra herkes.
+
+Reis elini kaldırdı. Güverte sustu.
+
+"Bir şey daha var," dedi. "Bu çocuk günlerdir bir cümleye başlıyor. Kimse bitirmesine izin vermedi."
+
+Eğildi. Kızıl sakalı neredeyse yere değdi.
+
+"Sen aslında ne diyecektin?"
+
+Bütün gemi sustu. Rüzgâr sustu. Yelkenler sustu. Herkes Doruk'a bakıyordu ve bu sefer herkes dinliyordu.
+
+Doruk yutkundu.
+
+"Ben aslında..." dedi.
+
+Bekledi. Kimse sözünü kesmedi.
+
+"Ben aslında size bir bardak su getirecektim."
+
+Bir an kimseden çıt çıkmadı.
+
+Sonra bir ses duyuldu. Daha önce bu gemide hiç duyulmamış bir ses. Önce kapı gıcırtısı sandılar. Sonra gök gürültüsü sandılar.
+
+Reis gülüyordu.
+
+Öyle güldü ki sakalından bir zeytin çekirdeği düştü.
 
 Usta alkışlamadı. Usta oğluna sarıldı. O kadar sıkı sarıldı ki Doruk'un ayakları yerden kesildi. Bu sefer kimse onu kolundan tutup bir yere götürmüyordu.
 
@@ -1068,9 +1194,9 @@ Mutfakta o gün biber yoktu.
 
 ⁂
 
-Reis yerine döndü. Kızıl sakalını sıvazladı, kısalan ucunu bir kez daha inceledi.
+Reis gözünün yaşını sildi. Sakalını sıvazladı.
 
-"Şimdi," dedi. "Bir bardak su."
+"Eh," dedi. "Getir o zaman."
 
 Bütün başlar aynı anda döndü. Kaya'nın başı, Akman'ın başı, Korkut'un, Alemdar'ın, Ocakçı'nın başı. Hepsi Doruk'ta durdu.
 

@@ -1,18 +1,14 @@
 # 7. Martı, Taş ve Bir Bardak Su
 
-Durum: **ilk taslak**
-
----
-
 O martıyı herkes tanıyordu.
 
 İlk günden beri gemiyi takip ediyordu. Direğe konar, ekmek kırıntısı çalar, Korkut'un kafasına ara sıra beyaz bir hediye bırakırdı. Şimdi bir de Hoca'nın takkesini giyiyordu.
 
-Gagasında da bir taş vardı. Ortası delik, içinde bir ışık gidip gelen bir taş.
+Bir de gagasında bir taş vardı. Ortası delik, içinde ışık gezinen bir taş.
 
 Herkes o martıyı görmüştü. Ama kimse gagasına bakmamıştı.
 
----
+⁂
 
 "Yakalayın şu martıyı," dedi Reis.
 
@@ -42,7 +38,7 @@ Sonra Ocakçı mutfaktan çıktı. Elinde gümüş bir tabak vardı. Tabakta gü
 
 "Hiçbir martı buna dayanamaz," dedi.
 
-Martı indi. Balığı yedi. Kılçığını bıraktı. Taşı bırakmadı. Ve tek bir teşekkür etmeden uçup gitti.
+Martı indi. Taşı sol ayağının altına koydu. Balığı yedi. Kılçığını tabağın kenarına düzgünce bıraktı. Taşı yeniden gagasına aldı ve teşekkür bile etmeden uçup gitti.
 
 Ocakçı boş tabağa baktı. Kızgın değildi. Kırgındı.
 
@@ -62,9 +58,9 @@ Reis ağın içinde, kızıl sakalı deliklerden sarkmış, bir süre durdu.
 
 "Hm," dedi.
 
-Paşa da tüneğinden onayladı: "Hm!"
+"Zeytin tadında!" diye bağırdı Paşa, köşkün penceresinden.
 
----
+⁂
 
 Yalnız iki kişi koşmuyordu.
 
@@ -76,7 +72,7 @@ Kimse onu dinlemedi.
 
 Öbürü Doruk'tu.
 
-Doruk sabahtan beri koşmaktan yorulmuştu. Ocakçı ona bir bardak su vermişti. Güvertenin ortasına oturmuş, bardağı dizlerinin arasına almış, denize bakıyordu.
+Doruk güvertenin ortasında, elinde bir bardak suyla oturuyordu. Suyu Reis'e götürecekti. Reis'in ağdan çıkmasını bekliyordu. Beklerken de denize dalıp gitmişti.
 
 Aslında denize değil, denizin altına bakıyordu. Yadakent'in sönmüş pencerelerini düşünüyordu. O pencerelerin arkasında kimler vardı? Uyuyorlar mıydı? Rüya görüyorlar mıydı? Rüyalarında bir gemi görüyorlar mıydı?
 
@@ -114,7 +110,7 @@ Akman küpeşteden doğruldu.
 
 "Ben demiştim," dedi. "Av beklenir."
 
----
+⁂
 
 O öğleden sonra Koca Kazan bir kez daha suya indi.
 
@@ -130,7 +126,7 @@ Yadakent'in pencereleri yandı. Bir değil, on değil, bin değil. Hepsi.
 
 Sonra kapı açıldı.
 
-İçeriden biri çıktı. Sudan yapılmış gibiydi. Saçları deniz otu gibi dalgalanıyor, gözleri iki inci tanesi gibi parlıyordu. Eski Türkler, her suyun bir koruyucusu olduğuna inanır, ona su iyesi derlerdi. Doruk ilk defa birini görüyordu.
+İçeriden biri çıktı. Sudan yapılmış gibiydi. Saçları deniz otu gibi dalgalanıyor, gözleri iki inci tanesi gibi parlıyordu. "Su iyesi," diye fısıldadı Reis. "Her suyun bir koruyucusu vardır. Dedem anlatırdı."
 
 Su iyesi kazana yaklaştı. Şişe dibinden içeri baktı. Reis'e baktı ve başını eğdi. Akman'a baktı ve başını eğdi.
 
@@ -144,13 +140,13 @@ Ve İnci'ye de gülümsedi.
 
 İnci'nin yanakları her zamankinden de pembe oldu.
 
----
+⁂
 
 Yukarıda tayfa küpeşteye dizilmiş bekliyordu. Birden deniz ışıklandı. Geminin altı bir yıldız halısı gibi parıldadı. Uzakta, Yedi Kardeş'in üstündeki kara bulutlar dağıldı. Güneş yedi kardeşin yedisini birden ısıttı.
 
 Deniz uslu bir kedi gibi yattı.
 
----
+⁂
 
 Akşam Reis bütün tayfayı güverteye topladı. Usta oradaydı, Kaya, Akman, Korkut, Alemdar, Ocakçı. Hoca vardı, takkesiz. Hekim vardı, ağsız. Paşa da Reis'in omzundaydı.
 
@@ -160,9 +156,35 @@ Reis, Doruk'u yanına çağırdı.
 
 Bir an sustu.
 
-"Bir gemiye en çok böyle bir göz lazım. Bugünden sonra Doruk, bu geminin gözcüsüdür."
+"Bugünden sonra Doruk, bu geminin gözcüsüdür."
 
-Kimse ne diyeceğini bilemedi. Sonra Korkut alkışladı. Sonra Alemdar. Sonra herkes.
+Korkut alkışladı. Sonra Alemdar. Sonra herkes.
+
+Reis elini kaldırdı. Güverte sustu.
+
+"Bir şey daha var," dedi. "Bu çocuk günlerdir bir cümleye başlıyor. Kimse bitirmesine izin vermedi."
+
+Eğildi. Kızıl sakalı neredeyse yere değdi.
+
+"Sen aslında ne diyecektin?"
+
+Bütün gemi sustu. Rüzgâr sustu. Yelkenler sustu. Herkes Doruk'a bakıyordu ve bu sefer herkes dinliyordu.
+
+Doruk yutkundu.
+
+"Ben aslında..." dedi.
+
+Bekledi. Kimse sözünü kesmedi.
+
+"Ben aslında size bir bardak su getirecektim."
+
+Bir an kimseden çıt çıkmadı.
+
+Sonra bir ses duyuldu. Daha önce bu gemide hiç duyulmamış bir ses. Önce kapı gıcırtısı sandılar. Sonra gök gürültüsü sandılar.
+
+Reis gülüyordu.
+
+Öyle güldü ki sakalından bir zeytin çekirdeği düştü.
 
 Usta alkışlamadı. Usta oğluna sarıldı. O kadar sıkı sarıldı ki Doruk'un ayakları yerden kesildi. Bu sefer kimse onu kolundan tutup bir yere götürmüyordu.
 
@@ -170,11 +192,11 @@ Ocakçı burnunu çekti. "Gözüme biber kaçtı," dedi.
 
 Mutfakta o gün biber yoktu.
 
----
+⁂
 
-Reis yerine döndü. Kızıl sakalını sıvazladı, kısalan ucunu bir kez daha inceledi.
+Reis gözünün yaşını sildi. Sakalını sıvazladı.
 
-"Şimdi," dedi. "Bir bardak su."
+"Eh," dedi. "Getir o zaman."
 
 Bütün başlar aynı anda döndü. Kaya'nın başı, Akman'ın başı, Korkut'un, Alemdar'ın, Ocakçı'nın başı. Hepsi Doruk'ta durdu.
 
@@ -201,18 +223,3 @@ Bu sefer bir taş değildi. Küçük, altın renkli bir tüydü. Sanki kanatlı 
 Ama o, bambaşka bir hikâye.
 
 **SON**
-
----
-
-## Çalışma notları
-
-**Çizilebilir anlar:**
-1. Takke giymiş, gagasında taş olan martı.
-2. Sandığın aralığından bakan Korkut, baş aşağı Alemdar.
-3. Kelebek ağının içindeki Reis.
-4. Doruk'un kafasında martı, gagası bardakta.
-5. Kapıdan çıkan su iyesi ve İnci'ye gülümsemesi.
-6. Işıklanan deniz, ayaklarını yerden kesen sarılma.
-7. Son sahne: DANGIRT! ve tahta aralığında altın tüy.
-
-**Sonraki kitap için açık kapı:** Altın tüy, birinci bölümde İnci'nin anlattığı Tulpar'a (kanatlı at) bağlanabilir.

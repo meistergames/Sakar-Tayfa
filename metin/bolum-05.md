@@ -1,24 +1,20 @@
 # 5. Yedi Kardeş Kayalıkları
 
-Durum: **ilk taslak**
-
----
-
 Üç gün boyunca deniz uslu durdu. Dördüncü gün huysuzlandı.
 
-Önce rüzgâr döndü. Sonra gökyüzü kurşun rengine büründü. Sonra ufukta yedi kara kaya belirdi. Yan yana, omuz omuza durmuşlardı. Yedi kardeş gibi. Yedi kardeş, yedisi de inatçı.
+Önce rüzgâr döndü. Sonra gökyüzü karardı. Sonra ufukta yedi kara kaya belirdi. Omuz omuza durmuşlardı. Yedi kardeş, yedisi de inatçı.
 
-Kaya üç gecedir uyumamıştı. Haritaları, gelgit çizelgelerini, rüzgâr defterlerini didik didik etmiş, kusursuz bir plan yapmıştı. Tam öğle vakti, sular en yüksekken, ikinci ile üçüncü kardeşin arasından geçeceklerdi.
+Kaya üç gecedir uyumamıştı. Kırk sayfalık bir plan yapmıştı. Nereden döneceklerini, kaç nefeste döneceklerini, dönerken kimin nereye tutunacağını bile yazmıştı.
 
-Plan kâğıt üstünde mükemmeldi.
+Plan mükemmeldi.
 
 Sonra sis çöktü.
 
-Öyle bir sis ki Kaya kendi burnunu göremiyordu. Haritayı yüzüne yapıştırdı, yine göremedi.
+Öyle bir sis ki Kaya kendi burnunu göremiyordu. Planı yüzüne yapıştırdı, yine göremedi.
 
 "Plan mükemmeldi," dedi Kaya. "Ama deniz okumamış."
 
----
+⁂
 
 Sonra fırtına geldi.
 
@@ -48,11 +44,11 @@ Hoca'nın takkesi fırladı. Yükseldi, yükseldi, direğin tepesine kadar çık
 
 Martı takkeyle kaldı. Takke de martıyla.
 
----
+⁂
 
 Yukarıda bir yelken bağı koptu. Yelken bir bayrak gibi şaklamaya başladı. Böyle giderse direği kıracaktı.
 
-Alemdar hiçbir şey söylemedi. Dişlerinin arasına bir ip aldı ve tırmandı. Rüzgâr onu bir yana savurdu, bir yana. Bir ara direğe tek eliyle tutunuyordu.
+Alemdar hiçbir şey söylemedi. Dişlerinin arasına bir ip aldı ve tırmandı. Rüzgâr onu bir sağa savurdu, bir sola. Bir ara direğe tek eliyle tutunuyordu.
 
 "İn aşağı!" diye bağırdı Usta.
 
@@ -60,7 +56,7 @@ Alemdar hiçbir şey söylemedi. Dişlerinin arasına bir ip aldı ve tırmandı
 
 Ve bitirdi.
 
----
+⁂
 
 Herkes sisin içinde kayalıkları arıyordu. Herkes önüne bakıyordu.
 
@@ -72,25 +68,33 @@ Suyun altında, çok derinde, belli belirsiz ışıklar vardı. Tek tek değil, 
 
 Cebindeki taşlar ısındı.
 
-"Işıklar!" diye bağırdı Doruk. "Işıkları takip edin! Altta bir yol var!"
+"Işık var!" diye bağırdı Doruk. "Aşağıda bir yol var!"
 
-Kimse dinlemedi. Ne de olsa Doruk her zaman bir şey görürdü.
+Kimse dönmedi. Ne de olsa Doruk her zaman bir şey görürdü.
 
-Yalnız Kaya döndü. Doruk'a baktı. Sonra elindeki işe yaramaz haritaya baktı.
+"Ben aslında..." dedi Doruk. Sesi rüzgârda kayboldu.
+
+Durdu. Derin bir nefes aldı. Ve ömründe ilk defa, avazı çıktığı kadar bağırdı:
+
+"BENİ DİNLEYİN!"
+
+Kazanlar bile durdu.
+
+Kaya döndü. Doruk'a baktı. Sonra elindeki kırk sayfalık plana baktı.
 
 Kaya'nın aklı ona "Suyun altındaki ışığa güvenilmez," diyordu. Ama Kaya bir şeyi daha biliyordu. Bu çocuk, gemide kimsenin bakmadığı yere bakan tek kişiydi. Ve şimdiye kadar baktığı her yerden bir şey çıkmıştı.
 
-Kaya haritasını katlayıp cebine koydu.
+Kaya kırk sayfanın kırkını da rüzgâra bıraktı. Dümene yapıştı.
 
-"Dümen!" diye gürledi. "Çocuğun dediğini yapın!"
+"Dinliyorum," dedi. "Söyle, ne tarafa?"
 
-Doruk küpeşteden sarktı ve işaret etti: "Biraz sola! Şimdi düz! Sağa, sağa!"
+Doruk küpeşteden sarktı ve yolu gösterdi: "Biraz sola! Şimdi düz! Sağa, sağa!"
 
 Gemi ışıkları takip etti. Sağdan kara bir kaya geçti. O kadar yakındı ki Akman elini uzatsa dokunurdu. Soldan bir tane daha.
 
 Üç kardeş geçti. Dört. Beş.
 
----
+⁂
 
 Sonra büyük dalga geldi.
 
@@ -142,7 +146,7 @@ Korkut her zaman "Ben korkmam, tedbir alırım!" derdi. Bu sefer biraz düşünd
 
 Akman, Korkut'un omzuna bir şaplak attı. Hiçbir şey söylemedi. Akman'ın bir şaplağı başkasının yüz cümlesinden daha değerliydi.
 
----
+⁂
 
 Altıncı kardeş geçti. Yedinci.
 
@@ -159,17 +163,3 @@ Yadakent.
 Reis ellerini küpeşteye dayadı. Kırk yıldır aradığı şehrin tam üstündeydi. Hiçbir şey söylemedi. Ama Doruk, kızıl sakalın üstünden bir damlanın süzüldüğünü gördü.
 
 Bu sefer zeytinyağı değildi.
-
----
-
-## Çalışma notları
-
-**Çizilebilir anlar:**
-1. Yedi kara kaya, sis ve haritayı yüzüne yapıştırmış Kaya.
-2. Dört ayak üstünde kazanların peşinde kayan Ocakçı.
-3. Fırtınaya üfleyen Hoca ve direğin tepesinde takkeli martı.
-4. Zincir: Usta, Korkut, Akman ve havada sallanan Doruk.
-5. Yığının tepesine kapanmış koca kazan.
-6. Aynalaşmış denizin altında Yadakent'in kubbeleri.
-
-**Not:** Korkut'un geçmişi tek bir satırla anılıyor, açılmıyor. İleriki kitaplar için kapı açık.

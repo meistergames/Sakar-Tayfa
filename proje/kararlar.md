@@ -20,6 +20,12 @@
 - **İlk kitap yedi bölüm**, tek bir macera: Bir bardak su → iki taş → Reis'in sırrı → Yedi Kardeş → Yadakent → martı ve üçüncü taş. Doruk sonunda geminin gözcüsü oluyor. Bütün metin `kitap/sakar-tayfa.md` dosyasında.
 - Yan karakterler: Hoca, Hekim, Reis'in papağanı Paşa ("Hm!") ve gemiyi takip eden martı.
 
+## 2. sürüm (24 Aralık 2026)
+- Doruk'un yarım kalan cümlesi **"Ben aslında..."** kitabın omurgası oldu. Mehmet'in ilk masalından geliyor. Kaya onu 5. bölümde ilk kez dinler, Reis 7. bölümde cümleyi bitirtir.
+- Birinci bölüm baştan yazıldı: "Bir varmış bir yokmuş" açılışı ve birbirine zincirlenen kazalar.
+- Taşlar 3. bölümden sonra Doruk'ta kalır. Kalas geçen bahar gelmiştir, taş kırk yıldır gemide değildir.
+- `[öneri]` Geminin adı metinde Talih Kuşu. İnci'yi Doruk'tan başka yalnızca su iyesi görür.
+
 ## Çelişkiler (çözülmeli)
 1. **Kaya ve Akman:** Arşivdeki dosyada Kaya güçlü ve merhametli, Akman ise bilge. Mehmet'in tarifinde Kaya planlayıcı, Akman ise avcı. **Mehmet'in tarifi geçerlidir.** Arşiv bu konuda yok sayılır.
 

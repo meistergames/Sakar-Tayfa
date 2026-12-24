@@ -1,9 +1,5 @@
 # 4. Reis'in Kırk Yıllık Sırrı
 
-Durum: **ilk taslak**
-
----
-
 Gün daha doğmamıştı. Gökyüzü, içine bir damla süt düşmüş mürekkep gibiydi.
 
 Usta ile Doruk, Reis'in kapısının önünde bekliyordu. Usta'nın elinde bir tepsi, tepside üç bardak çay vardı. Ocakçı göndermişti. "Reis'in huzuruna eli boş gidilmez," demişti.
@@ -36,23 +32,27 @@ Sonra başını yana eğdi, Doruk'a baktı ve yeni bir şey söyledi:
 
 Kaya öyle bir güldü ki duvara yaslanmak zorunda kaldı. Reis'in tek kaşı bir parmak havaya kalktı. Paşa sustu.
 
----
+⁂
 
-Reis balık derisi haritayı masaya serdi. İki taşı ortasına koydu. Taşlar birbirine yapışmıştı, ikisi tek bir ışıkla yanıyordu.
+Reis balık derisi haritayı masaya serdi. Doruk taşları haritanın ortasına koydu. İkisi hâlâ birbirine yapışıktı, tek bir ışıkla yanıyorlardı.
 
 Sonra anlattı. Reis az konuşurdu. Ama o sabah çok konuştu.
 
-Eski Türkler yada taşı denen bir taşa inanırmış. Yadacı denen bilgeler o taşı avuçlarına alır; rüzgâra, yağmura, kara seslenirlermiş. Gökten yağmur isterler, yağmur yağarmış. Rüzgâra "dur" derler, rüzgâr dururmuş.
+Çok eskiden, atalarımız at sırtında gezerken, yada taşı diye bir taş varmış. Onu herkes kullanamazmış. Yalnızca yadacılar bilirmiş dilini. Yadacı taşı avucuna alır, "Yağ!" dermiş, yağmur yağarmış. "Dur!" dermiş, rüzgâr dururmuş.
 
-Bu denizin dibinde de bir zamanlar bir şehir varmış. Adı Yadakent'miş. Yadakent'in yadacılarının üç taşı varmış. Taşların ortası delikmiş ki su içinden geçsin, taş ıslık gibi ötsün. Üç taş bir arada ötünce deniz uslu bir kedi gibi yatar, bu sulardan geçen her gemi selametle yoluna gidermiş.
+"Çorbayı da ısıtır mıymış?" diye sordu Doruk.
 
-Sonra bir gece büyük bir fırtına kopmuş. Taşlar dağılmış. Yadakent uykuya dalmış, ışıkları birer birer sönmüş. O günden beri bu sular huysuzmuş.
+"Hm," dedi Reis. Bunu kırk yılda hiç düşünmemişti.
+
+Bu denizin dibinde de bir zamanlar bir şehir varmış. Adı Yadakent'miş. Yadakent'in yadacılarının üç taşı varmış. Üçünün de ortası delikmiş. Su o deliklerden geçince taşlar ıslık çalarmış. Üçü bir arada ıslık çalınca deniz uslu bir kedi gibi yatarmış.
+
+Sonra bir gece büyük bir fırtına kopmuş. Taşlar dağılmış. Yadakent uykuya dalmış, ışıkları birer birer sönmüş. Deniz de o günden beri huysuzmuş. Uykusunu alamamış çocuk gibi.
 
 "Dedemin dedesi," dedi Reis, "birinci taşı balık ağında buldu. Ben de kırk yıldır öbürlerini arıyorum. Kırk yıl. Kırk deniz. Kırk liman."
 
-Avucunu açtı. Doruk'a baktı.
+Doruk'a baktı.
 
-"Ve ikincisi, bütün o kırk yıl boyunca kendi gemimin güvertesindeymiş."
+"İkincisi ise kendi gemimdeymiş. Ayağımın altında."
 
 Usta öne eğildi. Gözlerini kıstı.
 
@@ -60,11 +60,11 @@ Usta öne eğildi. Gözlerini kıstı.
 
 Kaya ıslık çaldı.
 
-"Demek taş bin yıldır o tahtanın içindeymiş. Biz de üstünde bin kere yürüdük."
+"Demek taş o tahtanın arasına sıkışıp gelmiş. Biz de bir yıldır üstünde yürüyoruz."
 
-"Bin kere yürüdünüz," diye fısıldadı İnci, Doruk'un kulağına. "Ama bir kere bile aşağı bakmadınız."
+"Yürüdünüz de," diye fısıldadı İnci, Doruk'un kulağına, "hiç aşağı baktınız mı?"
 
----
+⁂
 
 Doruk bir şey fark etti.
 
@@ -88,9 +88,11 @@ Reis bardağa baktı. Bir yudum aldı.
 
 "Hm," dedi. "Şekeri az."
 
-Paşa'nın üstüne yalnızca birkaç damla sıçradı. Ama bu, Paşa'nın kırk yılda gördüğü en büyük felaketti. Bütün tüylerini kabarttı ve bir hafta boyunca Doruk'la konuşmadı.
+Paşa'nın üstüne yalnızca birkaç damla sıçradı. Ama bu, Paşa'nın kırk yılda gördüğü en büyük felaketti. Bütün tüylerini kabarttı.
 
----
+"Şekeri az!" dedi. "Şekeri az!"
+
+⁂
 
 Reis parmağını haritanın üstünde güneye kaydırdı. Parmağı yedi küçük siyah noktanın üstünde durdu.
 
@@ -106,21 +108,8 @@ Reis, Doruk'a baktı. Sonra kapının dışında bekleyen tayfasını düşünd�
 
 O sabah gemi rotasını güneye çevirdi.
 
-Güvertede kimse konuşmuyordu. Yalnızca direğin tepesinde bir martı çığlık attı. Gagasında küçük bir şey parlıyordu.
+Güvertede kimse konuşmuyordu. Direğin tepesinde bir martı oturuyordu. Gagasında küçük bir şey parlıyordu.
 
 Ama o sırada herkes güneye bakıyordu.
 
 Doruk bile.
-
----
-
-## Çalışma notları
-
-**Çizilebilir anlar:**
-1. Başının üstünde çay tepsisi tutan Usta ve tepsiye "bakmayan" Doruk.
-2. "Zeytin tadında!" diye bağıran Paşa ve duvara yaslanıp gülen Kaya.
-3. İki eliyle iki bardak yakalayan Kaya, üçüncüsünü avucunda yudumlayan Reis.
-4. Pencerede, güneye tutulunca ateş gibi yanan taşlar.
-5. Direğin tepesinde, gagasında bir şey parlayan martı.
-
-**Okuma notu:** Çocuk martıyı fark edip söylerse hiçbir şey açıklamayın. "Hmm, kim bilir?" deyin yeter.

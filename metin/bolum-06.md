@@ -1,9 +1,5 @@
 # 6. Kazanla Denizin Dibine
 
-Durum: **ilk taslak**
-
----
-
 Şehir oradaydı. Ama aşağıdaydı. Çok aşağıda.
 
 "Ben dalarım," dedi Akman.
@@ -36,9 +32,15 @@ Cümlesini bitirmedi. Kollarını sıvadı. Usta kazana halat ve ağırlık bağ
 
 Şişe dibi bir pencere olmuştu. Ocakçı azdan çok çıkarırdı.
 
----
+⁂
 
-Kazana üç kişi sığıyordu: Reis, Doruk ve Akman.
+Kazana üç kişi sığıyordu: Reis, Akman ve Doruk.
+
+Usta, Doruk'un beline bir halat bağladı. Düğümü çekti. Bir daha çekti. Sonra bir düğüm daha attı.
+
+"Baba," dedi Doruk, "bu yedinci düğüm."
+
+"Biliyorum," dedi Usta. Ve sekizinciyi attı.
 
 "Ben de gelirim!" dedi Korkut. Sonra biraz düşündü. "Ama biri de yukarıda tedbir almalı."
 
@@ -50,7 +52,7 @@ Kazan suya indi.
 
 BLUP.
 
----
+⁂
 
 Aşağısı önce yeşildi. Sonra mavi oldu. Sonra lacivert.
 
@@ -58,17 +60,17 @@ Aşağısı önce yeşildi. Sonra mavi oldu. Sonra lacivert.
 
 Doruk, Hekim'in iskeletinden beri el sallamak konusunda biraz çekingendi. Ama ahtapota dayanamadı, el salladı. Bu sefer hiçbir şey kopmadı.
 
-Sonra kazan kuma oturdu.
+Sonra kazan durdu. Dibe bir karış kalmıştı.
 
-Kocaman bir kapının basamağına inmişlerdi.
+Tam önlerinde kocaman bir kapı vardı.
 
-Kapı taştandı. Üstü midye kabuklarıyla, mercanlarla süslenmişti. Tam ortasında üç yuvarlak oyuk vardı. Üçgen biçiminde dizilmişlerdi. Her biri tam bir avuç büyüklüğündeydi.
+Kapı taştandı. Üstünü midyeler, mercanlar kaplamıştı. Alt kenarında yan yana üç yuvarlak oyuk vardı. Her biri tam bir taş büyüklüğündeydi.
 
 Kapının arkasında Yadakent uyuyordu. Kubbeleri yosun tutmuştu. Pencerelerinin çoğu karanlıktı.
 
 "İki taş," dedi Reis. Sesi titriyordu. "Üç oyuk."
 
----
+⁂
 
 Tam o sırada kazanın altından kocaman bir kafa girdi.
 
@@ -88,7 +90,7 @@ Reis sakalının ucunu inceledi. Bir parmak kısalmıştı.
 
 "Kırk yıldır bu sakala kimse dokunmamıştı," dedi.
 
----
+⁂
 
 Doruk taşları ayırdı ve avucuna aldı. Elini kazanın kenarından dışarı uzattı. Su soğuktu. Deniz suyundan bile soğuk.
 
@@ -110,11 +112,19 @@ Ama üçüncü oyuk boştu. Kapı açılmadı. Biraz bekledi, sanki üçüncü t
 
 Reis gözlerini kapadı. Kırk yıl. Kırk deniz. Kırk liman. Ve bir taş eksik.
 
+Doruk ne diyeceğini bilemedi. O yüzden bir şey demedi. Elini uzattı, Reis'in kocaman elini tuttu.
+
+Reis şaşırdı. Ama elini çekmedi.
+
 Doruk boş oyuğa baktı. Uzun uzun.
 
-"Bunu bir yerde görmüştük," diye fısıldadı İnci cepten.
+"Ben aslında..." dedi yavaşça. "Ben aslında bunun bir tanesini daha görmüştüm."
 
-Doruk biliyordu. Bir taş görmüştü. Ama avuçta değil. Cepte değil. Havada. Hep havada. Daha ilk gün, direğin dibinde, kafasını kaldırıp baktığında...
+Reis döndü. Akman döndü. Orfoz bile geri döndü.
+
+Nerede görmüştü? Avuçta değil. Cepte değil. Havada. Daha ilk gün, elinde bardakla yürürken, başını kaldırıp yukarı baktığında...
+
+Sen de görmüştün. Hatırladın mı?
 
 Doruk'un gözleri kocaman açıldı.
 
@@ -123,16 +133,3 @@ Doruk'un gözleri kocaman açıldı.
 Akman halatı iki kere çekti. Sonra iki kere daha. Sonra durmadan çekti.
 
 Yukarıda Kaya halata baktı. "Ya çok iyi bir şey oldu, ya da çok kötü," dedi ve var gücüyle sarmaya başladı.
-
----
-
-## Çalışma notları
-
-**Çizilebilir anlar:**
-1. Kalbini tutan Ocakçı ve ters çevrilmiş Koca Kazan.
-2. Şişe dibi pencereden bakan üç yüz, kazana yapışıp selam veren ahtapot.
-3. Mercanlı taş kapı, üç oyuk ve arkasında uyuyan Yadakent.
-4. Reis'in sakalını ısıran orfoz.
-5. İki oyukta yanan taşlar, boş kalan üçüncü oyuk.
-
-**Bağlantı:** Martı birinci, dördüncü ve beşinci bölümlerde göründü. Dikkatli bir dinleyici bunu yakalar.

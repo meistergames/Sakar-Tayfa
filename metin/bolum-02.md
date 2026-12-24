@@ -1,10 +1,8 @@
 # 2. Hoca, Hekim ve Boş Bardak
 
-Durum: **ilk taslak**
-
 > Okuma notu: "Bardak dimdik!" cümlesini çocukla birlikte söyleyin. Üçüncü tekrarda o söylesin.
 
----
+⁂
 
 Doruk'un elinde bir bardak su vardı. Ağzına kadar doluydu.
 
@@ -12,19 +10,19 @@ Korkut bir kolundan tuttu, Alemdar öbür kolundan. Doruk'un ayakları yerden ke
 
 "Hocaya!" dedi Korkut.
 
-"Ama su..." dedi Doruk.
+"Ama ben aslında..." dedi Doruk.
 
 Kimse dinlemedi. Merdivenlerden indiler. Pat pat pat! Bir köşeden döndüler. Korkut kafasını kirişe vurdu. GÜM!
 
 Ama bardak? Bardak dimdik! Bir damla bile dökülmedi.
 
----
+⁂
 
 Hoca, geminin en dibinde otururdu. Kırk yolda kırk kitap bitirmiş, kırk köyün suyunda pişen çorbayı içmişti. Sakalı o kadar uzundu ki ucunu kuşağına sokardı, yoksa basıp düşerdi.
 
 Önünde üç mum yanıyordu. Yanında bakır bir tas duruyordu.
 
-Hoca, Doruk'a baktı. Sonra Doruk'un saçına baktı. Saçı hâlâ kıpkırmızıydı. Ocakçı'nın biberi sabahtan beri oradaydı.
+Hoca, Doruk'a baktı. Sonra Doruk'un saçına baktı. Saçı kıpkırmızıydı. Ocakçı'nın biberi olduğu gibi duruyordu.
 
 "Hımm," dedi Hoca. "Kızıl saç. Kötü. Çok kötü. Bunda cin var."
 
@@ -76,13 +74,13 @@ Sonra Doruk'a baktı ve sesini biraz alçalttı:
 
 Peki bardak? Bardak dimdik! Bir damla bile dökülmedi.
 
----
+⁂
 
 "Hoca çare olmadı," dedi Korkut, dolaptan çıkarken. Alnında iki şiş vardı. Biri kirişten, biri dolaptan. "O zaman hekime!"
 
 Yine kollarından tuttular. Yine ayakları yerden kesildi.
 
-"Ama su..." dedi Doruk.
+"Ama ben aslında..." dedi Doruk.
 
 Yine kimse dinlemedi.
 
@@ -96,7 +94,9 @@ Doruk'un ayağı fırladı ve Korkut'un dizine geldi.
 
 "Ah!" dedi Korkut.
 
-"Refleksler sağlam," dedi Hekim.
+"Bacak sağlam," dedi Hekim.
+
+"Benimki değil," dedi Korkut.
 
 Tam o sırada İnci, Doruk'un kulağına fısıldadı:
 
@@ -148,13 +148,21 @@ Bardak dimdikti.
 
 Ama bomboştu.
 
----
+⁂
 
 Doruk koridorda tek başına kaldı. Elindeki boş bardağa baktı.
 
-Sabahtan beri bir bardak su taşıyordu. Bir direk, bir fıçı, bir mutfak, bir hoca ve bir hekim görmüştü. Reis ise hâlâ suyunu bekliyordu.
+"Kimse beni dinlemiyor," dedi.
 
-"Ambar," dedi İnci. "Ambarda testiler var."
+"Ben dinliyorum," dedi İnci.
+
+"Sen sayılmazsın. Seni kimse görmüyor."
+
+"Demek ki ikimizin de derdi aynı," dedi İnci.
+
+Doruk buna azıcık güldü. Sonra burnunu çekti, sırtını dikleştirdi. Reis hâlâ suyunu bekliyordu.
+
+"Ambar!" dedi İnci. "Ambarda testiler var!"
 
 Ambar karanlıktı. Duvarın dibinde yan yana on testi duruyordu. Hepsi aynı boydaydı. Hepsi aynı renkteydi.
 
@@ -165,23 +173,3 @@ Doruk onu görmedi. Çünkü tam o sırada cebindeki taş ısındı, ışığı 
 Eli ise uzandı ve bir testiyi kavradı.
 
 Hangisini dersiniz?
-
----
-
-## Çalışma notları
-
-**Neyi değiştirdim (birinci akşama göre):**
-- Cümleler kısaldı. Tasvir ve gizem azaldı, olay çoğaldı.
-- Çocuğun katılabileceği bir nakarat eklendi: "Bardak dimdik!"
-- Mehmet'in ilk masalındaki hoca ve hekim sahneleri merkezde.
-- Çocuğun önceden bildiği zeytinyağı, sonda ona göz kırpıyor. Cevabı o verecek.
-
-**Çizilebilir anlar:**
-1. İki kolundan tutulmuş, ayakları havada, bardağı dimdik tutan Doruk.
-2. Yanakları davul gibi şişmiş Hoca.
-3. Karanlıkta uçuşan sayfalar, tavana yapışmış takke, sakala dolanmış Alemdar.
-4. İskeletle el sıkışan Doruk.
-5. Başında kafatası, pantolonunda mürekkep, hıçkıran Hekim.
-6. On testi ve birinin karnındaki zeytin dalı.
-
-**Devamlılık:** Saçtaki biber birinci akşamdan geliyor. Korkut'un "Tedbir alıyorum!" sözü tekrar eden şakası oldu.
