@@ -3,11 +3,11 @@
 import json, os
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KIM = dict(
- DORUK='ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı', İNCİ='el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı', USTA='kasketli, siyah bıyıklı, deri önlüklü',
+ DORUK='ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı', İNCİ='el kadar küçücük peri kız, tepeden tırnağa bütün boyu Doruk\'un yüzü kadar; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı', USTA='kasketli, siyah bıyıklı, deri önlüklü',
  REİS='kızıl sakallı, yeşil kaftanlı kaptan', KAYA='lacivert yelekli, kısa sakallı, ince', AKMAN='koyu yeşil gömlekli, kaşı yara izli avcı',
  KORKUT='tombul, çizgili gömlekli', ALEMDAR='kırmızı alın bağlı, sırım gibi', OCAKÇI='beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı', PAŞA='yeşil papağan', MARTI='beyaz martı',
  HOCA='çok uzun ak sakallı, ufak tefek ihtiyar', HEKİM='bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf')
-HAZIR = {'h1', 'h2', '1-1', '1-2', '3-2'}  # onaylanan resimlerin numaraları
+HAZIR = {'h1', 'h2', '1-1', '1-2', '1-3', '3-2'}  # onaylanan resimlerin numaraları
 TOZ = 'Saçı ve kaşları kırmızı biber tozuyla kaplı.'
 S = [
  ('Hazırlık', 'h1', 'Yan karakterler', None, '''Bu resim karakter referansımız. Üslubu, çizgisi, renkleri ve düz krem arka planı aynen koru, ama bu karakterleri çizme. Aynı düzende iki YENİ karakter çiz, yan yana, tam boy, önden, aralarında boşluk:
