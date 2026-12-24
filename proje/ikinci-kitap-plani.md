@@ -1,6 +1,8 @@
 # İkinci kitap planı: Altın Tüy (çalışma adı)
 
-Durum: **öneri, Mehmet'in onayını bekliyor.**
+Durum: **Mehmet onayladı (24 Aralık 2026). İlk taslak `metin/kitap-2/` içinde.**
+
+Yazarken eklenenler: Reis çocukken bir Tulpar'a bakmış ve onu kaybetmişti. Adadan sorulmadan alınan her şeye karşılık bir şey gider.
 
 **Mehmet'in fikri:** Gemi ıssız bir adaya sürüklenir. Tayfa, gemiyi tamir etmek için adada ne bulabileceğine bakar. Doruk'un merakı yüzünden başlarına komik talihsizlikler gelir. Yine Doruk sayesinde gizemli bir macera yaşarlar ve adadan kurtulmanın yolunu bulurlar.
 

@@ -12,7 +12,9 @@ Gemide babası Usta'nın yanında yaşayan Doruk, hayalperest ve meraklı bir ç
 | `proje/karakterler.md` | Doruk, İnci, Usta, Kaya, Akman, Korkut, Alemdar ve Ocakçı. Kaynak: Mehmet'in kendi tarifleri. |
 | `proje/evren.md` | Gemi, dünya, mitoloji kullanımı ve büyük gizem. |
 | `proje/kararlar.md` | Verilen kararlar, çelişkiler ve açık sorular. |
-| `metin/` | Kitabın asıl metni, bölüm bölüm. |
+| `metin/kitap-1/`, `metin/kitap-2/` | Kitapların asıl metni, bölüm bölüm. Düzeltmeler burada yapılır. |
+| `kitap/` | Bölümlerin birleştiği okuma dosyaları. `python3 kitap/derle.py` ile yenilenir. |
+| `proje/yol-haritasi.md` | Metinden resimli kitaba ve diziye giden sıra. |
 | `arsiv/` | ChatGPT döneminden kalan taslaklar. Referans içindir, kanon değildir. |
 
 ## Öncelik sırası
