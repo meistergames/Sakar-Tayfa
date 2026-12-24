@@ -39,18 +39,20 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-2 DANGIRT!
-Yüklenecek: tayfa + gemi
+Yüklenecek: tayfa
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
 
-Sahne: Talih Kuşu'nun güvertesi, sabah ışığı. Bir kova devrilmiş, su dört bir yana sıçrıyor ve güneşte altın gibi parlıyor.
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
+Sahne: Sabah ışığı. Önde, yakınımızda, bir kova büyük bir gürültüyle devrilmiş; su dört bir yana sıçrıyor ve güneşte altın gibi parlıyor. Komik, hareketli bir an.
 
 Sahnede yalnızca dört karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Devrilen kovanın yanında dizlerinin üstüne çökmüş, iki tahtanın arasından sızan küçük bir ışığa merakla bakıyor.
-2. USTA (kasketli, siyah bıyıklı, deri önlüklü): Tokmağını havada tutmuş, kızmakla gülmek arasında kalmış.
+1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Önde, resmin ortasında, devrilen kovanın yanında dizlerinin üstüne çökmüş, iki tahtanın arasından sızan küçük bir ışığa merakla bakıyor.
+2. USTA (kasketli, siyah bıyıklı, deri önlüklü): Hemen arkasında ayakta, tokmağını havada tutmuş, kızmakla gülmek arasında kalmış.
 3. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Arkada oturmuş ağ örüyor, başını bile kaldırmıyor.
-4. KAYA (lacivert yelekli, kısa sakallı, ince): Dümenin başında gülüyor.
+4. KAYA (lacivert yelekli, kısa sakallı, ince): En arkada, küçük görünüyor, dümenin başında gülüyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -62,6 +64,8 @@ Yüklenecek: tayfa
 
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Yakın plan. Güvertede, bir fıçının gölgesinde. Yassı, ortası delik, gri bir taş; içinde ateş böceği gibi altın bir ışık geziniyor ve yüzleri aydınlatıyor.
 
@@ -75,10 +79,12 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-4 Bağ bitmedi!
-Yüklenecek: tayfa + gemi
+Yüklenecek: tayfa
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güverte ve büyük direk, dikey bir hareket var. Direkten sarkan halat yaylanıyor.
 
@@ -97,6 +103,8 @@ Yüklenecek: tayfa
 
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güvertede büyük bir turşu fıçısı. Çevreye turşu suyu ve salatalıklar saçılmış.
 
@@ -353,6 +361,8 @@ Yüklenecek: tayfa + Hoca-Hekim
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
 
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
 Sahne: Fırtınada yan yatmış güverte, dalgalar, şimşek. Bakır kazanlar güvertede kayıp gidiyor.
 
 Sahnede yalnızca üç karakter var:
@@ -371,6 +381,8 @@ Yüklenecek: tayfa
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
 
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
 Sahne: Fırtına, sis, iki yandan yaklaşan kara kayalar. Suyun altında kıvrılıp giden bir yol gibi sıra sıra altın ışıklar.
 
 Sahnede yalnızca iki karakter var:
@@ -387,6 +399,8 @@ Yüklenecek: tayfa
 
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Büyük bir dalga, yan yatmış ıslak güverte. Dört kişi küpeşteye doğru bir insan zinciri kurmuş. Heyecanlı ama umutlu, korkunç değil.
 
@@ -421,6 +435,8 @@ Yüklenecek: tayfa
 
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güverte, güneşli. Ortada bir insan boyunda, pırıl pırıl kocaman bakır bir kazan.
 
@@ -496,6 +512,8 @@ Yüklenecek: tayfa + Hoca-Hekim
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
 
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
 Sahne: Güneşli güverte, tam bir kargaşa, geniş plan.
 
 Sahnede yalnızca beş karakter var:
@@ -516,6 +534,8 @@ Yüklenecek: tayfa + Hoca-Hekim
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
 
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
 Sahne: Güverte. Kocaman bir kelebek ağı.
 
 Sahnede yalnızca üç karakter var:
@@ -533,6 +553,8 @@ Yüklenecek: tayfa
 
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güverte, birdenbire sessizlik. Yakın plan, öğleden sonra ışığı.
 
@@ -569,6 +591,8 @@ Yüklenecek: tayfa
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
 
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
 Sahne: Akşam, güverte, fener ışığı, altından ışıldayan sakin deniz. Bütün tayfa halka olmuş, çıt çıkarmadan dinliyor. Sıcak, duygulu.
 
 Sahnede yalnızca sekiz karakter var:
@@ -592,6 +616,8 @@ Yüklenecek: tayfa
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
 
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
+
 Sahne: Aynı akşam, fener ışığı, yakın plan, sade arka plan.
 
 Sahnede yalnızca iki karakter var:
@@ -604,10 +630,12 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-7 Altın tüy
-Yüklenecek: tayfa + gemi
+Yüklenecek: tayfa
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güverte, akşam ışığı. Yine devrilmiş bir kova, yine dört yana akan su. İki tahtanın arasında altın gibi parlayan küçük bir tüy.
 
