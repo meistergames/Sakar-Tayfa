@@ -1,0 +1,42 @@
+# Görsel komutları (Gemini)
+
+Sıra: 1. toplu resim → 2. yan karakterler (aynı sohbette) → 3. her ana karakterin tek kişilik resmi → 4. sahneler. Her yeni sohbette onaylı resimler referans olarak yüklenir.
+
+## 1. Tayfanın toplu resmi
+
+Bir çocuk kitabı için karakter tanıtım resmi çiz. Bu resmi sonraki bütün sahnelerde referans olarak kullanacağız, bu yüzden her karakter net, tam boy ve birbirinden kolay ayırt edilir olsun.
+
+ÜSLUP: Elle yapılmış suluboya, üstünde ince ve hafif titrek koyu kahverengi mürekkep çizgileri. Kâğıt dokusu görünsün. Sıcak, komik, ifadeli yüzler. Renkler: deniz yeşili, hardal sarısı, kiremit kırmızısı, soluk lacivert, krem. Özgün bir üslup olsun, bilinen bir çizgi filme benzemesin.
+
+DÜZEN: Yatay resim, 16:9. Düz krem rengi arka plan. Karakterler yan yana, aralarında boşluk var, kimse kimsenin önünü kapatmıyor. Hepsi önden görünüyor, ayakları da görünüyor. Boy farkları belli olsun.
+
+DÜNYA: Tarihi belirsiz, masalsı, eski bir Akdeniz denizci dünyası.
+
+SOLDAN SAĞA:
+1. DORUK: 12 yaşında, ince uzun, sıska bir oğlan. Tepesinde dimdik duran bir tutam koyu saç. İri, meraklı gözler. Kendisine büyük gelen, kolları kıvrılmış hardal sarısı gömlek, lacivert pantolon, çıplak ayak. İki eliyle ağzına kadar dolu bir bardak suyu dimdik tutuyor, gözü başka yerde.
+2. İNCİ: Doruk'un omzunun yanında uçan, el kadar küçük bir peri kız. Yuvarlak yüz, pembe yanaklar, iri kahverengi gözler, kıvırcık koyu saç, küçük saydam kanatlar, deniz yeşili sade elbise.
+3. USTA: Doruk'un babası, 45 yaşlarında, geniş omuzlu, babacan. Kalın siyah bıyık, kasket, kıvrık kollar, deri önlük. Elinde tahta tokmak. Hem kızgın hem gülmek üzere.
+4. REİS: Kaptan. En uzunları, dimdik, sakin. Göğsüne inen kızıl sakal, koyu deniz yeşili uzun kaftan, kiremit kırmızısı kuşak. Elleri arkasında, tek kaşı kalkık.
+5. KAYA: İnce, zeki bakışlı, kısa kır sakallı. Yarım, alaycı bir gülümseme. Soluk lacivert yelek, koltuğunun altında rulo harita.
+6. AKMAN: Avcı. Güneşten yanmış yüz, kısık dikkatli gözler, sakalsız. Koyu yeşil kıyafet, omzunda balık ağı. Sessiz ve sakin.
+7. KORKUT: Tombul, kısa boylu, tedirgin. Çizgili gömlek. Yanında turşu fıçısı duruyor, bir eli fıçının kapağında, öbür elinin işaret parmağı havada.
+8. ALEMDAR: Genç, sırım gibi, çevik. Alnında kırmızı bez bağlı. Dişlerinin arasında bir ip, belinde halat.
+9. OCAKÇI: Aşçı. Yuvarlak burun, kıvrık bıyık, beyaz başlık, lekeli önlük. Bir elinde kepçe, öbür elinde gül biçiminde oyulmuş havuç.
+
+En sağda, bir direk parçasının üstünde yaramaz bakışlı bir martı duruyor. Başında küçük beyaz bir takke var.
+
+Resimde hiçbir yazı, harf, numara ya da imza olmasın. Tam olarak dokuz karakter ve bir martı olsun.
+
+## 2. Yan karakterler (birinci resim beğenildikten sonra, aynı sohbette)
+
+Aynı üslupta, aynı renklerle ve aynı düzende ikinci bir karakter resmi çiz. Önceki resimdeki karakterler olmasın, yalnızca şunlar olsun, soldan sağa:
+1. HOCA: Yaşlı, ufak tefek. Sakalı o kadar uzun ki ucu kuşağına sokulu. Başında takke yerine çizgili bir çorap var, ucu ensesinden sarkıyor.
+2. HEKİM: Zayıf, titiz, bembeyaz kıyafetli, yuvarlak gözlüğü burnunun ucunda. Elinde büyük bir kelebek ağı.
+3. PAŞA: Tünekte oturan, kendini beğenmiş yeşil bir papağan.
+4. KEÇİ: Beyaz bir keçi. Üstünde insan pantolonu var, çok ciddi bakıyor.
+5. TEPECİK: Ağaç boyunda bir dev çocuk, diğerlerinin yanında kocaman. Alnının ortasında tek, iri, bal renginde bir göz. Çilli yanaklar, utangaç gülümseme. Kucağında papatya desenli yorgan, elinde iğne. Korkutucu değil, çok sevimli.
+Resimde hiçbir yazı olmasın.
+
+## 3. Tek kişilik kart (köşeli yerleri değiştir)
+
+Yüklediğim resimdeki [DORUK] karakterini aynen koru: aynı yüz, aynı saç, aynı kıyafet, aynı üslup. Krem arka planda yalnızca onu çiz: solda önden tam boy, ortada yandan tam boy, sağda üç yüz ifadesi: şaşkın, gülen, üzgün. Yazı olmasın.
