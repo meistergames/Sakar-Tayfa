@@ -108,11 +108,11 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
-Sahne: Güvertede büyük bir turşu fıçısı. Çevreye turşu suyu ve salatalıklar saçılmış.
+Sahne: Aydınlık, güneşli bir sabah, mavi deniz, şeftali rengi gök. Güverte resmindekinden farklı bir köşe: küpeştenin dibi, direk görünmüyor. Resmin ortasında büyük, tombul bir turşu fıçısı var, resmin yarısını dolduruyor. Çevresine turşu suyu sıçramış, tahtalara birkaç yeşil salatalık turşusu saçılmış.
 
 Sahnede yalnızca iki karakter var:
-1. KORKUT (tombul, çizgili gömlekli): Fıçının içinde, kapağı başının üstünde azıcık aralamış; yalnız korkulu gözleri ve bir turşu salatalık tutan eli görünüyor.
-2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Fıçının yanında eğilmiş, elinde yarısı boş bardak, kapağa tıklatıyor.
+1. KORKUT (tombul, çizgili gömlekli): Fıçının İÇİNE saklanmış, yuvarlak kapak başının üstünde şapka gibi duruyor. Fıçının ağzından yalnızca alnı, kocaman korkulu gözleri, burnu ve bir eli görünüyor; elinde ısırılmış bir salatalık turşusu var. Yüzü ve saçı ıslak. Gövdesi görünmüyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Fıçının solunda ayakta, hafifçe eğilmiş, merakla içeri bakıyor; bir elinde dibinde azıcık su kalmış bardak, öbür elinin parmağıyla fıçıya tıklatıyor.
 
 Diğer karakterler bu sahnede yok.
 
