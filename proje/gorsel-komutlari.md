@@ -42,6 +42,7 @@ Yüklediğim resimdeki [DORUK] karakterini aynen koru: aynı yüz, aynı saç, a
 
 ## Durum (24 Aralık 2026)
 - **`gorsel/referans/tayfa-v2-isimli.png`: ana referans.** Sahne komutlarına HER ZAMAN bu yüklenir. İsimsiz resimle Gemini karakterleri karıştırdı (ilk kayan Reis denemesi: biberli Doruk yerine İnci, tünekte Paşa yerine martı).
+- `gorsel/referans/talih-kusu.png`: geminin referansı. `gorsel/referans/hoca-hekim.png`: Hoca ve Hekim. İkisi de onaylı.
 - `gorsel/referans/tayfa-v2.png`: aynı resmin isimsiz hâli.
 - Kural: komutta her karakterin adının yanına kısa görünüş tarifi yazılır, sahnede olmayacaklar da belirtilir.
 - `gorsel/referans/tayfa-v1.jpg`: ilk sürüm.

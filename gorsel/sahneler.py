@@ -7,7 +7,7 @@ KIM = dict(
  REİS='kızıl sakallı, yeşil kaftanlı kaptan', KAYA='lacivert yelekli, kısa sakallı, ince', AKMAN='koyu yeşil gömlekli, kaşı yara izli avcı',
  KORKUT='tombul, çizgili gömlekli', ALEMDAR='kırmızı alın bağlı, sırım gibi', OCAKÇI='beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı', PAŞA='yeşil papağan', MARTI='beyaz martı',
  HOCA='çok uzun ak sakallı, ufak tefek ihtiyar', HEKİM='bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf')
-YAN = {'HOCA', 'HEKİM'}
+HAZIR = {'h1', 'h2', '3-2'}  # onaylanan resimlerin numaraları
 TOZ = 'Saçı ve kaşları kırmızı biber tozuyla kaplı.'
 S = [
  ('Hazırlık', 'h1', 'Yan karakterler', None, '''Bu resim karakter referansımız. Üslubu, çizgisi, renkleri ve düz krem arka planı aynen koru, ama bu karakterleri çizme. Aynı düzende iki YENİ karakter çiz, yan yana, tam boy, önden, aralarında boşluk:
@@ -67,7 +67,7 @@ def komut(tur, metin, kimler, id):
     else: p.append('Referanstaki karakterleri bu sahneye koyma.')
     p.append(('' if id == 'k1' else 'Yatay resim, 16:9. ') + 'Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.')
     return '\n\n'.join(p)
-veri = [dict(b=s[0], id=s[1], ad=s[2], ek=EK[s[3]], hazir=len(s) > 5 and s[5] == 'HAZIR', p=komut(s[3], s[4], s[5] if len(s) > 5 else [], s[1])) for s in S]
+veri = [dict(b=s[0], id=s[1], ad=s[2], ek=EK[s[3]], hazir=s[1] in HAZIR, p=komut(s[3], s[4], s[5] if len(s) > 5 else [], s[1])) for s in S]
 md, son = ['# Birinci kitap: sahne komutları', '', 'Bu dosya `gorsel/sahneler.py` ile üretilir. Yeni resimler `gorsel/kitap-1/` klasörüne sahne numarasıyla konur.'], ''
 for v in veri:
     if v['b'] != son: md += ['', '## ' + v['b']]; son = v['b']
