@@ -7,7 +7,7 @@ KIM = dict(
  REİS='kızıl sakallı, yeşil kaftanlı kaptan', KAYA='lacivert yelekli, kısa sakallı, ince', AKMAN='koyu yeşil gömlekli, kaşı yara izli avcı',
  KORKUT='tombul, çizgili gömlekli', ALEMDAR='kırmızı alın bağlı, sırım gibi', OCAKÇI='beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı', PAŞA='yeşil papağan', MARTI='beyaz martı',
  HOCA='çok uzun ak sakallı, ufak tefek ihtiyar', HEKİM='bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf')
-HAZIR = {'h1', 'h2', '1-1', '3-2'}  # onaylanan resimlerin numaraları
+HAZIR = {'h1', 'h2', '1-1', '1-2', '3-2'}  # onaylanan resimlerin numaraları
 TOZ = 'Saçı ve kaşları kırmızı biber tozuyla kaplı.'
 S = [
  ('Hazırlık', 'h1', 'Yan karakterler', None, '''Bu resim karakter referansımız. Üslubu, çizgisi, renkleri ve düz krem arka planı aynen koru, ama bu karakterleri çizme. Aynı düzende iki YENİ karakter çiz, yan yana, tam boy, önden, aralarında boşluk:
@@ -53,7 +53,7 @@ Gemiyi yandan ve biraz yukarıdan, güvertesi de görünecek biçimde göster. D
  ('7. Martı, Taş ve Bir Bardak Su', '7-7', 'Altın tüy', '', 'Güverte, akşam ışığı. Yine devrilmiş bir kova, yine dört yana akan su. İki tahtanın arasında altın gibi parlayan küçük bir tüy.', [('DORUK','dizlerinin üstüne çökmüş, tüye eğilmiş, yüzüne altın ışık vuruyor'),('İNCİ','omzunda, heyecanlı'),('USTA','arkada, başını iki yana sallıyor ama gülüyor')]),
  ('Kapak', 'k1', 'Birinci kitabın kapağı', 'gemi', 'Çocuk kitabı kapağı. Dikey resim, 3:4. Üst üçte birinde başlık için sakin, boş, açık renkli gökyüzü bırak. Arkada Talih Kuşu ve gün batımı, suyun altında belli belirsiz ışıklı kubbeler.', [('DORUK','önde ortada, dolu bir bardak suyu iki eliyle dimdik tutuyor, gözü yukarıdaki martıda; bir ayağı devrilmek üzere olan kovaya değiyor'),('İNCİ','omzunda gülüyor'),('REİS','arkasında, elleri arkasında, tek kaşı kalkık'),('MARTI','tepede uçuyor, gagasında ışıklı taş, başında takke YOK'),('KORKUT','bir fıçıdan başını çıkarmış')]),
 ]
-# Gemi güvertesinde geçen sahneler: gemi resmi yüklenmez, güverte yazıyla tarif edilir.
+# Güvertede geçen sahneler: gemi resmi yerine güverte resmi (gorsel/referans/guverte.png) yüklenir.
 GUVERTE = {'1-2', '1-3', '1-4', '1-5', '5-2', '5-3', '5-4', '6-1', '7-1', '7-2', '7-3', '7-5', '7-6', '7-7'}
 KAMERA = 'BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.'
 EK = {'': 'tayfa', 'gemi': 'tayfa + gemi', 'yan': 'tayfa + Hoca-Hekim', None: 'tayfa'}
@@ -61,7 +61,8 @@ def komut(tur, metin, kimler, id):
     if tur is None or kimler == 'HAZIR': return metin
     bas = 'Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.'
     if tur == 'gemi': bas += ' İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.'
-    if tur == 'yan': bas += ' İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.'
+    if tur == 'yan': bas += ' HOCA ve HEKİM\'in olduğu resim için de aynısı geçerli.'
+    if id in GUVERTE: bas += ' Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.'
     p = [bas] + ([KAMERA] if id in GUVERTE else []) + ['Sahne: ' + metin]
     if kimler:
         n = {1:'bir',2:'iki',3:'üç',4:'dört',5:'beş',6:'altı',7:'yedi',8:'sekiz'}[len(kimler)]
@@ -70,7 +71,7 @@ def komut(tur, metin, kimler, id):
     else: p.append('Referanstaki karakterleri bu sahneye koyma.')
     p.append(('' if id == 'k1' else 'Yatay resim, 16:9. ') + 'Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.')
     return '\n\n'.join(p)
-veri = [dict(b=s[0], id=s[1], ad=s[2], ek=EK[s[3]], hazir=s[1] in HAZIR, p=komut(s[3], s[4], s[5] if len(s) > 5 else [], s[1])) for s in S]
+veri = [dict(b=s[0], id=s[1], ad=s[2], ek=EK[s[3]] + (' + güverte' if s[1] in GUVERTE else ''), hazir=s[1] in HAZIR, p=komut(s[3], s[4], s[5] if len(s) > 5 else [], s[1])) for s in S]
 md, son = ['# Birinci kitap: sahne komutları', '', 'Bu dosya `gorsel/sahneler.py` ile üretilir. Yeni resimler `gorsel/kitap-1/` klasörüne sahne numarasıyla konur.'], ''
 for v in veri:
     if v['b'] != son: md += ['', '## ' + v['b']]; son = v['b']

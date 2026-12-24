@@ -39,10 +39,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-2 DANGIRT!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -60,10 +60,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-3 Işıklı taş
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -79,10 +79,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-4 Bağ bitmedi!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -99,10 +99,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-5 Tedbir alıyorum!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -159,7 +159,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + Hoca-Hekim
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hoca'nın kitap dolu, loş kamarası. Üç mum az önce sönmüş, dumanları tütüyor; kapıdan gelen ışık odayı aydınlatıyor. Kırmızı biber bulutu, kuş gibi uçuşan kitap sayfaları, yuvarlanan bakır bir tas.
 
@@ -178,7 +178,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + Hoca-Hekim
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hekim'in bembeyaz, tertemiz odası. Köşede komik, hiç korkutucu olmayan, güler yüzlü bir öğretim iskeleti ayakta duruyor.
 
@@ -196,7 +196,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + Hoca-Hekim
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Aynı beyaz oda, az sonrası. Kemikler yere dağılmış, masadaki hokka devrilmiş, lacivert mürekkep her yere akmış.
 
@@ -356,10 +356,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-2 Kaçak kazanlar
-Yüklenecek: tayfa + Hoca-Hekim
+Yüklenecek: tayfa + Hoca-Hekim + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -376,10 +376,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-3 Beni dinleyin!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -395,10 +395,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-4 Ama tuttum
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -431,10 +431,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 6. Kazanla Denizin Dibine
 
 ### 6-1 Koca Kazan
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -507,10 +507,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 7. Martı, Taş ve Bir Bardak Su
 
 ### 7-1 Martı avı
-Yüklenecek: tayfa + Hoca-Hekim
+Yüklenecek: tayfa + Hoca-Hekim + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -529,10 +529,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-2 Bilimsel yöntem
-Yüklenecek: tayfa + Hoca-Hekim
+Yüklenecek: tayfa + Hoca-Hekim + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -549,10 +549,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-3 PLOP!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -586,10 +586,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-5 Sen aslında ne diyecektin?
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -611,10 +611,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-6 Havada ayaklar
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -630,10 +630,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-7 Altın tüy
-Yüklenecek: tayfa
+Yüklenecek: tayfa + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
