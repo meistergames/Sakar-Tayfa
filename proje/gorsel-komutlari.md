@@ -41,7 +41,9 @@ Resimde hiçbir yazı olmasın.
 Yüklediğim resimdeki [DORUK] karakterini aynen koru: aynı yüz, aynı saç, aynı kıyafet, aynı üslup. Krem arka planda yalnızca onu çiz: solda önden tam boy, ortada yandan tam boy, sağda üç yüz ifadesi: şaşkın, gülen, üzgün. Yazı olmasın.
 
 ## Durum (24 Aralık 2026)
-- **`gorsel/referans/tayfa-v2.png`: ana referans adayı.** Düzeltilmiş hâli, bütün sahneler buna dayanacak.
+- **`gorsel/referans/tayfa-v2-isimli.png`: ana referans.** Sahne komutlarına HER ZAMAN bu yüklenir. İsimsiz resimle Gemini karakterleri karıştırdı (ilk kayan Reis denemesi: biberli Doruk yerine İnci, tünekte Paşa yerine martı).
+- `gorsel/referans/tayfa-v2.png`: aynı resmin isimsiz hâli.
+- Kural: komutta her karakterin adının yanına kısa görünüş tarifi yazılır, sahnede olmayacaklar da belirtilir.
 - `gorsel/referans/tayfa-v1.jpg`: ilk sürüm.
 - `gorsel/arsiv-gpt/`: ChatGPT denemeleri. Işık ve hareket için örnek; karakterler için referans değil (kıyafetler ve yüzler sahneden sahneye değişiyor).
 
@@ -56,10 +58,18 @@ Bu resim çok güzel oldu. Üslup, düzen, renkler ve diğer her şey aynen kals
 6. MARTI: Başındaki denizci şapkasını kaldır, yerine küçük, yuvarlak, düz beyaz örgü bir takke koy. Bakışı yaramaz olsun.
 Yazı olmasın.
 
-## 4. Deneme sahnesi: kayan Reis (1. kitap, 3. bölüm)
+## 4. Deneme sahnesi: kayan Reis (1. kitap, 3. bölüm), 2. sürüm
 
-Ek: tayfa-v2.png
+Ek: tayfa-v2-isimli.png
 
-Yüklediğim resim karakter referansımız. Karakterleri aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. Karakterleri yan yana dizme, şu sahnenin içinde çiz:
-Reis'in kamarası, gece değil gündüz, pencereden sıcak ışık giriyor. Yerde devrilmiş bir testi ve yayılmış altın renkli zeytinyağı var. REİS yağın üstünde, buzda kayar gibi odanın bir ucundan öbürüne kayıyor. Dimdik ve son derece sakin; bir eli arkasında, öbür eliyle pirinç dürbünü gözüne tutuyor, sanki her şeyi planlamış. Başında şapka gibi duran bir harita var, kızıl sakalından yağ damlıyor. Çevresinde haritalar kuş sürüsü gibi uçuşuyor, mürekkep hokkası devriliyor. Kapının yanında DORUK ağzı açık bakıyor; saçı, kaşları ve yüzü kırmızı biber tozundan kıpkırmızı. Omzunda İNCİ iki eliyle ağzını kapatmış gülüyor. Pencerenin yanındaki tünekte PAŞA tüylerini kabartmış.
-Sahnede yalnızca bu dört karakter olsun. Hareketli, komik bir an. Yatay resim, 16:9. Yazı olmasın.
+İlk resim karakter referansımız. Her karakterin adı altında ya da üstünde yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+
+Sahne: Reis'in kamarası, gündüz, pencereden sıcak ışık giriyor. Yerde devrilmiş bir testi ve yayılmış altın renkli zeytinyağı var. Duvardaki haritalar hayalî adaları gösteriyor, gerçek dünya haritası değil.
+
+Sahnede yalnızca dört karakter var:
+1. REİS (kızıl sakallı, yeşil kaftanlı kaptan), ortada: Yağın üstünde, buzda kayar gibi kayıyor. İki ayağı da yerde, gövdesi hafif geriye yatık, kaftanının etekleri arkaya uçuşuyor. Yüzü son derece sakin. Bir eli arkasında, öbür eliyle dürbünü gözüne tutuyor. Başında şapka gibi duran bir harita var, sakalından yağ damlıyor.
+2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu), solda kapının önünde ayakta: Ağzı açık, şaşkın bakıyor. Saçı, kaşları ve yüzü kırmızı biber tozuyla kaplı.
+3. İNCİ (yeşil elbiseli, el kadar küçük peri), Doruk'un omzunun üstünde uçuyor: Yüzü temiz, iki eliyle ağzını kapatmış gülüyor. Boyu Doruk'un başından küçük.
+4. PAŞA (yeşil papağan), sağda pencerenin yanındaki tünekte: Tüylerini kabartmış, şaşkın.
+
+Martı ve diğer tayfa bu sahnede yok. Haritalar kuş sürüsü gibi uçuşuyor, mürekkep hokkası devriliyor. Hareketli, komik bir an. Yatay resim, 16:9. Yazı olmasın.
