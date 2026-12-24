@@ -39,17 +39,17 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-2 DANGIRT!
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Sabah ışığı. Önde, yakınımızda, bir kova büyük bir gürültüyle devrilmiş; su dört bir yana sıçrıyor ve güneşte altın gibi parlıyor. Komik, hareketli bir an.
 
 Sahnede yalnızca dört karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Önde, resmin ortasında, devrilen kovanın yanında dizlerinin üstüne çökmüş, iki tahtanın arasından sızan küçük bir ışığa merakla bakıyor.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Önde, resmin ortasında, devrilen kovanın yanında dizlerinin üstüne çökmüş, iki tahtanın arasından sızan küçük bir ışığa merakla bakıyor.
 2. USTA (kasketli, siyah bıyıklı, deri önlüklü): Hemen arkasında ayakta, tokmağını havada tutmuş, kızmakla gülmek arasında kalmış.
 3. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Arkada oturmuş ağ örüyor, başını bile kaldırmıyor.
 4. KAYA (lacivert yelekli, kısa sakallı, ince): En arkada, küçük görünüyor, dümenin başında gülüyor.
@@ -60,20 +60,18 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-3 Işıklı taş
-Yüklenecek: tayfa + güverte
+Yüklenecek: Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
-BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
-
-Sahne: Yakın plan. Güvertede, bir fıçının gölgesinde. Ortası delik ince bir taş halkanın altın ışığı yüzleri aydınlatıyor.
+Sahne: Çok yakın plan, yalnızca iki yüz ve bir avuç. Doruk bir fıçının arkasına çömelmiş, omuzlarından yukarısı görünüyor. Arkada fıçı tahtaları ve biraz deniz, bulanık ve sade. Sabah ama fıçının gölgesi loş; taşın altın ışığı iki yüzü de alttan aydınlatıyor. Gizli bir an gibi.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca iki karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Işıklı taş halkayı açık avucunun içinde tutuyor, gözleri kocaman, hayran.
-2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, parmağını dudağına götürmüş, "sakla" diyor.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Işıklı taş halkayı açık avucunun içinde tutuyor, gözleri kocaman, hayran.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Doruk'un yüzünün hemen yanında havada uçuyor, karttaki gibi tam boy görünüyor; parmağını dudağına götürmüş, "sakla" diyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -81,10 +79,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-4 Bağ bitmedi!
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -94,7 +92,7 @@ IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir ta
 
 Sahnede yalnızca üç karakter var:
 1. ALEMDAR (kırmızı alın bağlı, sırım gibi): Belinden halata bağlı, havada baş aşağı sallanıyor; yüzü kıpkırmızı ama kararlı, bir yelken bağını düğümlüyor.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Aşağıda, ayağı yerdeki halata dolanmış, elindeki bardaktan su havaya kavis çizerek fırlıyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Aşağıda, ayağı yerdeki halata dolanmış, elindeki bardaktan su havaya kavis çizerek fırlıyor.
 3. MARTI (beyaz martı): Tepede uçuyor, gagasında parlayan küçük bir taş var; başında takke YOK.
 
 Diğer karakterler bu sahnede yok.
@@ -103,10 +101,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-5 Tedbir alıyorum!
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -114,7 +112,7 @@ Sahne: Güvertede büyük bir turşu fıçısı. Çevreye turşu suyu ve salatal
 
 Sahnede yalnızca iki karakter var:
 1. KORKUT (tombul, çizgili gömlekli): Fıçının içinde, kapağı başının üstünde azıcık aralamış; yalnız korkulu gözleri ve bir turşu salatalık tutan eli görünüyor.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Fıçının yanında eğilmiş, elinde yarısı boş bardak, kapağa tıklatıyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Fıçının yanında eğilmiş, elinde yarısı boş bardak, kapağa tıklatıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -122,17 +120,17 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-6 HAPŞU!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Ocakçı'nın dar, sıcak mutfağı: fokurdayan kazan, tavandan sarkan biber ve sarımsak dizileri, raflarda kavanozlar. Mutfağı kırmızı biber tozundan bir bulut kaplamış. Kazandan çıkan buhar tavanda kanatlı bir at biçimini almış.
 
 Sahnede yalnızca üç karakter var:
 1. OCAKÇI (beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı): Gözleri kapalı, bütün gövdesiyle hapşırıyor; gül biçiminde oyulmuş havuç elinden fırlayıp uçuyor.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Kırmızı toza bulanmış, o da hapşırıyor.
-3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Buhardan atın yanında, kollarını hayranlıkla açmış.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Kırmızı toza bulanmış, o da hapşırıyor.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Buhardan atın yanında, kollarını hayranlıkla açmış.
 
 Diğer karakterler bu sahnede yok.
 
@@ -142,15 +140,15 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 2. Hoca, Hekim ve Boş Bardak
 
 ### 2-1 Hocaya!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Geminin alt katına inen dar merdiven, fener ışığı, büyük bir telaş.
 
 Sahnede yalnızca üç karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): İki kolundan tutulmuş, ayakları havada; elindeki dolu bardağı dimdik tutuyor, tek damla dökülmüyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): İki kolundan tutulmuş, ayakları havada; elindeki dolu bardağı dimdik tutuyor, tek damla dökülmüyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 2. KORKUT (tombul, çizgili gömlekli): Bir kolundan çekiyor, başını tavandaki kirişe çarpmak üzere.
 3. ALEMDAR (kırmızı alın bağlı, sırım gibi): Öbür kolundan çekiyor, koşar adım.
 
@@ -160,10 +158,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-2 Uçan takke
-Yüklenecek: tayfa + Hoca-Hekim
+Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hoca'nın kitap dolu, loş kamarası. Üç mum az önce sönmüş, dumanları tütüyor; kapıdan gelen ışık odayı aydınlatıyor. Kırmızı biber bulutu, kuş gibi uçuşan kitap sayfaları, yuvarlanan bakır bir tas.
 
@@ -171,7 +169,7 @@ Sahnede yalnızca dört karakter var:
 1. HOCA (çok uzun ak sakallı, ufak tefek ihtiyar): Var gücüyle hapşırıyor; beyaz takkesi başından fırlamış, tavana uçuyor; uzun sakalı savrulmuş, Alemdar'ın bacağına dolanmış.
 2. ALEMDAR (kırmızı alın bağlı, sırım gibi): Bacağına dolanan sakaldan kurtulmaya çalışıyor.
 3. KORKUT (tombul, çizgili gömlekli): Kaçarken kapı sanıp bir dolabın içine dalıyor.
-4. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Ortada, şaşkın ama bardağı dimdik tutuyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+4. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Ortada, şaşkın ama bardağı dimdik tutuyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 
 Diğer karakterler bu sahnede yok.
 
@@ -179,16 +177,16 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-3 İskeletle tokalaşma
-Yüklenecek: tayfa + Hoca-Hekim
+Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hekim'in bembeyaz, tertemiz odası. Köşede komik, hiç korkutucu olmayan, güler yüzlü bir öğretim iskeleti ayakta duruyor.
 
 Sahnede yalnızca üç karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Bir elinde dolu bardak, öbür eliyle iskeletin elini kibarca sıkıyor; iskeletin kolu yerinden çıkmış, elinde kalmış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
-2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, elini ağzına götürmüş.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Bir elinde dolu bardak, öbür eliyle iskeletin elini kibarca sıkıyor; iskeletin kolu yerinden çıkmış, elinde kalmış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Omzunda, elini ağzına götürmüş.
 3. HEKİM (bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf): Masasında deftere yazıyor, henüz fark etmemiş.
 
 Diğer karakterler bu sahnede yok.
@@ -197,16 +195,16 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-4 Hık!
-Yüklenecek: tayfa + Hoca-Hekim
+Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Aynı beyaz oda, az sonrası. Kemikler yere dağılmış, masadaki hokka devrilmiş, lacivert mürekkep her yere akmış.
 
 Sahnede yalnızca üç karakter var:
 1. HEKİM (bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf): Yerde oturuyor, başında şapka gibi iskelet kafası, beyaz pantolonu mürekkep içinde; bir bardak suyu kafasına dikmiş içiyor.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Boş kalan eli havada, "olmaz!" der gibi. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Boş kalan eli havada, "olmaz!" der gibi. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 3. KORKUT (tombul, çizgili gömlekli): Kapıda dizini tutmuş, yüzü ekşimiş.
 
 Diğer karakterler bu sahnede yok.
@@ -215,16 +213,16 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-5 On testi
-Yüklenecek: tayfa
+Yüklenecek: Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Geminin karanlık ambarı. Duvar dibinde yan yana birbirinin aynı on toprak testi. Yalnız bir tanesinin karnında küçük bir zeytin dalı resmi var.
 
 Sahnede yalnızca iki karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Cebinden tavana altın bir ışık vuruyor; başını kaldırmış tavana bakıyor, eli ise bakmadan zeytin dallı testiyi kavramış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
-2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): O da tavandaki ışığa bakıyor.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Cebinden tavana altın bir ışık vuruyor; başını kaldırmış tavana bakıyor, eli ise bakmadan zeytin dallı testiyi kavramış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): O da tavandaki ışığa bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -234,17 +232,17 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 3. Zeytin Tadında
 
 ### 3-1 Bu su... zeytin tadında
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Reis'in kamarası: duvarlarda hayalî ada haritaları, masa, kırmızı halı, demir kulplu büyük sandık.
 
 Sahnede yalnızca üç karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Elinde toprak testi, yanakları iki balon gibi şişmiş, gözleri yavaşça büyümüş, sakalından altın damlalar süzülüyor; yine de dimdik ve ağırbaşlı.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Karşısında, yutkunuyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
-3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Doruk'un kulağının arkasına saklanmış.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Karşısında, yutkunuyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Doruk'un kulağının arkasına saklanmış.
 
 Diğer karakterler bu sahnede yok.
 
@@ -259,19 +257,19 @@ BU SAHNE HAZIR. Beğendiğimiz resim: gorsel/kitap-1/3-2-kayan-reis.png
 ```
 
 ### 3-3 İki taş
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Reis'in dağınık kamarası, loş. Yerde açık bir sandık ve balık derisine çizilmiş eski bir harita: üstünde ortası delik bir taş ve deniz altında kubbeli bir şehir resmi. Bütün ışık taşlardan geliyor.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca üç karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Dizlerinin üstünde, avucunda ışıklı delikli taşı uzatıyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Dizlerinin üstünde, avucunda ışıklı delikli taşı uzatıyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 2. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Karşısında dizlerinin üstüne çökmüş, avucunda aynı taşın eşi; ilk defa şaşkın, gözleri yumuşak.
-3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): İki taşın arasındaki ışığa bakıyor.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): İki taşın arasındaki ışığa bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -279,16 +277,16 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 3-4 Bizi görüyorlar mı?
-Yüklenecek: tayfa
+Yüklenecek: Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Gece. Doruk'un küçük kamarası, yuvarlak bir pencere. Dışarıda kapkara deniz; suyun çok derininde sıra sıra yüzlerce minik pencere ışığı yanıyor, batık bir şehir gibi. Sessiz, büyülü.
 
 Sahnede yalnızca iki karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Yatağında dizlerinin üstünde, burnunu cama dayamış, yüzüne ışık vuruyor; saçı artık temiz ve siyah.
-2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, o da dışarı bakıyor.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Yatağında dizlerinin üstünde, burnunu cama dayamış, yüzüne ışık vuruyor; saçı artık temiz ve siyah.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Omzunda, o da dışarı bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -298,16 +296,16 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 4. Reis'in Kırk Yıllık Sırrı
 
 ### 4-1 Tepsiye bakma
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Şafak, Reis'in kapısının önü, gökyüzü lacivertten pembeye dönüyor.
 
 Sahnede yalnızca iki karakter var:
 1. USTA (kasketli, siyah bıyıklı, deri önlüklü): İçinde üç cam çay bardağı olan tepsiyi başının üstüne kaldırmış, endişeli.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Ellerini arkasında kavuşturmuş, bakmamaya çalışıyor ama gözü tepside.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Ellerini arkasında kavuşturmuş, bakmamaya çalışıyor ama gözü tepside.
 
 Diğer karakterler bu sahnede yok.
 
@@ -328,17 +326,17 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 4-3 Güney!
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Reis'in kamarası, sabah güneşi. Üç çay bardağı havada dönüyor, çaylar savruluyor.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca dört karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Pencerenin önünde, elinde ateş gibi parlayan iki taş, sevinçle dönerken dirseği tepsiye çarpmış.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Pencerenin önünde, elinde ateş gibi parlayan iki taş, sevinçle dönerken dirseği tepsiye çarpmış.
 2. KAYA (lacivert yelekli, kısa sakallı, ince): İki elinde birer bardak, ikisini de havada yakalamış, kendinden memnun.
 3. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Üçüncü bardak tam avucuna konmuş, sakin sakin bir yudum alıyor.
 4. PAŞA (yeşil papağan): Tüneğinde üstüne çay sıçramış, tüyleri diken diken, çok öfkeli.
@@ -384,17 +382,17 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-3 Beni dinleyin!
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Fırtına, sis, iki yandan yaklaşan kara kayalar. Suyun altında kıvrılıp giden bir yol gibi sıra sıra altın ışıklar.
 
 Sahnede yalnızca iki karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Küpeştede, avazı çıktığı kadar bağırıyor ve suyun altındaki ışıklı yolu gösteriyor; ilk defa çok kararlı.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Küpeştede, avazı çıktığı kadar bağırıyor ve suyun altındaki ışıklı yolu gösteriyor; ilk defa çok kararlı.
 2. KAYA (lacivert yelekli, kısa sakallı, ince): Dümende, plan kâğıtlarını rüzgâra bırakmış, Doruk'a güvenle bakıyor.
 
 Diğer karakterler bu sahnede yok.
@@ -403,10 +401,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-4 Ama tuttum
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -416,7 +414,7 @@ Sahnede yalnızca dört karakter var:
 1. USTA (kasketli, siyah bıyıklı, deri önlüklü): Zincirin başında, ayaklarını yere dayamış, Korkut'un kuşağını tutuyor.
 2. KORKUT (tombul, çizgili gömlekli): Yüzüstü uzanmış, çok korkuyor ama Akman'ın ayak bileğini iki eliyle sımsıkı tutuyor.
 3. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Uzanmış, Doruk'un gömleğini yakasından yakalamış.
-4. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Küpeştenin üstünde havada, onlara uzanıyor.
+4. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Küpeştenin üstünde havada, onlara uzanıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -439,10 +437,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 6. Kazanla Denizin Dibine
 
 ### 6-1 Koca Kazan
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -451,7 +449,7 @@ Sahne: Güverte, güneşli. Ortada bir insan boyunda, pırıl pırıl kocaman ba
 Sahnede yalnızca üç karakter var:
 1. OCAKÇI (beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı): Kazana iki koluyla sarılmış, vermek istemiyor.
 2. USTA (kasketli, siyah bıyıklı, deri önlüklü): Kazanı göstererek sabırla anlatıyor, elinde halat.
-3. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Yalvaran, ışıl ışıl gözlerle Ocakçı'ya bakıyor.
+3. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Yalvaran, ışıl ışıl gözlerle Ocakçı'ya bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -459,18 +457,18 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 6-2 Ahtapotun selamı
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Denizin altı, lacivert su, yukarıdan ışık huzmeleri. Ters çevrilmiş koca bakır kazan halatla aşağı iniyor; içi hava dolu, yandan kesit gibi içi görünüyor. Kazanın üstüne neşeli bir ahtapot yapışmış, kollarıyla selam veriyor. Çevrede şaşkın balıklar.
 
 Sahnede yalnızca dört karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Kazanın içinde, sıkışık ama ağırbaşlı.
 2. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Kazanın içinde, sakin, elinde ağı.
-3. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Kazanın içinde, küçük yuvarlak pencereden ahtapota el sallıyor; belinde bir sürü düğümlü halat.
-4. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Doruk'un cebinden başını çıkarmış.
+3. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Kazanın içinde, küçük yuvarlak pencereden ahtapota el sallıyor; belinde bir sürü düğümlü halat.
+4. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Doruk'un cebinden başını çıkarmış.
 
 Diğer karakterler bu sahnede yok.
 
@@ -478,17 +476,17 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 6-3 Sakalın zeytin kokusu
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Yakın plan, ters çevrilmiş kazanın içi. Alttaki sudan iri, kalın dudaklı, meraklı bir orfoz balığı başını çıkarmış.
 
 Sahnede yalnızca üç karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Sakalının ucunu orfoz ısırmış çekiyor; yüzü hâlâ sakin, yalnız tek kaşı kalkık.
 2. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Telaşsız, ağını balığın gözü önünde sallıyor.
-3. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Gülmemek için ağzını tutuyor.
+3. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Gülmemek için ağzını tutuyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -496,10 +494,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 6-4 Üç oyuk
-Yüklenecek: tayfa
+Yüklenecek: tayfa + Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Denizin dibi. Midyeler ve mercanlarla kaplı dev bir taş kapı. Kapıda yan yana üç yuvarlak oyuk: ikisinde ışıklı delikli taşlar yanıyor, üçüncüsü boş ve karanlık. Kapının ardında şehrin birkaç penceresi yanmış, sönmek üzere. Önde kazan asılı duruyor.
 
@@ -507,7 +505,7 @@ IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir ta
 
 Sahnede yalnızca iki karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Kazanın içinde, üzgün, başı öne eğik.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Kazanın içinde, Reis'in kocaman elini tutmuş.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Kazanın içinde, Reis'in kocaman elini tutmuş.
 
 Diğer karakterler bu sahnede yok.
 
@@ -561,10 +559,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-3 PLOP!
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -573,9 +571,9 @@ Sahne: Güverte, birdenbire sessizlik. Yakın plan, öğleden sonra ışığı.
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca üç karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Güvertenin ortasında kıpırdamadan oturuyor, iki eliyle bir bardak suyu dimdik tutuyor, gözlerini yukarı kaldırmış.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Güvertenin ortasında kıpırdamadan oturuyor, iki eliyle bir bardak suyu dimdik tutuyor, gözlerini yukarı kaldırmış.
 2. MARTI (beyaz martı): Doruk'un kafasına konmuş, başında beyaz takke, gagasını bardağa daldırmış; ışıklı taş suya yeni düşmüş, bardağın içinde parlıyor.
-3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Yanda, "kıpırdama" diye fısıldıyor.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Yanda, "kıpırdama" diye fısıldıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -583,16 +581,16 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-4 Su iyesi
-Yüklenecek: tayfa
+Yüklenecek: Doruk-İnci
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Denizin dibi, bütün pencereleri yanmış ışıl ışıl Yadakent. Dev taş kapı açılmış. Kapıdan sudan yapılmış, yarı saydam, saçları deniz otu gibi dalgalanan, inci gözlü, iyi yürekli bir kadın çıkmış: SU İYESİ. Önde ters duran bakır kazan.
 
 Sahnede yalnızca iki karakter var:
-1. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Kazanın küçük penceresinde, su iyesi ona gülümsüyor; yanakları iyice pembe, inanamıyor.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): İnci'nin yanında, sevinçle bir ona bir su iyesine bakıyor.
+1. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Kazanın küçük penceresinde, su iyesi ona gülümsüyor; yanakları iyice pembe, inanamıyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): İnci'nin yanında, sevinçle bir ona bir su iyesine bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -600,10 +598,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-5 Sen aslında ne diyecektin?
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -611,7 +609,7 @@ Sahne: Akşam, güverte, fener ışığı, altından ışıldayan sakin deniz. B
 
 Sahnede yalnızca sekiz karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Doruk'un boyuna kadar eğilmiş, dikkatle dinliyor.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Ortada, biraz utangaç, ağzını açmış konuşmak üzere.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Ortada, biraz utangaç, ağzını açmış konuşmak üzere.
 3. USTA (kasketli, siyah bıyıklı, deri önlüklü): Arkada, gururlu, gözleri dolu.
 4. KAYA (lacivert yelekli, kısa sakallı, ince): Gülümsüyor.
 5. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Kollarını kavuşturmuş dinliyor.
@@ -625,10 +623,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-6 Havada ayaklar
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -636,7 +634,7 @@ Sahne: Aynı akşam, fener ışığı, yakın plan, sade arka plan.
 
 Sahnede yalnızca iki karakter var:
 1. USTA (kasketli, siyah bıyıklı, deri önlüklü): Oğluna öyle sıkı sarılmış ki onu yerden kaldırmış, gözleri kapalı.
-2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Ayakları havada, babasının boynuna sarılmış, gülüyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Ayakları havada, babasının boynuna sarılmış, gülüyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -644,18 +642,18 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-7 Altın tüy
-Yüklenecek: tayfa + güverte
+Yüklenecek: tayfa + Doruk-İnci + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güverte, akşam ışığı. Yine devrilmiş bir kova, yine dört yana akan su. İki tahtanın arasında altın gibi parlayan küçük bir tüy.
 
 Sahnede yalnızca üç karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Dizlerinin üstüne çökmüş, tüye eğilmiş, yüzüne altın ışık vuruyor.
-2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, heyecanlı.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Dizlerinin üstüne çökmüş, tüye eğilmiş, yüzüne altın ışık vuruyor.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Omzunda, heyecanlı.
 3. USTA (kasketli, siyah bıyıklı, deri önlüklü): Arkada, başını iki yana sallıyor ama gülüyor.
 
 Diğer karakterler bu sahnede yok.
@@ -666,18 +664,18 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## Kapak
 
 ### k1 Birinci kitabın kapağı
-Yüklenecek: tayfa + gemi
+Yüklenecek: tayfa + Doruk-İnci + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Çocuk kitabı kapağı. Dikey resim, 3:4. Üst üçte birinde başlık için sakin, boş, açık renkli gökyüzü bırak. Arkada Talih Kuşu ve gün batımı, suyun altında belli belirsiz ışıklı kubbeler.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca beş karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Önde ortada, dolu bir bardak suyu iki eliyle dimdik tutuyor, gözü yukarıdaki martıda; bir ayağı devrilmek üzere olan kovaya değiyor.
-2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda gülüyor.
+1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Önde ortada, dolu bir bardak suyu iki eliyle dimdik tutuyor, gözü yukarıdaki martıda; bir ayağı devrilmek üzere olan kovaya değiyor.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Omzunda gülüyor.
 3. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Arkasında, elleri arkasında, tek kaşı kalkık.
 4. MARTI (beyaz martı): Tepede uçuyor, gagasında ışıklı taş, başında takke YOK.
 5. KORKUT (tombul, çizgili gömlekli): Bir fıçıdan başını çıkarmış.
