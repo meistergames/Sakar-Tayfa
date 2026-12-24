@@ -7,7 +7,7 @@ KIM = dict(
  REİS='kızıl sakallı, yeşil kaftanlı kaptan', KAYA='lacivert yelekli, kısa sakallı, ince', AKMAN='koyu yeşil gömlekli, kaşı yara izli avcı',
  KORKUT='tombul, çizgili gömlekli', ALEMDAR='kırmızı alın bağlı, sırım gibi', OCAKÇI='beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı', PAŞA='yeşil papağan', MARTI='beyaz martı',
  HOCA='çok uzun ak sakallı, ufak tefek ihtiyar', HEKİM='bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf')
-HAZIR = {'h1', 'h2', '3-2'}  # onaylanan resimlerin numaraları
+HAZIR = {'h1', 'h2', '1-1', '3-2'}  # onaylanan resimlerin numaraları
 TOZ = 'Saçı ve kaşları kırmızı biber tozuyla kaplı.'
 S = [
  ('Hazırlık', 'h1', 'Yan karakterler', None, '''Bu resim karakter referansımız. Üslubu, çizgisi, renkleri ve düz krem arka planı aynen koru, ama bu karakterleri çizme. Aynı düzende iki YENİ karakter çiz, yan yana, tam boy, önden, aralarında boşluk:
@@ -57,7 +57,7 @@ EK = {'': 'tayfa', 'gemi': 'tayfa + gemi', 'yan': 'tayfa + Hoca-Hekim', None: 't
 def komut(tur, metin, kimler, id):
     if tur is None or kimler == 'HAZIR': return metin
     bas = 'Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.'
-    if tur == 'gemi': bas += ' İkinci resim gemimiz Talih Kuşu, onu da aynen koru.'
+    if tur == 'gemi': bas += ' İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.'
     if tur == 'yan': bas += ' İkinci resimdeki HOCA ve HEKİM için de aynısı geçerli.'
     p = [bas, 'Sahne: ' + metin]
     if kimler:

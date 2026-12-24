@@ -29,7 +29,7 @@ Gemiyi yandan ve biraz yukarıdan, güvertesi de görünecek biçimde göster. D
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Açık denizde sabah. Talih Kuşu küçük dalgaların üstünde tek başına ilerliyor. Gökyüzü şeftali rengi, güneş yeni doğuyor. Denizde meraklı balıklar başını çıkarmış. Resmin üst yarısı sakin gökyüzü olsun.
 
@@ -42,7 +42,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Talih Kuşu'nun güvertesi, sabah ışığı. Bir kova devrilmiş, su dört bir yana sıçrıyor ve güneşte altın gibi parlıyor.
 
@@ -78,7 +78,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Güverte ve büyük direk, dikey bir hareket var. Direkten sarkan halat yaylanıyor.
 
@@ -338,7 +338,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Fırtına öncesi. Kurşuni gökyüzü, sis. Ufukta omuz omuza yedi dev kara kaya, her birinin biçimi inatçı bir ihtiyar yüzünü andırıyor. Talih Kuşu onların önünde minicik, onlara doğru gidiyor. Kimse seçilmiyor.
 
@@ -405,7 +405,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Fırtına bitmiş, deniz cam gibi. Suyun hem üstü hem altı görünüyor: yukarıda Talih Kuşu ve küpeşteden aşağı bakan küçücük insanlar, aşağıda yosun tutmuş kubbeleri, kuleleri ve birkaç solgun ışıklı penceresiyle kocaman uyuyan bir şehir. Görkemli, sessiz.
 
@@ -607,7 +607,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Güverte, akşam ışığı. Yine devrilmiş bir kova, yine dört yana akan su. İki tahtanın arasında altın gibi parlayan küçük bir tüy.
 
@@ -627,7 +627,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu, onu da aynen koru.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Çocuk kitabı kapağı. Dikey resim, 3:4. Üst üçte birinde başlık için sakin, boş, açık renkli gökyüzü bırak. Arkada Talih Kuşu ve gün batımı, suyun altında belli belirsiz ışıklı kubbeler.
 
