@@ -18,7 +18,7 @@ SOLDAN SAĞA:
 3. USTA: Doruk'un babası, 45 yaşlarında, geniş omuzlu, babacan. Kalın siyah bıyık, kasket, kıvrık kollar, deri önlük. Elinde tahta tokmak. Hem kızgın hem gülmek üzere.
 4. REİS: Kaptan. En uzunları, dimdik, sakin. Göğsüne inen kızıl sakal, koyu deniz yeşili uzun kaftan, kiremit kırmızısı kuşak. Elleri arkasında, tek kaşı kalkık.
 5. KAYA: 45 yaşlarında, ince, zeki bakışlı, kısa koyu sakallı, şakakları hafif kır. Yarım, alaycı bir gülümseme. Soluk lacivert yelek, koltuğunun altında rulo harita.
-6. AKMAN: Avcı. Güneşten yanmış yüz, kısık dikkatli gözler, sakalsız. Koyu yeşil kıyafet, omzunda balık ağı. Sessiz ve sakin.
+6. AKMAN: Avcı, 45 yaşlarında, karizmatik. Güneşten yanmış yüz, güçlü çene, kısa kirli sakal, geriye taranmış koyu saç, bir kaşında ince yara izi, keskin ve sakin bakış. Koyu yeşil kıyafet, omzunda balık ağı. Sessiz ve sakin.
 7. KORKUT: Tombul, kısa boylu, tedirgin. Çizgili gömlek. Yanında turşu fıçısı duruyor, bir eli fıçının kapağında, öbür elinin işaret parmağı havada.
 8. ALEMDAR: 40 yaşlarında, sırım gibi, çevik, kısa sakallı. Alnında kırmızı bez bağlı. Dişlerinin arasında bir ip, belinde halat.
 9. OCAKÇI: Aşçı. Yuvarlak burun, kıvrık bıyık, beyaz başlık, lekeli önlük. Bir elinde kepçe, öbür elinde gül biçiminde oyulmuş havuç.
@@ -32,9 +32,8 @@ Resimde hiçbir yazı, harf, numara ya da imza olmasın. Tam olarak dokuz karakt
 Aynı üslupta, aynı renklerle ve aynı düzende ikinci bir karakter resmi çiz. Önceki resimdeki karakterler olmasın, yalnızca şunlar olsun, soldan sağa:
 1. HOCA: Yaşlı, ufak tefek. Sakalı o kadar uzun ki ucu kuşağına sokulu. Başında takke yerine çizgili bir çorap var, ucu ensesinden sarkıyor.
 2. HEKİM: Zayıf, titiz, bembeyaz kıyafetli, yuvarlak gözlüğü burnunun ucunda. Elinde büyük bir kelebek ağı.
-3. PAŞA: Tünekte oturan, kendini beğenmiş yeşil bir papağan.
-4. KEÇİ: Beyaz bir keçi. Üstünde insan pantolonu var, çok ciddi bakıyor.
-5. TEPECİK: Ağaç boyunda bir dev çocuk, diğerlerinin yanında kocaman. Alnının ortasında tek, iri, bal renginde bir göz. Çilli yanaklar, utangaç gülümseme. Kucağında papatya desenli yorgan, elinde iğne. Korkutucu değil, çok sevimli.
+3. KEÇİ: Beyaz bir keçi. Üstünde insan pantolonu var, çok ciddi bakıyor.
+4. TEPECİK: Ağaç boyunda bir dev çocuk, diğerlerinin yanında kocaman. Alnının ortasında tek, iri, bal renginde bir göz. Çilli yanaklar, utangaç gülümseme. Kucağında papatya desenli yorgan, elinde iğne. Korkutucu değil, çok sevimli.
 Resimde hiçbir yazı olmasın.
 
 ## 3. Tek kişilik kart (köşeli yerleri değiştir)
@@ -51,5 +50,7 @@ Bu resim çok güzel oldu. Üslup, düzen, renkler ve diğer her şey aynen kals
 1. DORUK: Daha uzun boylu, ince ve sırık gibi olsun, başı Usta'nın çenesine gelsin. Tepesindeki tek tutam saç belirgin biçimde dimdik dursun. Gömleği daha bol olsun.
 2. ALEMDAR: Yaşı 40 civarı olsun, kısa koyu sakalı olsun. Zayıf ve çevik kalsın.
 3. KAYA: Usta ile yaşıt görünsün, 45 civarı. Saçı ve sakalı koyu, yalnızca şakakları kır olsun. Alaycı gülümsemesi biraz artsın.
-4. MARTI: Başındaki denizci şapkasını kaldır, yerine küçük, yuvarlak, düz beyaz örgü bir takke koy. Bakışı yaramaz olsun.
+4. AKMAN: Usta ile yaşıt görünsün, 45 civarı. Daha karizmatik olsun: güçlü çene, kısa kirli sakal, geriye taranmış hafif uzun koyu saç, bir kaşında ince eski bir yara izi, keskin ve sakin bakış. Dimdik ve kendinden emin dursun. Kıyafeti ve ağı aynı kalsın.
+5. PAŞA (yeni): Reis ile Kaya'nın arasına, ince bir tahta tünek üstüne yeşil bir papağan ekle. Göğsü kabarık, kendini beğenmiş, tek gözüyle Reis'e bakıyor. Kimsenin önünü kapatmasın, gerekirse karakterlerin arasını biraz aç.
+6. MARTI: Başındaki denizci şapkasını kaldır, yerine küçük, yuvarlak, düz beyaz örgü bir takke koy. Bakışı yaramaz olsun.
 Yazı olmasın.
