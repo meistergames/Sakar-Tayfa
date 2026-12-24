@@ -67,11 +67,13 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
-Sahne: Yakın plan. Güvertede, bir fıçının gölgesinde. Yassı, ortası delik, gri bir taş; içinde ateş böceği gibi altın bir ışık geziniyor ve yüzleri aydınlatıyor.
+Sahne: Yakın plan. Güvertede, bir fıçının gölgesinde. Ortası delik ince bir taş halkanın altın ışığı yüzleri aydınlatıyor.
+
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca iki karakter var:
-1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Taşı iki avucunun içinde tutuyor, gözleri kocaman, hayran.
-2. İNCİ (yeşil elbiseli, el kadar küçük peri): Omzunda, parmağını dudağına götürmüş, "sakla" diyor.
+1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Işıklı taş halkayı açık avucunun içinde tutuyor, gözleri kocaman, hayran.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, parmağını dudağına götürmüş, "sakla" diyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -87,6 +89,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güverte ve büyük direk, dikey bir hareket var. Direkten sarkan halat yaylanıyor.
+
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca üç karakter var:
 1. ALEMDAR (kırmızı alın bağlı, sırım gibi): Belinden halata bağlı, havada baş aşağı sallanıyor; yüzü kıpkırmızı ama kararlı, bir yelken bağını düğümlüyor.
@@ -128,7 +132,7 @@ Sahne: Ocakçı'nın dar, sıcak mutfağı: fokurdayan kazan, tavandan sarkan bi
 Sahnede yalnızca üç karakter var:
 1. OCAKÇI (beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı): Gözleri kapalı, bütün gövdesiyle hapşırıyor; gül biçiminde oyulmuş havuç elinden fırlayıp uçuyor.
 2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Kırmızı toza bulanmış, o da hapşırıyor.
-3. İNCİ (yeşil elbiseli, el kadar küçük peri): Buhardan atın yanında, kollarını hayranlıkla açmış.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Buhardan atın yanında, kollarını hayranlıkla açmış.
 
 Diğer karakterler bu sahnede yok.
 
@@ -184,7 +188,7 @@ Sahne: Hekim'in bembeyaz, tertemiz odası. Köşede komik, hiç korkutucu olmaya
 
 Sahnede yalnızca üç karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Bir elinde dolu bardak, öbür eliyle iskeletin elini kibarca sıkıyor; iskeletin kolu yerinden çıkmış, elinde kalmış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
-2. İNCİ (yeşil elbiseli, el kadar küçük peri): Omzunda, elini ağzına götürmüş.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, elini ağzına götürmüş.
 3. HEKİM (bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf): Masasında deftere yazıyor, henüz fark etmemiş.
 
 Diğer karakterler bu sahnede yok.
@@ -220,7 +224,7 @@ Sahne: Geminin karanlık ambarı. Duvar dibinde yan yana birbirinin aynı on top
 
 Sahnede yalnızca iki karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Cebinden tavana altın bir ışık vuruyor; başını kaldırmış tavana bakıyor, eli ise bakmadan zeytin dallı testiyi kavramış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
-2. İNCİ (yeşil elbiseli, el kadar küçük peri): O da tavandaki ışığa bakıyor.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): O da tavandaki ışığa bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -240,7 +244,7 @@ Sahne: Reis'in kamarası: duvarlarda hayalî ada haritaları, masa, kırmızı h
 Sahnede yalnızca üç karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Elinde toprak testi, yanakları iki balon gibi şişmiş, gözleri yavaşça büyümüş, sakalından altın damlalar süzülüyor; yine de dimdik ve ağırbaşlı.
 2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Karşısında, yutkunuyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
-3. İNCİ (yeşil elbiseli, el kadar küçük peri): Doruk'un kulağının arkasına saklanmış.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Doruk'un kulağının arkasına saklanmış.
 
 Diğer karakterler bu sahnede yok.
 
@@ -262,10 +266,12 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Reis'in dağınık kamarası, loş. Yerde açık bir sandık ve balık derisine çizilmiş eski bir harita: üstünde ortası delik bir taş ve deniz altında kubbeli bir şehir resmi. Bütün ışık taşlardan geliyor.
 
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
+
 Sahnede yalnızca üç karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Dizlerinin üstünde, avucunda ışıklı delikli taşı uzatıyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 2. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Karşısında dizlerinin üstüne çökmüş, avucunda aynı taşın eşi; ilk defa şaşkın, gözleri yumuşak.
-3. İNCİ (yeşil elbiseli, el kadar küçük peri): İki taşın arasındaki ışığa bakıyor.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): İki taşın arasındaki ışığa bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -282,7 +288,7 @@ Sahne: Gece. Doruk'un küçük kamarası, yuvarlak bir pencere. Dışarıda kapk
 
 Sahnede yalnızca iki karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Yatağında dizlerinin üstünde, burnunu cama dayamış, yüzüne ışık vuruyor; saçı artık temiz ve siyah.
-2. İNCİ (yeşil elbiseli, el kadar küçük peri): Omzunda, o da dışarı bakıyor.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, o da dışarı bakıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -328,6 +334,8 @@ Yüklenecek: tayfa
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.
 
 Sahne: Reis'in kamarası, sabah güneşi. Üç çay bardağı havada dönüyor, çaylar savruluyor.
+
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca dört karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Pencerenin önünde, elinde ateş gibi parlayan iki taş, sevinçle dönerken dirseği tepsiye çarpmış.
@@ -462,7 +470,7 @@ Sahnede yalnızca dört karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Kazanın içinde, sıkışık ama ağırbaşlı.
 2. AKMAN (koyu yeşil gömlekli, kaşı yara izli avcı): Kazanın içinde, sakin, elinde ağı.
 3. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Kazanın içinde, küçük yuvarlak pencereden ahtapota el sallıyor; belinde bir sürü düğümlü halat.
-4. İNCİ (yeşil elbiseli, el kadar küçük peri): Doruk'un cebinden başını çıkarmış.
+4. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Doruk'un cebinden başını çıkarmış.
 
 Diğer karakterler bu sahnede yok.
 
@@ -495,6 +503,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Denizin dibi. Midyeler ve mercanlarla kaplı dev bir taş kapı. Kapıda yan yana üç yuvarlak oyuk: ikisinde ışıklı delikli taşlar yanıyor, üçüncüsü boş ve karanlık. Kapının ardında şehrin birkaç penceresi yanmış, sönmek üzere. Önde kazan asılı duruyor.
 
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
+
 Sahnede yalnızca iki karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Kazanın içinde, üzgün, başı öne eğik.
 2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Kazanın içinde, Reis'in kocaman elini tutmuş.
@@ -515,6 +525,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
 Sahne: Güneşli güverte, tam bir kargaşa, geniş plan.
+
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca beş karakter var:
 1. MARTI (beyaz martı): Direğin tepesinde, başında beyaz takke, gagasında ışıklı delikli taş; hepsine tepeden bakıyor.
@@ -558,10 +570,12 @@ BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hiza
 
 Sahne: Güverte, birdenbire sessizlik. Yakın plan, öğleden sonra ışığı.
 
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
+
 Sahnede yalnızca üç karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Güvertenin ortasında kıpırdamadan oturuyor, iki eliyle bir bardak suyu dimdik tutuyor, gözlerini yukarı kaldırmış.
 2. MARTI (beyaz martı): Doruk'un kafasına konmuş, başında beyaz takke, gagasını bardağa daldırmış; ışıklı taş suya yeni düşmüş, bardağın içinde parlıyor.
-3. İNCİ (yeşil elbiseli, el kadar küçük peri): Yanda, "kıpırdama" diye fısıldıyor.
+3. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Yanda, "kıpırdama" diye fısıldıyor.
 
 Diğer karakterler bu sahnede yok.
 
@@ -577,7 +591,7 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 Sahne: Denizin dibi, bütün pencereleri yanmış ışıl ışıl Yadakent. Dev taş kapı açılmış. Kapıdan sudan yapılmış, yarı saydam, saçları deniz otu gibi dalgalanan, inci gözlü, iyi yürekli bir kadın çıkmış: SU İYESİ. Önde ters duran bakır kazan.
 
 Sahnede yalnızca iki karakter var:
-1. İNCİ (yeşil elbiseli, el kadar küçük peri): Kazanın küçük penceresinde, su iyesi ona gülümsüyor; yanakları iyice pembe, inanamıyor.
+1. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Kazanın küçük penceresinde, su iyesi ona gülümsüyor; yanakları iyice pembe, inanamıyor.
 2. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): İnci'nin yanında, sevinçle bir ona bir su iyesine bakıyor.
 
 Diğer karakterler bu sahnede yok.
@@ -641,7 +655,7 @@ Sahne: Güverte, akşam ışığı. Yine devrilmiş bir kova, yine dört yana ak
 
 Sahnede yalnızca üç karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Dizlerinin üstüne çökmüş, tüye eğilmiş, yüzüne altın ışık vuruyor.
-2. İNCİ (yeşil elbiseli, el kadar küçük peri): Omzunda, heyecanlı.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda, heyecanlı.
 3. USTA (kasketli, siyah bıyıklı, deri önlüklü): Arkada, başını iki yana sallıyor ama gülüyor.
 
 Diğer karakterler bu sahnede yok.
@@ -659,9 +673,11 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Çocuk kitabı kapağı. Dikey resim, 3:4. Üst üçte birinde başlık için sakin, boş, açık renkli gökyüzü bırak. Arkada Talih Kuşu ve gün batımı, suyun altında belli belirsiz ışıklı kubbeler.
 
+IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
+
 Sahnede yalnızca beş karakter var:
 1. DORUK (sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu): Önde ortada, dolu bir bardak suyu iki eliyle dimdik tutuyor, gözü yukarıdaki martıda; bir ayağı devrilmek üzere olan kovaya değiyor.
-2. İNCİ (yeşil elbiseli, el kadar küçük peri): Omzunda gülüyor.
+2. İNCİ (el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil): Omzunda gülüyor.
 3. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Arkasında, elleri arkasında, tek kaşı kalkık.
 4. MARTI (beyaz martı): Tepede uçuyor, gagasında ışıklı taş, başında takke YOK.
 5. KORKUT (tombul, çizgili gömlekli): Bir fıçıdan başını çıkarmış.

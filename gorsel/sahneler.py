@@ -3,7 +3,7 @@
 import json, os
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KIM = dict(
- DORUK='sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu', İNCİ='yeşil elbiseli, el kadar küçük peri', USTA='kasketli, siyah bıyıklı, deri önlüklü',
+ DORUK='sarı gömlekli, siyah saçlı, çıplak ayaklı uzun oğlan çocuğu', İNCİ='el kadar küçük peri kız; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı; kulakları sivri değil', USTA='kasketli, siyah bıyıklı, deri önlüklü',
  REİS='kızıl sakallı, yeşil kaftanlı kaptan', KAYA='lacivert yelekli, kısa sakallı, ince', AKMAN='koyu yeşil gömlekli, kaşı yara izli avcı',
  KORKUT='tombul, çizgili gömlekli', ALEMDAR='kırmızı alın bağlı, sırım gibi', OCAKÇI='beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı', PAŞA='yeşil papağan', MARTI='beyaz martı',
  HOCA='çok uzun ak sakallı, ufak tefek ihtiyar', HEKİM='bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf')
@@ -19,7 +19,7 @@ TALİH KUŞU: Eski, tombul, sevimli, ahşap bir yelkenli. Tek büyük direk, dir
 Gemiyi yandan ve biraz yukarıdan, güvertesi de görünecek biçimde göster. Düz krem arka plan. Top yok, korsan bayrağı yok, yazı yok. Yatay resim, 16:9.'''),
  ('1. Yine mi Sen?', '1-1', 'Bir varmış, bir yokmuş', 'gemi', 'Açık denizde sabah. Talih Kuşu küçük dalgaların üstünde tek başına ilerliyor. Gökyüzü şeftali rengi, güneş yeni doğuyor. Denizde meraklı balıklar başını çıkarmış. Resmin üst yarısı sakin gökyüzü olsun.', []),
  ('1. Yine mi Sen?', '1-2', 'DANGIRT!', '', 'Sabah ışığı. Önde, yakınımızda, bir kova büyük bir gürültüyle devrilmiş; su dört bir yana sıçrıyor ve güneşte altın gibi parlıyor. Komik, hareketli bir an.', [('DORUK','önde, resmin ortasında, devrilen kovanın yanında dizlerinin üstüne çökmüş, iki tahtanın arasından sızan küçük bir ışığa merakla bakıyor'),('USTA','hemen arkasında ayakta, tokmağını havada tutmuş, kızmakla gülmek arasında kalmış'),('AKMAN','arkada oturmuş ağ örüyor, başını bile kaldırmıyor'),('KAYA','en arkada, küçük görünüyor, dümenin başında gülüyor')]),
- ('1. Yine mi Sen?', '1-3', 'Işıklı taş', '', 'Yakın plan. Güvertede, bir fıçının gölgesinde. Yassı, ortası delik, gri bir taş; içinde ateş böceği gibi altın bir ışık geziniyor ve yüzleri aydınlatıyor.', [('DORUK','taşı iki avucunun içinde tutuyor, gözleri kocaman, hayran'),('İNCİ','omzunda, parmağını dudağına götürmüş, "sakla" diyor')]),
+ ('1. Yine mi Sen?', '1-3', 'Işıklı taş', '', 'Yakın plan. Güvertede, bir fıçının gölgesinde. Ortası delik ince bir taş halkanın altın ışığı yüzleri aydınlatıyor.', [('DORUK','ışıklı taş halkayı açık avucunun içinde tutuyor, gözleri kocaman, hayran'),('İNCİ','omzunda, parmağını dudağına götürmüş, "sakla" diyor')]),
  ('1. Yine mi Sen?', '1-4', 'Bağ bitmedi!', '', 'Güverte ve büyük direk, dikey bir hareket var. Direkten sarkan halat yaylanıyor.', [('ALEMDAR','belinden halata bağlı, havada baş aşağı sallanıyor; yüzü kıpkırmızı ama kararlı, bir yelken bağını düğümlüyor'),('DORUK','aşağıda, ayağı yerdeki halata dolanmış, elindeki bardaktan su havaya kavis çizerek fırlıyor'),('MARTI','tepede uçuyor, gagasında parlayan küçük bir taş var; başında takke YOK')]),
  ('1. Yine mi Sen?', '1-5', 'Tedbir alıyorum!', '', 'Güvertede büyük bir turşu fıçısı. Çevreye turşu suyu ve salatalıklar saçılmış.', [('KORKUT','fıçının içinde, kapağı başının üstünde azıcık aralamış; yalnız korkulu gözleri ve bir turşu salatalık tutan eli görünüyor'),('DORUK','fıçının yanında eğilmiş, elinde yarısı boş bardak, kapağa tıklatıyor')]),
  ('1. Yine mi Sen?', '1-6', 'HAPŞU!', '', 'Ocakçı\'nın dar, sıcak mutfağı: fokurdayan kazan, tavandan sarkan biber ve sarımsak dizileri, raflarda kavanozlar. Mutfağı kırmızı biber tozundan bir bulut kaplamış. Kazandan çıkan buhar tavanda kanatlı bir at biçimini almış.', [('OCAKÇI','gözleri kapalı, bütün gövdesiyle hapşırıyor; gül biçiminde oyulmuş havuç elinden fırlayıp uçuyor'),('DORUK','kırmızı toza bulanmış, o da hapşırıyor'),('İNCİ','buhardan atın yanında, kollarını hayranlıkla açmış')]),
@@ -56,6 +56,8 @@ Gemiyi yandan ve biraz yukarıdan, güvertesi de görünecek biçimde göster. D
 # Güvertede geçen sahneler: gemi resmi yerine güverte resmi (gorsel/referans/guverte.png) yüklenir.
 GUVERTE = {'1-2', '1-3', '1-4', '1-5', '5-2', '5-3', '5-4', '6-1', '7-1', '7-2', '7-3', '7-5', '7-6', '7-7'}
 KAMERA = 'BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.'
+TAS_SAHNE = {'1-3', '1-4', '3-3', '4-3', '6-4', '7-1', '7-3', 'k1'}
+TAS = 'IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk\'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.'
 EK = {'': 'tayfa', 'gemi': 'tayfa + gemi', 'yan': 'tayfa + Hoca-Hekim', None: 'tayfa'}
 def komut(tur, metin, kimler, id):
     if tur is None or kimler == 'HAZIR': return metin
@@ -63,7 +65,7 @@ def komut(tur, metin, kimler, id):
     if tur == 'gemi': bas += ' İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.'
     if tur == 'yan': bas += ' HOCA ve HEKİM\'in olduğu resim için de aynısı geçerli.'
     if id in GUVERTE: bas += ' Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.'
-    p = [bas] + ([KAMERA] if id in GUVERTE else []) + ['Sahne: ' + metin]
+    p = [bas] + ([KAMERA] if id in GUVERTE else []) + ['Sahne: ' + metin] + ([TAS] if id in TAS_SAHNE else [])
     if kimler:
         n = {1:'bir',2:'iki',3:'üç',4:'dört',5:'beş',6:'altı',7:'yedi',8:'sekiz'}[len(kimler)]
         p.append(f'Sahnede yalnızca {n} karakter var:\n' + '\n'.join(f'{i}. {k} ({KIM[k]}): {v[0].upper().replace("I","I") + v[1:] if v[0] != "i" else "İ" + v[1:]}' + ('' if v.endswith('.') else '.') for i, (k, v) in enumerate(kimler, 1)))
