@@ -65,7 +65,7 @@ Yüklenecek: Doruk-İnci
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
-Sahne: Çok yakın plan, yalnızca iki yüz ve bir avuç. Doruk bir fıçının arkasına çömelmiş, omuzlarından yukarısı görünüyor. Arkada fıçı tahtaları ve biraz deniz, bulanık ve sade. Sabah ama fıçının gölgesi loş; taşın altın ışığı iki yüzü de alttan aydınlatıyor. Gizli bir an gibi.
+Sahne: Aydınlık, güneşli bir sabah, geminin güvertesi. Doruk büyük bir fıçının yanında yere bağdaş kurmuş oturuyor, tepeden tırnağa görünüyor ve resmin yaklaşık yarısını dolduruyor. Arkada tahta küpeşte, masmavi deniz ve şeftali rengi sabah göğü. Renkler açık ve sıcak; karanlık, gece ya da mağara havası yok. Taşın altın ışığı avucunu ve yüzünü hafifçe aydınlatıyor.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
