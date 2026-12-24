@@ -17,10 +17,10 @@ SOLDAN SAĞA:
 2. İNCİ: Doruk'un omzunun yanında uçan, el kadar küçük bir peri kız. Yuvarlak yüz, pembe yanaklar, iri kahverengi gözler, kıvırcık koyu saç, küçük saydam kanatlar, deniz yeşili sade elbise.
 3. USTA: Doruk'un babası, 45 yaşlarında, geniş omuzlu, babacan. Kalın siyah bıyık, kasket, kıvrık kollar, deri önlük. Elinde tahta tokmak. Hem kızgın hem gülmek üzere.
 4. REİS: Kaptan. En uzunları, dimdik, sakin. Göğsüne inen kızıl sakal, koyu deniz yeşili uzun kaftan, kiremit kırmızısı kuşak. Elleri arkasında, tek kaşı kalkık.
-5. KAYA: İnce, zeki bakışlı, kısa kır sakallı. Yarım, alaycı bir gülümseme. Soluk lacivert yelek, koltuğunun altında rulo harita.
+5. KAYA: 45 yaşlarında, ince, zeki bakışlı, kısa koyu sakallı, şakakları hafif kır. Yarım, alaycı bir gülümseme. Soluk lacivert yelek, koltuğunun altında rulo harita.
 6. AKMAN: Avcı. Güneşten yanmış yüz, kısık dikkatli gözler, sakalsız. Koyu yeşil kıyafet, omzunda balık ağı. Sessiz ve sakin.
 7. KORKUT: Tombul, kısa boylu, tedirgin. Çizgili gömlek. Yanında turşu fıçısı duruyor, bir eli fıçının kapağında, öbür elinin işaret parmağı havada.
-8. ALEMDAR: Genç, sırım gibi, çevik. Alnında kırmızı bez bağlı. Dişlerinin arasında bir ip, belinde halat.
+8. ALEMDAR: 40 yaşlarında, sırım gibi, çevik, kısa sakallı. Alnında kırmızı bez bağlı. Dişlerinin arasında bir ip, belinde halat.
 9. OCAKÇI: Aşçı. Yuvarlak burun, kıvrık bıyık, beyaz başlık, lekeli önlük. Bir elinde kepçe, öbür elinde gül biçiminde oyulmuş havuç.
 
 En sağda, bir direk parçasının üstünde yaramaz bakışlı bir martı duruyor. Başında küçük beyaz bir takke var.
@@ -40,3 +40,16 @@ Resimde hiçbir yazı olmasın.
 ## 3. Tek kişilik kart (köşeli yerleri değiştir)
 
 Yüklediğim resimdeki [DORUK] karakterini aynen koru: aynı yüz, aynı saç, aynı kıyafet, aynı üslup. Krem arka planda yalnızca onu çiz: solda önden tam boy, ortada yandan tam boy, sağda üç yüz ifadesi: şaşkın, gülen, üzgün. Yazı olmasın.
+
+## Durum (24 Aralık 2026)
+- `gorsel/referans/tayfa-v1.jpg`: Gemini, birinci komutun sonucu. Karakterlerin temeli bu.
+- `gorsel/arsiv-gpt/`: ChatGPT denemeleri. Işık ve hareket için örnek; karakterler için referans değil (kıyafetler ve yüzler sahneden sahneye değişiyor).
+
+## 1b. Toplu resim düzeltmesi
+
+Bu resim çok güzel oldu. Üslup, düzen, renkler ve diğer her şey aynen kalsın. Yalnızca şunları değiştir:
+1. DORUK: Daha uzun boylu, ince ve sırık gibi olsun, başı Usta'nın çenesine gelsin. Tepesindeki tek tutam saç belirgin biçimde dimdik dursun. Gömleği daha bol olsun.
+2. ALEMDAR: Yaşı 40 civarı olsun, kısa koyu sakalı olsun. Zayıf ve çevik kalsın.
+3. KAYA: Usta ile yaşıt görünsün, 45 civarı. Saçı ve sakalı koyu, yalnızca şakakları kır olsun. Alaycı gülümsemesi biraz artsın.
+4. MARTI: Başındaki denizci şapkasını kaldır, yerine küçük, yuvarlak, düz beyaz örgü bir takke koy. Bakışı yaramaz olsun.
+Yazı olmasın.
