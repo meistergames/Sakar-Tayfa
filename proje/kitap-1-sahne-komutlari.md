@@ -86,14 +86,14 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
-Sahne: Güverte ve büyük direk, dikey bir hareket var. Direkten sarkan halat yaylanıyor.
+Sahne: Aydınlık, güneşli bir sabah, mavi deniz, şeftali rengi gök. Kamera biraz geride: hem güverte hem de direğin alt yarısı görünüyor. Yukarıdan sarkan kalın bir halat yaylanıyor. Komik, hareketli bir an, tehlikeli görünmesin.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
 Sahnede yalnızca üç karakter var:
-1. ALEMDAR (kırmızı alın bağlı, sırım gibi): Belinden halata bağlı, havada baş aşağı sallanıyor; yüzü kıpkırmızı ama kararlı, bir yelken bağını düğümlüyor.
-2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Aşağıda, ayağı yerdeki halata dolanmış, elindeki bardaktan su havaya kavis çizerek fırlıyor.
-3. MARTI (beyaz martı): Tepede uçuyor, gagasında parlayan küçük bir taş var; başında takke YOK.
+1. ALEMDAR (kırmızı alın bağlı, sırım gibi): Resmin ortasında, güverteden bir karış yukarıda, beline bağlı halatla havada BAŞ AŞAĞI sallanıyor: ayakları yukarıda, saçları aşağı sarkıyor; yüzü kıpkırmızı ama çok kararlı, iki eliyle bir ip düğümlüyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Solda ayakta, bir ayağı yerdeki halata dolanmış, dengesini kaybetmiş; elindeki bardaktan su havaya kavis çizerek fırlıyor.
+3. MARTI (beyaz martı): Sağ üst köşede uçuyor, gagasında parlayan küçük bir taş var; başı ÇIPLAK, takke ya da şapka yok.
 
 Diğer karakterler bu sahnede yok.
 
