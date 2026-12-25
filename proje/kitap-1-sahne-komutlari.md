@@ -125,12 +125,12 @@ Yüklenecek: tayfa + Doruk-İnci
 ```
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
-Sahne: Ocakçı'nın dar, sıcak mutfağı: fokurdayan kazan, tavandan sarkan biber ve sarımsak dizileri, raflarda kavanozlar. Mutfağı kırmızı biber tozundan bir bulut kaplamış. Kazandan çıkan buhar tavanda kanatlı bir at biçimini almış.
+Sahne: Geminin küçük ahşap mutfağı, içerisi. Ocak ateşi ve fenerle aydınlanan sıcak, altın sarısı, aydınlık bir yer; karanlık değil. Tavandan kuru biber ve sarımsak dizileri sarkıyor, raflarda kavanozlar var. Ortada fokurdayan büyük bir bakır kazan. Raftan bir kavanoz devrilmiş, içinden çıkan kırmızı biber tozu bütün mutfağa bulut gibi yayılıyor, ama yüzler net seçiliyor. Kazandan yükselen beyaz buhar tavana yakın yerde kanatlı bir at biçimini almış: yarı saydam, yalnızca buhardan. Kamera karşıdan, göz hizasında, karakterler belden yukarı görünüyor.
 
 Sahnede yalnızca üç karakter var:
-1. OCAKÇI (beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı): Gözleri kapalı, bütün gövdesiyle hapşırıyor; gül biçiminde oyulmuş havuç elinden fırlayıp uçuyor.
-2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Kırmızı toza bulanmış, o da hapşırıyor.
-3. İNCİ (el kadar küçücük peri kız, tepeden tırnağa bütün boyu Doruk'un yüzü kadar; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Buhardan atın yanında, kollarını hayranlıkla açmış.
+1. OCAKÇI (beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı): Sağda, gözleri sımsıkı kapalı, yanakları şişmiş, bütün gövdesiyle öne doğru hapşırıyor; elinden fırlayan gül biçiminde oyulmuş havuç havada uçuyor.
+2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Solda, devrilen kavanozun yanında; saçı, kaşları ve gömleği kırmızı toz içinde, burnunu kırıştırmış, hapşırmak üzere.
+3. İNCİ (el kadar küçücük peri kız, tepeden tırnağa bütün boyu Doruk'un yüzü kadar; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Yukarıda, buhardan atın hemen yanında uçuyor, tertemiz, kollarını hayranlıkla açmış.
 
 Diğer karakterler bu sahnede yok.
 
