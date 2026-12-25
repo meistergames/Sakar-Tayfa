@@ -29,7 +29,7 @@ Gemiyi yandan ve biraz yukarıdan, güvertesi de görünecek biçimde göster. D
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Gemi resmi gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Açık denizde sabah. Talih Kuşu küçük dalgaların üstünde tek başına ilerliyor. Gökyüzü şeftali rengi, güneş yeni doğuyor. Denizde meraklı balıklar başını çıkarmış. Resmin üst yarısı sakin gökyüzü olsun.
 
@@ -39,10 +39,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-2 DANGIRT!
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -60,10 +60,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-3 Işıklı taş
-Yüklenecek: Doruk-İnci
+Yüklenecek: Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Aydınlık, güneşli bir sabah, geminin güvertesi. Doruk büyük bir fıçının yanında yere bağdaş kurmuş oturuyor, tepeden tırnağa görünüyor ve resmin yaklaşık yarısını dolduruyor. Arkada tahta küpeşte, masmavi deniz ve şeftali rengi sabah göğü. Renkler açık ve sıcak; karanlık, gece ya da mağara havası yok. Taşın altın ışığı avucunu ve yüzünü hafifçe aydınlatıyor.
 
@@ -79,10 +79,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-4 Bağ bitmedi!
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -101,10 +101,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-5 Tedbir alıyorum!
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -120,10 +120,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 1-6 HAPŞU!
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Geminin küçük ahşap mutfağı, içerisi. Ocak ateşi ve fenerle aydınlanan sıcak, altın sarısı, aydınlık bir yer; karanlık değil. Tavandan kuru biber ve sarımsak dizileri sarkıyor, raflarda kavanozlar var. Ortada fokurdayan büyük bir bakır kazan. Raftan bir kavanoz devrilmiş, içinden çıkan kırmızı biber tozu bütün mutfağa bulut gibi yayılıyor, ama yüzler net seçiliyor. Kazandan yükselen beyaz buhar tavana yakın yerde kanatlı bir at biçimini almış: yarı saydam, yalnızca buhardan. Kamera karşıdan, göz hizasında, karakterler belden yukarı görünüyor.
 
@@ -140,10 +140,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 2. Hoca, Hekim ve Boş Bardak
 
 ### 2-1 Hocaya!
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Geminin alt katına inen dar merdiven, fener ışığı, büyük bir telaş.
 
@@ -160,10 +160,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-2 Uçan takke
-Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
+Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hoca'nın kitap dolu, loş kamarası. Üç mum az önce sönmüş, dumanları tütüyor; kapıdan gelen ışık odayı aydınlatıyor. Kırmızı biber bulutu, kuş gibi uçuşan kitap sayfaları, yuvarlanan bakır bir tas.
 
@@ -181,10 +181,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-3 İskeletle tokalaşma
-Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
+Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hekim'in kamarası: beyaza boyanmış tahta duvarlar, yuvarlak bir gemi penceresi, tertemiz. Köşede komik, hiç korkutucu olmayan, güler yüzlü bir öğretim iskeleti ayakta duruyor.
 
@@ -201,10 +201,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-4 Hık!
-Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
+Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Aynı beyaz oda, az sonrası. Kemikler yere dağılmış, masadaki hokka devrilmiş, lacivert mürekkep her yere akmış.
 
@@ -221,10 +221,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 2-5 On testi
-Yüklenecek: Doruk-İnci
+Yüklenecek: Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Geminin karanlık ambarı. Duvar dibinde yan yana birbirinin aynı on toprak testi. Yalnız bir tanesinin karnında küçük bir zeytin dalı resmi var.
 
@@ -242,10 +242,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 3. Zeytin Tadında
 
 ### 3-1 Bu su... zeytin tadında
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi + kamara
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Reis'in zeytinyağında kaydığı resim yalnızca mekân için: oda o resimdeki kamaranın aynısı olsun. O resimdeki duruşları, dökülen yağı ve bakış açısını KOPYALAMA.
 
 Sahne: Reis'in kamarası: duvarlarda hayalî ada haritaları, masa, kırmızı halı, demir kulplu büyük sandık.
 
@@ -269,10 +269,10 @@ BU SAHNE HAZIR. Beğendiğimiz resim: gorsel/kitap-1/3-2-kayan-reis.png
 ```
 
 ### 3-3 İki taş
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi + kamara
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Reis'in zeytinyağında kaydığı resim yalnızca mekân için: oda o resimdeki kamaranın aynısı olsun. O resimdeki duruşları, dökülen yağı ve bakış açısını KOPYALAMA.
 
 Sahne: Reis'in dağınık kamarası, loş. Yerde açık bir sandık ve balık derisine çizilmiş eski bir harita: üstünde ortası delik bir taş ve deniz altında kubbeli bir şehir resmi. Bütün ışık taşlardan geliyor.
 
@@ -291,10 +291,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 3-4 Bizi görüyorlar mı?
-Yüklenecek: Doruk-İnci
+Yüklenecek: Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Gece. Doruk'un küçük kamarası, yuvarlak bir pencere. Dışarıda kapkara deniz; suyun çok derininde sıra sıra yüzlerce minik pencere ışığı yanıyor, batık bir şehir gibi. Sessiz, büyülü.
 
@@ -310,10 +310,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 4. Reis'in Kırk Yıllık Sırrı
 
 ### 4-1 Tepsiye bakma
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Şafak, Reis'in kapısının önü, gökyüzü lacivertten pembeye dönüyor.
 
@@ -342,10 +342,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 4-3 Güney!
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi + kamara
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Reis'in zeytinyağında kaydığı resim yalnızca mekân için: oda o resimdeki kamaranın aynısı olsun. O resimdeki duruşları, dökülen yağı ve bakış açısını KOPYALAMA.
 
 Sahne: Reis'in kamarası, sabah güneşi. Üç çay bardağı havada dönüyor, çaylar savruluyor.
 
@@ -370,7 +370,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Gemi resmi gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Fırtına öncesi. Kurşuni gökyüzü, sis. Ufukta omuz omuza yedi dev kara kaya, her birinin biçimi inatçı bir ihtiyar yüzünü andırıyor. Talih Kuşu onların önünde minicik, onlara doğru gidiyor. Kimse seçilmiyor.
 
@@ -400,10 +400,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-3 Beni dinleyin!
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -419,10 +419,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 5-4 Ama tuttum
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -443,7 +443,7 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 Yüklenecek: tayfa + gemi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. Gemi resmi gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Fırtına bitmiş, deniz cam gibi. Suyun hem üstü hem altı görünüyor: yukarıda Talih Kuşu ve küpeşteden aşağı bakan küçücük insanlar, aşağıda yosun tutmuş kubbeleri, kuleleri ve birkaç solgun ışıklı penceresiyle kocaman uyuyan bir şehir. Görkemli, sessiz.
 
@@ -455,10 +455,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## 6. Kazanla Denizin Dibine
 
 ### 6-1 Koca Kazan
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -475,10 +475,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 6-2 Ahtapotun selamı
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Denizin altı, lacivert su, yukarıdan ışık huzmeleri. Ters çevrilmiş koca bakır kazan halatla aşağı iniyor; içi hava dolu, yandan kesit gibi içi görünüyor. Kazanın üstüne neşeli bir ahtapot yapışmış, kollarıyla selam veriyor. Çevrede şaşkın balıklar.
 
@@ -494,10 +494,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 6-3 Sakalın zeytin kokusu
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Yakın plan, ters çevrilmiş kazanın içi. Alttaki sudan iri, kalın dudaklı, meraklı bir orfoz balığı başını çıkarmış.
 
@@ -512,10 +512,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 6-4 Üç oyuk
-Yüklenecek: tayfa + Doruk-İnci
+Yüklenecek: tayfa + Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Denizin dibi. Midyeler ve mercanlarla kaplı dev bir taş kapı. Kapıda yan yana üç yuvarlak oyuk: ikisinde ışıklı delikli taşlar yanıyor, üçüncüsü boş ve karanlık. Kapının ardında şehrin birkaç penceresi yanmış, sönmek üzere. Önde kazan asılı duruyor.
 
@@ -577,10 +577,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-3 PLOP!
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -599,10 +599,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-4 Su iyesi
-Yüklenecek: Doruk-İnci
+Yüklenecek: Doruk-İnci + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.
 
 Sahne: Denizin dibi, bütün pencereleri yanmış ışıl ışıl Yadakent. Dev taş kapı açılmış. Kapıdan sudan yapılmış, yarı saydam, saçları deniz otu gibi dalgalanan, inci gözlü, iyi yürekli bir kadın çıkmış: SU İYESİ. Önde ters duran bakır kazan.
 
@@ -616,10 +616,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-5 Sen aslında ne diyecektin?
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -641,10 +641,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-6 Havada ayaklar
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -660,10 +660,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ```
 
 ### 7-7 Altın tüy
-Yüklenecek: tayfa + Doruk-İnci + güverte
+Yüklenecek: tayfa + Doruk-İnci + on testi + güverte
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.
 
 BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.
 
@@ -682,10 +682,10 @@ Yatay resim, 16:9. Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.
 ## Kapak
 
 ### k1 Birinci kitabın kapağı
-Yüklenecek: tayfa + Doruk-İnci + gemi
+Yüklenecek: tayfa + Doruk-İnci + gemi + on testi
 
 ```
-Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
+Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun. Gemi resmi gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.
 
 Sahne: Çocuk kitabı kapağı. Dikey resim, 3:4. Üst üçte birinde başlık için sakin, boş, açık renkli gökyüzü bırak. Arkada Talih Kuşu ve gün batımı, suyun altında belli belirsiz ışıklı kubbeler.
 

@@ -60,6 +60,7 @@ IC = {'2-1', '2-2', '2-3', '2-4', '2-5', '3-1', '3-3', '4-1', '4-3'}
 ISIK = 'IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın. YER: Ahşap bir yelkenlinin içindeyiz; duvarlar ve tavan tahta, sıva yok. Pencereden yalnızca deniz ve gök görünür; ağaç, bahçe, kara YOK. Bardakta su varsa berrak ve renksizdir.'
 TAS_SAHNE = {'1-3', '1-4', '3-3', '4-3', '6-4', '7-1', '7-3', 'k1'}
 TAS = 'IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk\'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.'
+KAMARA = {'3-1', '3-3', '4-3'}  # Reis'in odası: kayan Reis resmi mekân için yüklenir
 EK = {'': 'tayfa', 'gemi': 'tayfa + gemi', 'yan': 'tayfa + Hoca-Hekim', None: 'tayfa'}
 def kart(kimler):
     # Doruk ya da İnci varsa büyük kart da yüklenir; yalnız ikisi varsa tayfa resmi gerekmez.
@@ -69,12 +70,16 @@ def yukle(s):
     k = kart(s[5] if len(s) > 5 else None); e = EK[s[3]]
     if k == 'yalniz': e = e.replace('tayfa', 'Doruk-İnci', 1)
     if k == 'ek': e = e.replace('tayfa', 'tayfa + Doruk-İnci', 1)
-    return e + (' + güverte' if s[1] in GUVERTE else '')
+    # Doruk olan her sahnede yaşı ve yüzü için 'On testi' resmi de yüklenir.
+    if len(s) > 5 and isinstance(s[5], list) and 'DORUK' in dict(s[5]): e += ' + on testi'
+    return e + (' + güverte' if s[1] in GUVERTE else '') + (' + kamara' if s[1] in KAMARA else '')
 def komut(tur, metin, kimler, id):
     if tur is None or kimler == 'HAZIR': return metin
     bas = 'Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma.'
     if kart(kimler): bas += ' DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.'
-    if tur == 'gemi': bas += ' İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.'
+    if 'DORUK' in dict(kimler): bas += ' DORUK, on testili resimdeki çocuğun aynısı olsun: aynı yaş, aynı boy, aynı yüz. O resimdeki yeri, testileri ve duruşu KOPYALAMA; saçının rengi aşağıda yazdığı gibi olsun.'
+    if id in KAMARA: bas += ' Reis\'in zeytinyağında kaydığı resim yalnızca mekân için: oda o resimdeki kamaranın aynısı olsun. O resimdeki duruşları, dökülen yağı ve bakış açısını KOPYALAMA.'
+    if tur == 'gemi': bas += ' Gemi resmi gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.'
     if tur == 'yan': bas += ' HOCA ve HEKİM\'in olduğu resim için de aynısı geçerli.'
     if id in GUVERTE: bas += ' Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.'
     p = [bas] + ([KAMERA] if id in GUVERTE else []) + ['Sahne: ' + metin] + ([ISIK] if id in IC else []) + ([TAS] if id in TAS_SAHNE else [])
@@ -85,7 +90,15 @@ def komut(tur, metin, kimler, id):
     else: p.append('Referanstaki karakterleri bu sahneye koyma.')
     p.append(('' if id == 'k1' else 'Yatay resim, 16:9. ') + 'Kenarları suluboya gibi yumuşak bitsin. Yazı olmasın.')
     return '\n\n'.join(p)
-veri = [dict(b=s[0], id=s[1], ad=s[2], ek=yukle(s), hazir=s[1] in HAZIR, p=komut(s[3], s[4], s[5] if len(s) > 5 else [], s[1])) for s in S]
+def kucuk(id):
+    # Biten sahnenin küçük resmi defterde görünür.
+    import glob
+    from PIL import Image
+    y = glob.glob(f'{KOK}/gorsel/kitap-1/{id}-*.png')
+    if id not in HAZIR or not y: return ''
+    im = Image.open(y[0]).convert('RGB'); im.thumbnail((900, 900)); im.save(f'{KOK}/gorsel/sayfa/s{id}.jpg', quality=82)
+    return f's{id}.jpg'
+veri = [dict(r=kucuk(s[1]), b=s[0], id=s[1], ad=s[2], ek=yukle(s), hazir=s[1] in HAZIR, p=komut(s[3], s[4], s[5] if len(s) > 5 else [], s[1])) for s in S]
 md, son = ['# Birinci kitap: sahne komutları', '', 'Bu dosya `gorsel/sahneler.py` ile üretilir. Yeni resimler `gorsel/kitap-1/` klasörüne sahne numarasıyla konur.'], ''
 for v in veri:
     if v['b'] != son: md += ['', '## ' + v['b']]; son = v['b']
