@@ -7,7 +7,7 @@ KIM = dict(
  REİS='kızıl sakallı, yeşil kaftanlı kaptan', KAYA='lacivert yelekli, kısa sakallı, ince', AKMAN='koyu yeşil gömlekli, kaşı yara izli avcı',
  KORKUT='tombul, çizgili gömlekli', ALEMDAR='kırmızı alın bağlı, sırım gibi', OCAKÇI='beyaz başlıklı, bıyıklı, lekeli önlüklü aşçı', PAŞA='yeşil papağan', MARTI='beyaz martı',
  HOCA='çok uzun ak sakallı, ufak tefek ihtiyar', HEKİM='bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf')
-HAZIR = {'h1', 'h2', '1-1', '1-2', '1-3', '1-4', '1-5', '3-2'}  # onaylanan resimlerin numaraları
+HAZIR = {'h1', 'h2', '1-1', '1-2', '1-3', '1-4', '1-5', '1-6', '3-2'}  # onaylanan resimlerin numaraları
 TOZ = 'Saçı ve kaşları kırmızı biber tozuyla kaplı.'
 S = [
  ('Hazırlık', 'h1', 'Yan karakterler', None, '''Bu resim karakter referansımız. Üslubu, çizgisi, renkleri ve düz krem arka planı aynen koru, ama bu karakterleri çizme. Aynı düzende iki YENİ karakter çiz, yan yana, tam boy, önden, aralarında boşluk:
@@ -56,6 +56,8 @@ Gemiyi yandan ve biraz yukarıdan, güvertesi de görünecek biçimde göster. D
 # Güvertede geçen sahneler: gemi resmi yerine güverte resmi (gorsel/referans/guverte.png) yüklenir.
 GUVERTE = {'1-2', '1-4', '1-5', '5-2', '5-3', '5-4', '6-1', '7-1', '7-2', '7-3', '7-5', '7-6', '7-7'}
 KAMERA = 'BAKIŞ AÇISI: Biz de güvertedeyiz, karakterlerin yanında duruyoruz. Göz hizasından, yakından bakıyoruz; karakterler resmin büyük kısmını dolduruyor. Gemiyi dışarıdan ya da tepeden GÖSTERME. Görünen yerler yalnızca şunlar: eski ahşap güverte tahtaları, arkada tahta küpeşte ve deniz, kalın direğin alt kısmı, renkli yamalı krem yelkenin bir ucu, birkaç fıçı ve halat.'
+IC = {'2-1', '2-2', '2-3', '2-4', '2-5', '3-1', '3-3', '4-1', '4-3'}
+ISIK = 'IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.'
 TAS_SAHNE = {'1-3', '1-4', '3-3', '4-3', '6-4', '7-1', '7-3', 'k1'}
 TAS = 'IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk\'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.'
 EK = {'': 'tayfa', 'gemi': 'tayfa + gemi', 'yan': 'tayfa + Hoca-Hekim', None: 'tayfa'}
@@ -75,7 +77,7 @@ def komut(tur, metin, kimler, id):
     if tur == 'gemi': bas += ' İkinci resim gemimiz Talih Kuşu. Geminin biçimini, renklerini ve yamalarını koru, ama resimdeki açıyı kopyalama: sahneye uygun yeni bir açıdan çiz.'
     if tur == 'yan': bas += ' HOCA ve HEKİM\'in olduğu resim için de aynısı geçerli.'
     if id in GUVERTE: bas += ' Güverte resmi yalnızca mekân için: tahta döşeme, küpeşte, direk, dümen ve yelken aynı gemiden olsun. O resimdeki insanları, kovayı, duruşları ve bakış açısını KOPYALAMA; yeni bir an çiziyoruz.'
-    p = [bas] + ([KAMERA] if id in GUVERTE else []) + ['Sahne: ' + metin] + ([TAS] if id in TAS_SAHNE else [])
+    p = [bas] + ([KAMERA] if id in GUVERTE else []) + ['Sahne: ' + metin] + ([ISIK] if id in IC else []) + ([TAS] if id in TAS_SAHNE else [])
     if kimler:
         n = {1:'bir',2:'iki',3:'üç',4:'dört',5:'beş',6:'altı',7:'yedi',8:'sekiz'}[len(kimler)]
         p.append(f'Sahnede yalnızca {n} karakter var:\n' + '\n'.join(f'{i}. {k} ({KIM[k]}): {v[0].upper().replace("I","I") + v[1:] if v[0] != "i" else "İ" + v[1:]}' + ('' if v.endswith('.') else '.') for i, (k, v) in enumerate(kimler, 1)))

@@ -147,6 +147,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Geminin alt katına inen dar merdiven, fener ışığı, büyük bir telaş.
 
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
+
 Sahnede yalnızca üç karakter var:
 1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): İki kolundan tutulmuş, ayakları havada; elindeki dolu bardağı dimdik tutuyor, tek damla dökülmüyor. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 2. KORKUT (tombul, çizgili gömlekli): Bir kolundan çekiyor, başını tavandaki kirişe çarpmak üzere.
@@ -164,6 +166,8 @@ Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Hoca'nın kitap dolu, loş kamarası. Üç mum az önce sönmüş, dumanları tütüyor; kapıdan gelen ışık odayı aydınlatıyor. Kırmızı biber bulutu, kuş gibi uçuşan kitap sayfaları, yuvarlanan bakır bir tas.
+
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
 
 Sahnede yalnızca dört karakter var:
 1. HOCA (çok uzun ak sakallı, ufak tefek ihtiyar): Var gücüyle hapşırıyor; beyaz takkesi başından fırlamış, tavana uçuyor; uzun sakalı savrulmuş, Alemdar'ın bacağına dolanmış.
@@ -184,6 +188,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Hekim'in bembeyaz, tertemiz odası. Köşede komik, hiç korkutucu olmayan, güler yüzlü bir öğretim iskeleti ayakta duruyor.
 
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
+
 Sahnede yalnızca üç karakter var:
 1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Bir elinde dolu bardak, öbür eliyle iskeletin elini kibarca sıkıyor; iskeletin kolu yerinden çıkmış, elinde kalmış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 2. İNCİ (el kadar küçücük peri kız, tepeden tırnağa bütün boyu Doruk'un yüzü kadar; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): Omzunda, elini ağzına götürmüş.
@@ -201,6 +207,8 @@ Yüklenecek: tayfa + Doruk-İnci + Hoca-Hekim
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma. HOCA ve HEKİM'in olduğu resim için de aynısı geçerli.
 
 Sahne: Aynı beyaz oda, az sonrası. Kemikler yere dağılmış, masadaki hokka devrilmiş, lacivert mürekkep her yere akmış.
+
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
 
 Sahnede yalnızca üç karakter var:
 1. HEKİM (bembeyaz kıyafetli, yuvarlak gözlüklü, zayıf): Yerde oturuyor, başında şapka gibi iskelet kafası, beyaz pantolonu mürekkep içinde; bir bardak suyu kafasına dikmiş içiyor.
@@ -220,6 +228,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Geminin karanlık ambarı. Duvar dibinde yan yana birbirinin aynı on toprak testi. Yalnız bir tanesinin karnında küçük bir zeytin dalı resmi var.
 
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
+
 Sahnede yalnızca iki karakter var:
 1. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Cebinden tavana altın bir ışık vuruyor; başını kaldırmış tavana bakıyor, eli ise bakmadan zeytin dallı testiyi kavramış. Saçı ve kaşları kırmızı biber tozuyla kaplı.
 2. İNCİ (el kadar küçücük peri kız, tepeden tırnağa bütün boyu Doruk'un yüzü kadar; yuvarlak yüzlü, pembe yanaklı, kıvırcık KOYU KAHVERENGİ saçlı, kabarık etekli sade deniz yeşili elbiseli, saydam kanatlı): O da tavandaki ışığa bakıyor.
@@ -238,6 +248,8 @@ Yüklenecek: tayfa + Doruk-İnci
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Reis'in kamarası: duvarlarda hayalî ada haritaları, masa, kırmızı halı, demir kulplu büyük sandık.
+
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
 
 Sahnede yalnızca üç karakter var:
 1. REİS (kızıl sakallı, yeşil kaftanlı kaptan): Elinde toprak testi, yanakları iki balon gibi şişmiş, gözleri yavaşça büyümüş, sakalından altın damlalar süzülüyor; yine de dimdik ve ağırbaşlı.
@@ -263,6 +275,8 @@ Yüklenecek: tayfa + Doruk-İnci
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Reis'in dağınık kamarası, loş. Yerde açık bir sandık ve balık derisine çizilmiş eski bir harita: üstünde ortası delik bir taş ve deniz altında kubbeli bir şehir resmi. Bütün ışık taşlardan geliyor.
+
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
@@ -303,6 +317,8 @@ Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyo
 
 Sahne: Şafak, Reis'in kapısının önü, gökyüzü lacivertten pembeye dönüyor.
 
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
+
 Sahnede yalnızca iki karakter var:
 1. USTA (kasketli, siyah bıyıklı, deri önlüklü): İçinde üç cam çay bardağı olan tepsiyi başının üstüne kaldırmış, endişeli.
 2. DORUK (ince uzun oğlan çocuğu; İNCE UZUN yüzlü, belirgin burunlu, ince boyunlu, tepesinde tek tutam dimdik koyu saç, bol sarı gömlekli, çıplak ayaklı): Ellerini arkasında kavuşturmuş, bakmamaya çalışıyor ama gözü tepside.
@@ -332,6 +348,8 @@ Yüklenecek: tayfa + Doruk-İnci
 Yüklediğim karakter resmi referansımız. Her karakterin adı yanında yazıyor. Karakterleri isimlerine göre aynen koru: aynı yüzler, aynı kıyafetler, aynı renkler, aynı suluboya ve mürekkep üslubu. İsim yazılarını sahneye koyma. DORUK ve İNCİ için büyük kartı esas al: yüz biçimleri, burunları, saçları karttakiyle birebir aynı olsun, onları daha şirin ya da daha yuvarlak yüzlü yapma.
 
 Sahne: Reis'in kamarası, sabah güneşi. Üç çay bardağı havada dönüyor, çaylar savruluyor.
+
+IŞIK: Sıcak, yumuşak ve okunaklı. Loş yerlerde bile yüzler, saçlar ve kıyafet renkleri net seçilsin; resim karanlık ya da korkutucu olmasın.
 
 IŞIKLI TAŞ nasıl görünür: Madeni para gibi yuvarlak ve incecik, gri bir taş halka; Doruk'un avucunun yarısı kadar, cebe sığar. Tam ortasında bir yandan öbür yana geçen yuvarlak bir delik var, altın ışık o delikten geliyor. Kalın kaya parçası değil.
 
