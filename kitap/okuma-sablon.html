@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sakar Tayfa: Bir Bardak Su</title>
+<meta name="claude:search" content="Sakar Tayfa çocuk kitabının birinci kitabı, sayfa sayfa kaydırılarak okunur. Resimli masal, uyku öncesi okuma, suluboya gemi, krem ve deniz yeşili.">
+<style>
+@font-face{font-family:Andika;src:url(andika-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Andika;src:url(andika-latin-ext-400-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Baslik;src:url(grandstander-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Baslik;src:url(grandstander-latin-ext-800-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+:root{color-scheme:light;--bg:#f9f3e4;--ink:#3a2415;--sea:#235a5b;--ses:#b23a26;--cizgi:#dccba4}
+:root.gece{color-scheme:dark;--bg:#14201f;--ink:#e9dcc3;--sea:#8cc9c2;--ses:#ee8a6c;--cizgi:#35504e}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink)}
+body{display:flex;flex-direction:column;height:100dvh;font-family:Andika,Verdana,sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-width:48px;min-height:48px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--sea);outline-offset:-3px;border-radius:10px}#kitap:focus-visible{outline:0}
+#kitap{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}#kitap::-webkit-scrollbar{display:none}
+section{flex:0 0 100%;width:100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden auto;display:flex;flex-direction:column;align-items:center}
+section>img{flex:none;object-fit:contain;display:block}.gece section>img{filter:brightness(.86);border-radius:16px}
+.m{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;padding:12px 0}.m,#olc{line-height:1.5}
+.yan{flex-direction:row;justify-content:center;gap:4vw}.yan .m{flex:none;min-height:100%}
+p{margin:0;padding-bottom:.6em}.ses{font:800 1.7em/1.1 Baslik;color:var(--ses);padding:.1em 0 .4em}.ara{height:1.1em}
+h2{font:800 1.4em/1.15 Baslik;color:var(--sea);margin:0;padding-bottom:.6em;text-wrap:balance}
+#olc{position:absolute;visibility:hidden;left:0;top:0;pointer-events:none}
+.kapak,.son{justify-content:center;text-align:center;gap:14px;padding:0 20px}.kapak h1,.son h1{font:800 clamp(44px,13vmin,96px)/1 Baslik;color:var(--sea);margin:0}.kapak p,.son p{font-size:20px;padding:0}.kapak img{width:min(100vw,80vh);margin:0 -20px}@media(max-height:480px){.kapak,.son{gap:6px}.kapak img{width:60vh}}
+.dolu{background:var(--sea);color:var(--bg);border-radius:14px;padding:0 28px;font:800 20px Baslik}
+nav{flex:none;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--cizgi);padding:0 8px env(safe-area-inset-bottom);color:var(--sea)}
+nav button{font:800 30px/1 Baslik}#ic{font:800 17px Baslik;padding:0 18px}
+dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);width:min(92vw,460px);max-height:86dvh;padding:14px 18px 18px;overflow:auto}dialog::backdrop{background:#0009}
+#bol button{display:block;width:100%;text-align:left;font:800 18px/1.25 Baslik;color:var(--sea);padding:10px 0;border-top:1px solid var(--cizgi)}#bol small{display:block;font:14px/1.4 Andika;color:var(--ink);margin-top:4px}
+.ayar{display:flex;gap:8px;margin-bottom:12px}.ayar button{flex:1;border:2px solid var(--cizgi);border-radius:12px;font-size:16px}
+</style></head><body>
+<main id="kitap" tabindex="0" aria-label="Kitap sayfaları"></main><div id="olc" aria-hidden="true"></div>
+<nav><button id="geri" aria-label="Önceki sayfa">‹</button><button id="ic"></button><button id="ileri" aria-label="Sonraki sayfa">›</button></nav>
+<dialog id="menu" aria-label="Bölümler ve ayarlar"><div class="ayar"><button id="kc">Yazı küçülsün</button><button id="by">Yazı büyüsün</button><button id="gc"></button></div><div id="bol"></div><div class="ayar" style="margin:12px 0 0"><button id="kapat">Kapat</button></div></dialog>
+<script>
+const K=/*VERI*/[];const $=i=>document.getElementById(i),kitap=$('kitap'),olc=$('olc'),A='sakar-tayfa-oku';
+let D={b:-1,p:0,z:1,g:false};try{Object.assign(D,JSON.parse(localStorage.getItem(A)))}catch(e){}
+const yaz=()=>{try{localStorage.setItem(A,JSON.stringify(D))}catch(e){}};
+let S=[],no=0;
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+// Bir resimden öbürüne kadar olan metni en az sayfaya, eşit dolulukta böler.
+function bol(h,i,son,ilk,obur){const dene=o=>{const s=[];let a=i,y=0,c=ilk*o;for(let j=i;j<son;j++){if(j>a&&y+h[j]>c){s.push([a,j]);a=j;y=0;c=obur*o}y+=h[j]}s.push([a,son]);return s};
+ const en=dene(1);let r=en;for(let o=.95;o>.3;o-=.05){const s=dene(o);if(s.length>en.length)break;r=s}return r}
+function kur(){const W=kitap.clientWidth,H=kitap.clientHeight;if(!W||!H)return;const yan=W>H*1.15;
+ const f=Math.max(17,Math.min(30,(yan?H*.045:W*.054)))*D.z,TW=Math.min(yan?W*.44:W-44,f*30);
+ kitap.style.fontSize=olc.style.fontSize=f+'px';olc.style.width=TW+'px';S=[];const F=document.createDocumentFragment();
+ const kp=el('section','kapak','<h1>Sakar Tayfa</h1><p>Birinci kitap: Bir Bardak Su</p><img src="kapak.jpg" alt="Yamalı yelkenli Talih Kuşu gün batımında"><button class="dolu">Okumaya başla</button>');kp.querySelector('button').onclick=()=>git(1);F.append(kp);S.push({b:-1,p:0});
+ K.forEach((b,bi)=>{olc.innerHTML='<h2>'+b.ad+'</h2>'+b.p.join('');const h=[...olc.children].map(e=>e.getBoundingClientRect().height),bh=h.shift();
+  const bas=[...new Set([0,...Object.keys(b.r).map(Number)])].sort((x,y)=>x-y);
+  bas.forEach((i,n)=>{const r=b.r[i],son=bas[n+1]??b.p.length;let rw=0,rh=0;
+   if(r){if(yan){rw=W*(r.k?.26:.46);rh=H*.86}else{rh=r.k?H*.24:Math.min(W*.5625,H*.46);rw=r.k?W*.7:W}}
+   const ilk=H-26-(yan?0:rh)-(i?0:bh);
+   bol(h,i,son,ilk,H-26).forEach(([a,z],q)=>{const s=el('section',yan?'yan':'');
+    if(r&&!q){const g=el('img');g.src=r.r;g.alt='';g.loading='lazy';g.style.width=rw+'px';g.style.height=yan?'100%':rh+'px';s.append(g)}
+    let p=b.p.slice(a,z);while(p.length&&p[0].includes('"ara"'))p.shift();while(p.length&&p[p.length-1].includes('"ara"'))p.pop();if(!p.length)return;
+    const m=el('div','m',(a?'':'<h2>'+b.ad+'</h2>')+p.join(''));m.style.width=TW+'px';s.append(m);F.append(s);S.push({b:bi,p:a})})})});
+ olc.textContent='';const sn=el('section','son','<h1>SON</h1><p>Sakar Tayfa yeni maceralarda yine buluşacak.</p><button class="dolu">Baştan oku</button>');sn.querySelector('button').onclick=()=>git(0);F.append(sn);S.push({b:K.length,p:0});
+ kitap.replaceChildren(F);let n=0;S.forEach((s,i)=>{if(s.b<D.b||s.b===D.b&&s.p<=D.p)n=i});git(n,true)}
+function goster(){$('ic').textContent=no?no+' / '+(S.length-1):'Bölümler';$('ic').setAttribute('aria-label','Bölümler ve ayarlar, sayfa '+no);$('geri').style.visibility=no?'':'hidden';$('ileri').style.visibility=no<S.length-1?'':'hidden'}
+function git(n,ani){n=Math.max(0,Math.min(S.length-1,n));no=n;kitap.scrollTo({left:n*kitap.clientWidth,behavior:ani||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});D.b=S[n].b;D.p=S[n].p;yaz();goster()}
+let zm;kitap.addEventListener('scroll',()=>{clearTimeout(zm);zm=setTimeout(()=>{const n=Math.round(kitap.scrollLeft/kitap.clientWidth);if(S[n]&&n!==no){no=n;D.b=S[n].b;D.p=S[n].p;yaz();goster()}},90)},{passive:true});
+$('geri').onclick=()=>git(no-1);$('ileri').onclick=()=>git(no+1);
+addEventListener('keydown',e=>{if($('menu').open)return;if(['ArrowRight','PageDown'].includes(e.key)){e.preventDefault();git(no+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();git(no-1)}});
+const gece=()=>{document.documentElement.classList.toggle('gece',D.g);$('gc').textContent=D.g?'Gündüz rengi':'Gece rengi'};gece();
+$('gc').onclick=()=>{D.g=!D.g;gece();yaz()};const boy=k=>{D.z=Math.max(.8,Math.min(1.5,D.z+k));yaz();kur()};$('kc').onclick=()=>boy(-.1);$('by').onclick=()=>boy(.1);
+K.forEach((b,i)=>{const t=el('button','',b.ad+(b.notu?'<small>'+b.notu+'</small>':''));t.onclick=()=>{$('menu').close();git(S.findIndex(s=>s.b===i),true)};$('bol').append(t)});
+$('ic').onclick=()=>$('menu').showModal();$('kapat').onclick=()=>$('menu').close();$('menu').onclick=e=>{if(e.target===$('menu'))$('menu').close()};
+// Okurken ekran sönmesin (destekleyen telefonlarda).
+let kilit;const uyanik=async()=>{try{if(!kilit||kilit.released)kilit=await navigator.wakeLock.request('screen')}catch(e){}};addEventListener('pointerup',uyanik);
+let bk;new ResizeObserver(()=>{clearTimeout(bk);bk=setTimeout(kur,120)}).observe(kitap);
+Promise.race([Promise.all([document.fonts.load('20px Andika','aş'),document.fonts.load('800 20px Baslik','aş')]),new Promise(r=>setTimeout(r,2500))]).then(kur);
+</script></body></html>

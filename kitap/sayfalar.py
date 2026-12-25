@@ -49,35 +49,36 @@ def paragraf(p):
     c = re.sub(r'[^A-ZÇĞİÖŞÜa-zçğıöşü]', '', p)
     if c and c == c.replace('i', 'İ').upper() and len(p.split()) <= 5: return f'<p class="ses">{s}</p>'
     return f'<p>{s}</p>'
-F = KOK + '/kitap/yazitipi/'; font = ''
-for ad, dosya, w in [('Andika', 'andika', 400), ('Andika', 'andika', 700), ('Baslik', 'grandstander', 800)]:
-    for k, u in [('latin', 'U+0000-00FF,U+2000-206F'), ('latin-ext', 'U+0100-02FF,U+1E00-1EFF')]:
-        font += f"@font-face{{font-family:{ad};font-weight:{w};unicode-range:{u};src:url({uri(open(f'{F}{dosya}-{k}-{w}-normal.woff2','rb').read(),'font/woff2')})}}"
-css = font + '''@page{size:210mm 260mm;margin:0}*{box-sizing:border-box}body{margin:0;background:#f9f3e4;color:#3a2415;font:15pt/1.5 Andika}
-section{position:relative;width:210mm;height:260mm;overflow:hidden;background:#f9f3e4;display:flex;flex-direction:column;break-after:page}
-.buyuk{width:210mm;height:118.1mm;display:block;flex:none}.m{flex:1;min-height:0;padding:3mm 20mm 0;margin-bottom:17mm;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
-.alt .m{order:-1;padding-top:14mm;margin-bottom:0}.alt .buyuk{margin-bottom:14mm}.kucuk .m{padding:18mm 24mm 0}p{margin:0 0 .5em}.ses{font:800 1.75em/1.1 Baslik;color:#b23a26;margin:.15em 0 .4em}
-h1{font:800 46pt/1 Baslik;color:#235a5b;margin:15mm 0 0;text-align:center}h2{font:800 20pt/1.2 Baslik;margin:3mm 0 5mm;text-align:center}.alt-baslik{text-align:center;font-size:13pt;margin:2mm 0 0}
-.kesit{float:right;width:62mm;margin:0 0 4mm 8mm}.kesit.yan{width:74mm}
-.yeni h2{font-size:26pt;color:#235a5b;margin:14mm 0 3mm}.ara{height:1.1em}.no{position:absolute;bottom:7mm;left:0;right:0;text-align:center;font:800 12pt Baslik;color:#235a5b}'''
-g = ''; n = 0
-for dosya, sayfalar in BOLUMLER:
-    bas, m = open(f'{KOK}/{dosya}', encoding='utf-8').read().split('\n', 1)
-    ps = [p.strip() for p in m.split('\n\n') if p.strip() and not p.strip().startswith('>')]
-    while ps[0] == '⁂': ps.pop(0)
-    bs = [next(i for i, p in enumerate(ps) if p.startswith(s[0])) for s in sayfalar] + [len(ps)]
-    assert bs == sorted(bs) and bs[0] == 0, (dosya, bs)
-    for s, a, b in zip(sayfalar, bs, bs[1:]):
-        n += 1; q = ps[a:b]
-        while q[-1] == '⁂': q.pop()
-        m = ''.join(map(paragraf, q)); src = resim(s[2], s[3]); h = f'<h2>{bas[2:]}</h2>'
-        if s[1] == 'kapak': g += f'<section class="ust"><h1>Sakar Tayfa</h1><p class="alt-baslik">Birinci kitap: Bir Bardak Su</p><img class="buyuk" src="{src}"><div class="m">{h}<div>{m}</div></div>'
-        elif s[1] == 'bolum': g += f'<section class="ust yeni">{h}<img class="buyuk" src="{src}"><div class="m"><div>{m}</div></div>'
-        elif s[1] == 'kucuk': g += f'<section class="kucuk"><div class="m"><div><img class="kesit {"yan" if s[3][2]-s[3][0] > s[3][3]-s[3][1] else ""}" src="{src}">{m}</div></div>'
-        else: g += f'<section class="{s[1]}"><img class="buyuk" src="{src}"><div class="m"><div>{m}</div></div>'
-        g += f'<div class="no">{n}</div></section>'
-js = '''()=>[...document.querySelectorAll('.m')].map(m=>{const max=15;let f=max;const d=m.lastElementChild;const c=getComputedStyle(m);const yer=()=>m.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom)-(m.children.length>1?m.children[0].offsetHeight+30:0);
-do{m.style.fontSize=f+'pt';f-=.25}while(d.scrollHeight>yer()&&f>8);return (f+.25)})'''
-with sync_playwright() as p:
-    b = p.chromium.launch(); s = b.new_page(); s.set_content(f'<!doctype html><meta charset=utf-8><style>{css}</style>{g}'); s.evaluate('document.fonts.ready'); s.wait_for_timeout(500)
-    print('punto:', s.evaluate(js)); s.pdf(path=f"{KOK}/{CIKTI}", prefer_css_page_size=True, print_background=True); b.close()
+if __name__ == '__main__':
+    F = KOK + '/kitap/yazitipi/'; font = ''
+    for ad, dosya, w in [('Andika', 'andika', 400), ('Andika', 'andika', 700), ('Baslik', 'grandstander', 800)]:
+        for k, u in [('latin', 'U+0000-00FF,U+2000-206F'), ('latin-ext', 'U+0100-02FF,U+1E00-1EFF')]:
+            font += f"@font-face{{font-family:{ad};font-weight:{w};unicode-range:{u};src:url({uri(open(f'{F}{dosya}-{k}-{w}-normal.woff2','rb').read(),'font/woff2')})}}"
+    css = font + '''@page{size:210mm 260mm;margin:0}*{box-sizing:border-box}body{margin:0;background:#f9f3e4;color:#3a2415;font:15pt/1.5 Andika}
+    section{position:relative;width:210mm;height:260mm;overflow:hidden;background:#f9f3e4;display:flex;flex-direction:column;break-after:page}
+    .buyuk{width:210mm;height:118.1mm;display:block;flex:none}.m{flex:1;min-height:0;padding:3mm 20mm 0;margin-bottom:17mm;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+    .alt .m{order:-1;padding-top:14mm;margin-bottom:0}.alt .buyuk{margin-bottom:14mm}.kucuk .m{padding:18mm 24mm 0}p{margin:0 0 .5em}.ses{font:800 1.75em/1.1 Baslik;color:#b23a26;margin:.15em 0 .4em}
+    h1{font:800 46pt/1 Baslik;color:#235a5b;margin:15mm 0 0;text-align:center}h2{font:800 20pt/1.2 Baslik;margin:3mm 0 5mm;text-align:center}.alt-baslik{text-align:center;font-size:13pt;margin:2mm 0 0}
+    .kesit{float:right;width:62mm;margin:0 0 4mm 8mm}.kesit.yan{width:74mm}
+    .yeni h2{font-size:26pt;color:#235a5b;margin:14mm 0 3mm}.ara{height:1.1em}.no{position:absolute;bottom:7mm;left:0;right:0;text-align:center;font:800 12pt Baslik;color:#235a5b}'''
+    g = ''; n = 0
+    for dosya, sayfalar in BOLUMLER:
+        bas, m = open(f'{KOK}/{dosya}', encoding='utf-8').read().split('\n', 1)
+        ps = [p.strip() for p in m.split('\n\n') if p.strip() and not p.strip().startswith('>')]
+        while ps[0] == '⁂': ps.pop(0)
+        bs = [next(i for i, p in enumerate(ps) if p.startswith(s[0])) for s in sayfalar] + [len(ps)]
+        assert bs == sorted(bs) and bs[0] == 0, (dosya, bs)
+        for s, a, b in zip(sayfalar, bs, bs[1:]):
+            n += 1; q = ps[a:b]
+            while q[-1] == '⁂': q.pop()
+            m = ''.join(map(paragraf, q)); src = resim(s[2], s[3]); h = f'<h2>{bas[2:]}</h2>'
+            if s[1] == 'kapak': g += f'<section class="ust"><h1>Sakar Tayfa</h1><p class="alt-baslik">Birinci kitap: Bir Bardak Su</p><img class="buyuk" src="{src}"><div class="m">{h}<div>{m}</div></div>'
+            elif s[1] == 'bolum': g += f'<section class="ust yeni">{h}<img class="buyuk" src="{src}"><div class="m"><div>{m}</div></div>'
+            elif s[1] == 'kucuk': g += f'<section class="kucuk"><div class="m"><div><img class="kesit {"yan" if s[3][2]-s[3][0] > s[3][3]-s[3][1] else ""}" src="{src}">{m}</div></div>'
+            else: g += f'<section class="{s[1]}"><img class="buyuk" src="{src}"><div class="m"><div>{m}</div></div>'
+            g += f'<div class="no">{n}</div></section>'
+    js = '''()=>[...document.querySelectorAll('.m')].map(m=>{const max=15;let f=max;const d=m.lastElementChild;const c=getComputedStyle(m);const yer=()=>m.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom)-(m.children.length>1?m.children[0].offsetHeight+30:0);
+    do{m.style.fontSize=f+'pt';f-=.25}while(d.scrollHeight>yer()&&f>8);return (f+.25)})'''
+    with sync_playwright() as p:
+        b = p.chromium.launch(); s = b.new_page(); s.set_content(f'<!doctype html><meta charset=utf-8><style>{css}</style>{g}'); s.evaluate('document.fonts.ready'); s.wait_for_timeout(500)
+        print('punto:', s.evaluate(js)); s.pdf(path=f"{KOK}/{CIKTI}", prefer_css_page_size=True, print_background=True); b.close()
