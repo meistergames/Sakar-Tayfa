@@ -31,6 +31,17 @@ BOLUMLER = [('metin/kitap-1/bolum-01.md', [
  ('Etrafına bakındı', 'ust', R + '2-4-hik.png', None),
  ('Doruk koridorda', 'kucuk', R + '2-5-on-testi.png', (468, 232, 640, 440)),
  ('Ambar karanlıktı', 'alt', R + '2-5-on-testi.png', None),
+]), ('metin/kitap-1/bolum-03.md', [
+ ('Hangisini aldığını', 'kucuk', R + '2-5-on-testi.png', (115, 490, 500, 756)),
+ ('Doruk, Reis\'in', 'kucuk', R + '3-2-kayan-reis.png', (1000, 110, 1180, 425)),
+ ('Durdu.', 'ust', R + '3-1-zeytin-tadinda.png', None),
+ ('"Evlat," dedi', 'kucuk', R + '3-1-zeytin-tadinda.png', (425, 90, 615, 280)),
+ ('Ve kaydı.', 'ust', R + '3-2-kayan-reis.png', None),
+ ('Doruk ona yardım', 'kucuk', R + '3-3-iki-tas.png', (95, 380, 335, 620)),
+ ('Reis yanına geldi', 'ust', R + '3-3-iki-tas.png', None),
+ ('Doruk biraz durdu', 'kucuk', R + '3-3-iki-tas.png', (500, 545, 780, 715)),
+ ('Doruk köşkten', 'kucuk', T, (1060, 250, 1232, 520)),
+ ('O gece Doruk', 'ust', R + '3-4-bizi-goruyorlar-mi.png', None),
 ])]
 def uri(b, tur): return f'data:{tur};base64,' + base64.b64encode(b).decode()
 ZEMIN = (249, 243, 228)
@@ -74,7 +85,7 @@ if __name__ == '__main__':
             m = ''.join(map(paragraf, q)); src = resim(s[2], s[3]); h = f'<h2>{bas[2:]}</h2>'
             if s[1] == 'kapak': g += f'<section class="ust"><h1>Sakar Tayfa</h1><p class="alt-baslik">Birinci kitap: Bir Bardak Su</p><img class="buyuk" src="{src}"><div class="m">{h}<div>{m}</div></div>'
             elif s[1] == 'bolum': g += f'<section class="ust yeni">{h}<img class="buyuk" src="{src}"><div class="m"><div>{m}</div></div>'
-            elif s[1] == 'kucuk': g += f'<section class="kucuk"><div class="m"><div><img class="kesit {"yan" if s[3][2]-s[3][0] > s[3][3]-s[3][1] else ""}" src="{src}">{m}</div></div>'
+            elif s[1] == 'kucuk': g += f'<section class="kucuk{"" if a else " yeni"}">{"" if a else h}<div class="m"><div><img class="kesit {"yan" if s[3][2]-s[3][0] > s[3][3]-s[3][1] else ""}" src="{src}">{m}</div></div>'
             else: g += f'<section class="{s[1]}"><img class="buyuk" src="{src}"><div class="m"><div>{m}</div></div>'
             g += f'<div class="no">{n}</div></section>'
     js = '''()=>[...document.querySelectorAll('.m')].map(m=>{const max=15;let f=max;const d=m.lastElementChild;const c=getComputedStyle(m);const yer=()=>m.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom)-(m.children.length>1?m.children[0].offsetHeight+30:0);

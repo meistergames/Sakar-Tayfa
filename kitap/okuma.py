@@ -4,8 +4,7 @@ import base64, glob, json, os, shutil
 from sayfalar import KOK, R, BOLUMLER, resim, paragraf
 C = KOK + '/kitap/okuma/'; T = KOK + '/gorsel/referans/tayfa-v2.png'
 # Resimleri henüz bitmeyen bölümler: (paragraf başlangıcı, düzen, resim, kesit)
-EK = {3: [('Hangisini aldığını', 'kucuk', R + '2-5-on-testi.png', (115, 490, 500, 756)), ('Ve kaydı.', 'ust', R + '3-2-kayan-reis.png', None)],
-      4: [('Gün daha', 'kucuk', T, (372, 146, 534, 396))],
+EK = {4: [('Gün daha', 'kucuk', T, (372, 146, 534, 396))],
       5: [('Üç gün boyunca', 'kucuk', KOK + '/gorsel/referans/talih-kusu.png', None)],
       6: [('Şehir oradaydı', 'kucuk', T, (1060, 250, 1232, 520))],
       7: [('O martıyı', 'kucuk', R + '1-4-bag-bitmedi.png', (1040, 50, 1300, 270))]}
