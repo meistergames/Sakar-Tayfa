@@ -51,6 +51,18 @@ BOLUMLER = [('metin/kitap-1/bolum-01.md', [
  ('Doruk bir şey', 'kucuk', R + '4-3-guney.png', (1000, 235, 1170, 375)),
  ('"Güney!" diye', 'ust', R + '4-3-guney.png', None),
  ('Reis parmağını', 'kucuk', R + '1-4-bag-bitmedi.png', (1040, 50, 1300, 270)),
+]), ('metin/kitap-1/bolum-05.md', [
+ ('Üç gün boyunca', 'bolum', R + '5-1-yedi-kara-kaya.png', None),
+ ('Sonra fırtına geldi', 'kucuk', R + '5-2-kacak-kazanlar.png', (100, 480, 415, 700)),
+ ('Hoca güverteye', 'ust', R + '5-2-kacak-kazanlar.png', None),
+ ('Yukarıda bir yelken', 'kucuk', R + '5-4-ama-tuttum.png', (560, 35, 740, 235)),
+ ('Herkes sisin', 'kucuk', R + '5-3-beni-dinleyin.png', (120, 325, 440, 560)),
+ ('"BENİ DİNLEYİN!"', 'ust', R + '5-3-beni-dinleyin.png', None),
+ ('Sonra büyük dalga', 'kucuk', R + '5-2-kacak-kazanlar.png', (150, 175, 440, 335)),
+ ('Korkut kendini', 'ust', R + '5-4-ama-tuttum.png', None),
+ ('Dördü birden', 'kucuk', R + '5-4-ama-tuttum.png', (450, 405, 610, 585)),
+ # 5-5 gelince bu sayfa 'ust' olacak
+ ('Altıncı kardeş', 'kucuk', R + '3-4-bizi-goruyorlar-mi.png', (730, 100, 1040, 510)),
 ])]
 def uri(b, tur): return f'data:{tur};base64,' + base64.b64encode(b).decode()
 ZEMIN = (249, 243, 228)

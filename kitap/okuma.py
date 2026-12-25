@@ -4,8 +4,7 @@ import base64, glob, json, os, shutil
 from sayfalar import KOK, R, BOLUMLER, resim, paragraf
 C = KOK + '/kitap/okuma/'; T = KOK + '/gorsel/referans/tayfa-v2.png'
 # Resimleri henüz bitmeyen bölümler: (paragraf başlangıcı, düzen, resim, kesit)
-EK = {5: [('Üç gün boyunca', 'kucuk', KOK + '/gorsel/referans/talih-kusu.png', None)],
-      6: [('Şehir oradaydı', 'kucuk', T, (1060, 250, 1232, 520))],
+EK = {6: [('Şehir oradaydı', 'kucuk', T, (1060, 250, 1232, 520))],
       7: [('O martıyı', 'kucuk', R + '1-4-bag-bitmedi.png', (1040, 50, 1300, 270))]}
 for x in glob.glob(C + '*.jpg'): os.remove(x)
 def kaydet(ad, yol, kesit):
