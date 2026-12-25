@@ -42,6 +42,15 @@ BOLUMLER = [('metin/kitap-1/bolum-01.md', [
  ('Doruk biraz durdu', 'kucuk', R + '3-3-iki-tas.png', (500, 545, 780, 715)),
  ('Doruk köşkten', 'kucuk', T, (1060, 250, 1232, 520)),
  ('O gece Doruk', 'ust', R + '3-4-bizi-goruyorlar-mi.png', None),
+]), ('metin/kitap-1/bolum-04.md', [
+ ('Gün daha', 'bolum', R + '4-1-tepsiye-bakma.png', None),
+ ('İçeride Reis', 'kucuk', R + '4-3-guney.png', (75, 255, 265, 585)),
+ ('Reis balık derisi', 'kucuk', R + '3-3-iki-tas.png', (500, 545, 780, 715)),
+ ('Bu denizin dibinde', 'ust', R + '4-2-yadakent-masali.png', None),
+ ('Usta öne eğildi', 'kucuk', R + '4-1-tepsiye-bakma.png', (400, 130, 560, 320)),
+ ('Doruk bir şey', 'kucuk', R + '4-3-guney.png', (1000, 235, 1170, 375)),
+ ('"Güney!" diye', 'ust', R + '4-3-guney.png', None),
+ ('Reis parmağını', 'kucuk', R + '1-4-bag-bitmedi.png', (1040, 50, 1300, 270)),
 ])]
 def uri(b, tur): return f'data:{tur};base64,' + base64.b64encode(b).decode()
 ZEMIN = (249, 243, 228)
