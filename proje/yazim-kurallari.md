@@ -57,3 +57,16 @@ Her bölüm yüksek sesle okunarak kontrol edilir:
 ## Uzunluk
 
 Bir bölüm, tek bir uyku öncesi okumasıdır. Okuması yaklaşık **10–12 dakika** sürer, bu da kabaca **1.300–1.800 kelime** demektir. Daha uzun bir bölüm iki akşama bölünür.
+
+## Üslup düzeltmesi, 3. sürüm (26 Aralık 2026, denemede)
+
+Mehmet: Dil yapay ve yavan geliyor, istediği anlatıcıdan yalnızca küçük izler var, onun örnek verdiği kırk ve yedi tabirleri çok sık dönüyor. Hikâye, çizimler ve oğlunun ilgisi iyi.
+
+Tespit (1. kitap, 2. sürüm): "kırk" 28, "yedi" 16 kez geçiyor. Cümle başına ortalama dört kelime düşüyor. Açılıştan sonra anlatıcı susuyor, geriye hareket listesi kalıyor.
+
+Deneme bölümü: `metin/kitap-1-uslup-denemesi/bolum-01.md`. Mehmet onaylarsa bu kurallar bütün bölümlere uygulanır:
+- Mehmet'in "kırk yolda kırk kitap" sözü bir kalıp değil, bir yöntem örneğidir: karakteri uydurma ve çok somut bir geçmişle tanıtmak. Aynı sözü tekrarlamak yerine her karaktere kendi tuhaf hikâyesi yazılır.
+- Hoca'nın kırk sözü kitapta bir kez geçer. "Kırk" bunun dışında yalnız yelkenin yamaları ve Reis'in kırk yılı, "yedi" yalnız Yedi Kardeş için kullanılır.
+- Portreler ve zincirleme kazalar akan cümlelerle anlatılır. Kısa cümle, şakanın patladığı yere saklanır.
+- Anlatıcı bölüm boyunca duyulur: takılır, dedikodu aktarır, ciddi yüzle saçma şey söyler. Şakayı açıklamaz.
+- Olaylar ve sahneler değişmez, çünkü resimler onlara göre çizildi.
