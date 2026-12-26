@@ -31,3 +31,16 @@ Dayanağı gerçek bir inanış: Başkurtlara göre Tulpar'ın kanatlarını kim
 - Rüzgârın durması, Yadakent'in uyanmasının komik sonucudur.
 - Altın tüy birinci kitabın son sahnesinden gelir. Tulpar'ı ilk İnci anlatmıştı.
 - Tayfa artık Doruk'u dinliyor. Bu sefer sorun, onu **fazla** dinlemeleri.
+
+## Eski dünyalar `[öneri, 26 Aralık 2026, Mehmet'in onayını bekliyor]`
+Kitapta en çok üç dilim, bölüm başına en çok bir. Her biri 120-150 kelime (yaklaşık bir dakika) ve 1-2 resim. Bölüm toplamı 700 kelimeyi geçmez.
+
+| Bölüm | Kim | Hikâye | Maceraya bağı |
+|---|---|---|---|
+| 2. Dört Eksik | Hoca | Tuz almaya çıkıp yıllar sonra dönmesi | Doruk'un "Sadece bakıp geleceğim" sözüne ayna tutar |
+| 4. Tek Göz | Korkut | Mehmet anlatacak | Korktuğu hâlde Doruk'u kurtarmaya gelmesini açar |
+| 5. Mağaradaki Sır | Hekim | Fazla iyi hekim, deniz tutan balina, amber | Karanlıkta Tulpar'ı muayene etmeden hemen önce |
+
+Reis'in Tulpar anısı 6. bölümde zaten var, kısa ve sessiz kalır.
+
+**Dizide:** Dilimler anlatıcı sesiyle, 2-3 durağan resim üzerinde hafif kamera hareketiyle verilir. Yeni canlandırma gerekmez.

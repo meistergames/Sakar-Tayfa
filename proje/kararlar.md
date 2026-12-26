@@ -26,6 +26,12 @@
 - Taşlar 3. bölümden sonra Doruk'ta kalır. Kalas geçen bahar gelmiştir, taş kırk yıldır gemide değildir.
 - `[öneri]` Geminin adı metinde Talih Kuşu. İnci'yi Doruk'tan başka yalnızca su iyesi görür.
 
+## Üç kitaplık plan (Mehmet, 26 Aralık 2026)
+- **Birinci kitap bitti, metnine dokunulmaz.** `metin/kitap-1-uslup-denemesi/` kitaba girmez, yalnız üslup örneğidir.
+- **İkinci kitap:** Maceranın yanında karakterlerin eski dünyalarına gidip gelinir, bunlar maceraya bağlanır. Macera uzatılmaz, birkaç dilim yeter.
+- **Üçüncü kitap (yapılırsa):** Aynı dil bu kez maceraya yoğunlaşır, birbirini komik biçimde kovalayan olaylar silsilesi olur. Seri büyük olasılıkla üç kitapta biter.
+- **Sınır:** Bir akşamlık okuma 4-5 dakika kalır. Geçmiş sahneler dizide de az emekle yapılabilmelidir.
+
 ## Çelişkiler (çözülmeli)
 1. **Kaya ve Akman:** Arşivdeki dosyada Kaya güçlü ve merhametli, Akman ise bilge. Mehmet'in tarifinde Kaya planlayıcı, Akman ise avcı. **Mehmet'in tarifi geçerlidir.** Arşiv bu konuda yok sayılır.
 
