@@ -158,6 +158,20 @@ Usta gitmeden önce Doruk'un omzuna elini koydu.
 
 Usta içini çekti. Bu cümleyi tanımaya başlamıştı.
 
+Hoca ise çok eskiden tanıyordu.
+
+On iki yaşındayken annesi ocağa çorba koymuş, "Koş, komşu köyden bir avuç tuz al gel," demişti. Çocuk koştu. Yolda, katırı inat etmiş bir kitapçıya yardım etti, kitapçı da ona bir kitap verdi. Okuya okuya sonuna geldi ki son sayfa yok! Meğer katır yemiş. O sayfayı bulmak için başka bir köye gitti. Orada bir kitap daha vardı, onun da ilk sayfası yoktu. Onun için bir kasabaya, oradan bir şehre, oradan bir dağ başına gitti.
+
+Bir akşam aklına tuz geldi.
+
+Aldı, koşa koşa eve döndü, kapıyı çaldı. Sakalı dizlerine iniyordu. Annesi onu baştan aşağı süzdü.
+
+"Nerede kaldın?" dedi. "Çorba soğudu."
+
+"Oyalanma evladım!" diye seslendi Hoca, Doruk'un arkasından. "Ben de tuza gitmiştim!"
+
+Kimse bir şey anlamadı.
+
 ⁂
 
 Doruk ormanın kenarında kocaman bir çam buldu. Çamın gövdesinden kalın, altın sarısı bir damla süzülüyordu.
@@ -235,6 +249,14 @@ Usta ağzını açtı. Kapadı. Doruk'a baktı.
 Usta başka bir şey sormadı.
 
 Ocakçı akşam çorbasını tek kepçeyle içirdi. Kepçe Doruk'tan başlıyor, sırayla sona kadar gidiyordu. Doruk'a dolu varıyor, Kaya'ya boş varıyordu.
+
+"Bunun tuzu yok," dedi Kaya, kepçenin dibini yalayınca.
+
+"Tuz bitti," dedi Ocakçı.
+
+Hoca derin bir iç çekti.
+
+"Kuşağımda bir kese var," dedi. "Elim yapışık, siz alıverin. Bir çorbaya yetişemedi, bari buna yetişsin."
 
 "Bizi nasıl ayıracaksınız?" diye sordu Hoca.
 
@@ -546,6 +568,28 @@ KÜT!
 
 Tepecik ona bir sepet armut uzattı. Yan yana oturup yediler.
 
+"Madem bu kadar korkuyorsun," dedi Tepecik, "niye geldin?"
+
+Korkut'un çiğnemesi durdu.
+
+Korkut eskiden hiç korkmazdı. Sahiden korkmazdı, o yüzden anlatmazdı da. O zamanlar geminin aşçısı Turşucu Dede'ydi. Uzun yolda sebzesiz kalan denizcinin dişi sallanır diye her yemeğe turşu koyardı. Gemide kimsenin dişi sallanmazdı, ama aşure de turşuluydu.
+
+Korkut bir gece aşuresini gizlice denize dökmek istedi. Yarısı güverteye döküldü. Turşucu Dede geldi, bastı, kaydı ve küpeşteden aşağı gitti.
+
+Korkut atlayacaktı. Ama su kapkaraydı ve Korkut ömründe ilk defa durup düşündü. Üç nefes kadar. Dördüncüde bir fıçı kapıp dedenin arkasından fırlattı. Sabah denizde ne dede vardı, ne fıçı.
+
+"Fıçı da yoksa içine binmiştir," dedi Reis. Başka da kimse bir şey demedi.
+
+O gün bugündür Korkut bulduğu fıçıya girer. Herkes saklanıyor sanır. Biraz saklanıyordur da. Ama biraz da bakıyordur: İnsan bir fıçının içinde ne kadar durabilir? Üşür mü? Canı sıkılır mı?
+
+Korkut armudunu yuttu, Doruk'a döndü.
+
+"Geç kaldım mı?" diye sordu.
+
+"Yok," dedi Doruk. "Tam vaktinde geldin."
+
+Korkut bir armut daha aldı. Bu seferki daha tatlıydı.
+
 "Sen de mi karanlıktan korkarsın?" diye sordu Tepecik bir süre sonra.
 
 "Ben korkmam," dedi Korkut. Sonra etrafına baktı, sesini alçalttı. "Ama evet."
@@ -626,7 +670,17 @@ Doruk yere baktı.
 
 ⁂
 
-"Hasta varsa hekim de vardır!" dedi Hekim. Bir kuşak aldı ve gözlerini sımsıkı bağladı. "Bilim karanlıkta da ilerler!"
+"Hasta varsa hekim de vardır!" dedi Hekim. Sesi titriyordu.
+
+Çünkü Hekim'in derdi, fazla iyi bir hekim olmasıydı. Gençliğinde bir kasabaya yerleşmiş, bir yılda herkesi iyileştirmiş, ikinci yıl hastasızlıktan aç kalmıştı. Çaresiz, saat kulesini muayene etti, "Bunun kalbi yavaş atıyor," deyip saate şurup verdi. Saat o gün bugündür on üçü vuruyor. Kasabalı da Hekim'i kapının önüne koydu.
+
+Hekim deniz kıyısına indi. Kıyıda yemyeşil suratlı bir balina yatıyordu. Balinayı deniz tutmuştu. Hekim ona üç fıçı nane içirdi. Balina iyileşti, önüne gri, fena kokan bir topak bırakıp gitti.
+
+"İnsan bir teşekkür eder!" dedi Hekim ve topağa bir tekme attı.
+
+Oysa o topağın adı amberdi. Balinadan çıkar, en güzel kokular ondan yapılır, bir avucu bir ev alır. Topağı bir çoban buldu. Çobanın şimdi üç konağı var. Hekim'in ise hâlâ bir teşekkür alacağı.
+
+Bir kuşak aldı ve gözlerini sımsıkı bağladı. "Bilim karanlıkta da ilerler!"
 
 İlk adımda duvara ilerledi.
 
@@ -684,7 +738,7 @@ Bir süre hiç ses çıkarmadı.
 
 Böylece sardılar. İnci gördü, Doruk söyledi, Hekim yaptı. İğneyi Tepecik tuttu. İpliği Doruk geçirdi. Gözü kapalı geçirdi, bir seferde.
 
-Son düğüm atılınca karanlıkta sıcak bir soluk dolaştı. Tulpar başını uzattı. Önce Hekim'in boynunu kokladı. Sonra Usta'nın saçını. Sonra Hoca'nın başındaki çorabı yedi.
+Son düğüm atılınca karanlıkta sıcak bir soluk dolaştı. Tulpar başını uzattı. Önce Hekim'in boynunu kokladı, yanağına ılık bir burun dayadı. Hekim uzun süre kıpırdamadı. Alacağını almıştı. Sonra Usta'nın saçını. Sonra Hoca'nın başındaki çorabı yedi.
 
 "Çorabım!" dedi Hoca.
 

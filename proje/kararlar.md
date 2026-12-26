@@ -32,6 +32,12 @@
 - **Üçüncü kitap (yapılırsa):** Aynı dil bu kez maceraya yoğunlaşır, birbirini komik biçimde kovalayan olaylar silsilesi olur. Seri büyük olasılıkla üç kitapta biter.
 - **Sınır:** Bir akşamlık okuma 4-5 dakika kalır. Geçmiş sahneler dizide de az emekle yapılabilmelidir.
 
+## Korkut'un geçmişi (26 Aralık 2026)
+- Dayanak: 1. kitap 5. bölümdeki "Korkut bir kere geç kalmıştı" ve Mehmet'in eski tarifi (onun yüzünden bir denizci denize düşüp kayboldu, Ocakçı onun yerine alındı). Mehmet: Buradan hareketle kendimiz yazalım.
+- Kaybolan, eski aşçı **Turşucu Dede**. Öldüğü söylenmez, fıçı da bulunmamıştır.
+- `[öneri]` 3. kitap: Tulpar'ın sırtındaki kişi Turşucu Dede olabilir. Mehmet'in kararı bekleniyor.
+- Gerçek bilgi: Turşu lahana uzun yolda iskorbütü önlemek için taşınırdı. Amber ispermeçet balinasından gelir. Gerisi uydurma.
+
 ## Çelişkiler (çözülmeli)
 1. **Kaya ve Akman:** Arşivdeki dosyada Kaya güçlü ve merhametli, Akman ise bilge. Mehmet'in tarifinde Kaya planlayıcı, Akman ise avcı. **Mehmet'in tarifi geçerlidir.** Arşiv bu konuda yok sayılır.
 

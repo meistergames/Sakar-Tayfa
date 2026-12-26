@@ -20,6 +20,20 @@ Usta gitmeden önce Doruk'un omzuna elini koydu.
 
 Usta içini çekti. Bu cümleyi tanımaya başlamıştı.
 
+Hoca ise çok eskiden tanıyordu.
+
+On iki yaşındayken annesi ocağa çorba koymuş, "Koş, komşu köyden bir avuç tuz al gel," demişti. Çocuk koştu. Yolda, katırı inat etmiş bir kitapçıya yardım etti, kitapçı da ona bir kitap verdi. Okuya okuya sonuna geldi ki son sayfa yok! Meğer katır yemiş. O sayfayı bulmak için başka bir köye gitti. Orada bir kitap daha vardı, onun da ilk sayfası yoktu. Onun için bir kasabaya, oradan bir şehre, oradan bir dağ başına gitti.
+
+Bir akşam aklına tuz geldi.
+
+Aldı, koşa koşa eve döndü, kapıyı çaldı. Sakalı dizlerine iniyordu. Annesi onu baştan aşağı süzdü.
+
+"Nerede kaldın?" dedi. "Çorba soğudu."
+
+"Oyalanma evladım!" diye seslendi Hoca, Doruk'un arkasından. "Ben de tuza gitmiştim!"
+
+Kimse bir şey anlamadı.
+
 ⁂
 
 Doruk ormanın kenarında kocaman bir çam buldu. Çamın gövdesinden kalın, altın sarısı bir damla süzülüyordu.
@@ -97,6 +111,14 @@ Usta ağzını açtı. Kapadı. Doruk'a baktı.
 Usta başka bir şey sormadı.
 
 Ocakçı akşam çorbasını tek kepçeyle içirdi. Kepçe Doruk'tan başlıyor, sırayla sona kadar gidiyordu. Doruk'a dolu varıyor, Kaya'ya boş varıyordu.
+
+"Bunun tuzu yok," dedi Kaya, kepçenin dibini yalayınca.
+
+"Tuz bitti," dedi Ocakçı.
+
+Hoca derin bir iç çekti.
+
+"Kuşağımda bir kese var," dedi. "Elim yapışık, siz alıverin. Bir çorbaya yetişemedi, bari buna yetişsin."
 
 "Bizi nasıl ayıracaksınız?" diye sordu Hoca.
 

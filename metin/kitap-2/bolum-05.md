@@ -52,7 +52,17 @@ Doruk yere baktı.
 
 ⁂
 
-"Hasta varsa hekim de vardır!" dedi Hekim. Bir kuşak aldı ve gözlerini sımsıkı bağladı. "Bilim karanlıkta da ilerler!"
+"Hasta varsa hekim de vardır!" dedi Hekim. Sesi titriyordu.
+
+Çünkü Hekim'in derdi, fazla iyi bir hekim olmasıydı. Gençliğinde bir kasabaya yerleşmiş, bir yılda herkesi iyileştirmiş, ikinci yıl hastasızlıktan aç kalmıştı. Çaresiz, saat kulesini muayene etti, "Bunun kalbi yavaş atıyor," deyip saate şurup verdi. Saat o gün bugündür on üçü vuruyor. Kasabalı da Hekim'i kapının önüne koydu.
+
+Hekim deniz kıyısına indi. Kıyıda yemyeşil suratlı bir balina yatıyordu. Balinayı deniz tutmuştu. Hekim ona üç fıçı nane içirdi. Balina iyileşti, önüne gri, fena kokan bir topak bırakıp gitti.
+
+"İnsan bir teşekkür eder!" dedi Hekim ve topağa bir tekme attı.
+
+Oysa o topağın adı amberdi. Balinadan çıkar, en güzel kokular ondan yapılır, bir avucu bir ev alır. Topağı bir çoban buldu. Çobanın şimdi üç konağı var. Hekim'in ise hâlâ bir teşekkür alacağı.
+
+Bir kuşak aldı ve gözlerini sımsıkı bağladı. "Bilim karanlıkta da ilerler!"
 
 İlk adımda duvara ilerledi.
 
@@ -110,7 +120,7 @@ Bir süre hiç ses çıkarmadı.
 
 Böylece sardılar. İnci gördü, Doruk söyledi, Hekim yaptı. İğneyi Tepecik tuttu. İpliği Doruk geçirdi. Gözü kapalı geçirdi, bir seferde.
 
-Son düğüm atılınca karanlıkta sıcak bir soluk dolaştı. Tulpar başını uzattı. Önce Hekim'in boynunu kokladı. Sonra Usta'nın saçını. Sonra Hoca'nın başındaki çorabı yedi.
+Son düğüm atılınca karanlıkta sıcak bir soluk dolaştı. Tulpar başını uzattı. Önce Hekim'in boynunu kokladı, yanağına ılık bir burun dayadı. Hekim uzun süre kıpırdamadı. Alacağını almıştı. Sonra Usta'nın saçını. Sonra Hoca'nın başındaki çorabı yedi.
 
 "Çorabım!" dedi Hoca.
 

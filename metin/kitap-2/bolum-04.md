@@ -128,6 +128,28 @@ KÜT!
 
 Tepecik ona bir sepet armut uzattı. Yan yana oturup yediler.
 
+"Madem bu kadar korkuyorsun," dedi Tepecik, "niye geldin?"
+
+Korkut'un çiğnemesi durdu.
+
+Korkut eskiden hiç korkmazdı. Sahiden korkmazdı, o yüzden anlatmazdı da. O zamanlar geminin aşçısı Turşucu Dede'ydi. Uzun yolda sebzesiz kalan denizcinin dişi sallanır diye her yemeğe turşu koyardı. Gemide kimsenin dişi sallanmazdı, ama aşure de turşuluydu.
+
+Korkut bir gece aşuresini gizlice denize dökmek istedi. Yarısı güverteye döküldü. Turşucu Dede geldi, bastı, kaydı ve küpeşteden aşağı gitti.
+
+Korkut atlayacaktı. Ama su kapkaraydı ve Korkut ömründe ilk defa durup düşündü. Üç nefes kadar. Dördüncüde bir fıçı kapıp dedenin arkasından fırlattı. Sabah denizde ne dede vardı, ne fıçı.
+
+"Fıçı da yoksa içine binmiştir," dedi Reis. Başka da kimse bir şey demedi.
+
+O gün bugündür Korkut bulduğu fıçıya girer. Herkes saklanıyor sanır. Biraz saklanıyordur da. Ama biraz da bakıyordur: İnsan bir fıçının içinde ne kadar durabilir? Üşür mü? Canı sıkılır mı?
+
+Korkut armudunu yuttu, Doruk'a döndü.
+
+"Geç kaldım mı?" diye sordu.
+
+"Yok," dedi Doruk. "Tam vaktinde geldin."
+
+Korkut bir armut daha aldı. Bu seferki daha tatlıydı.
+
 "Sen de mi karanlıktan korkarsın?" diye sordu Tepecik bir süre sonra.
 
 "Ben korkmam," dedi Korkut. Sonra etrafına baktı, sesini alçalttı. "Ama evet."
