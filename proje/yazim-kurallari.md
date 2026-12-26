@@ -70,3 +70,12 @@ Deneme bölümü: `metin/kitap-1-uslup-denemesi/bolum-01.md`. Mehmet onaylarsa b
 - Portreler ve zincirleme kazalar akan cümlelerle anlatılır. Kısa cümle, şakanın patladığı yere saklanır.
 - Anlatıcı bölüm boyunca duyulur: takılır, dedikodu aktarır, ciddi yüzle saçma şey söyler. Şakayı açıklamaz.
 - Olaylar ve sahneler değişmez, çünkü resimler onlara göre çizildi.
+
+### Mehmet'in Anar tarifi (26 Aralık 2026): asıl aranan şey kurgu
+Mehmet, Anar'ın neredeyse bütün kitaplarını okudu. Sevdiği şey: Anlatı ortasında sıfırdan bir karakter açılır, başına peş peşe saçma işler gelir, iki üç paragrafta bambaşka birine dönüşür ve sonunda ana hikâyede bir rol alır. Birbiriyle ilgisiz tuhaf bilgiler birbirine bağlanır, herkesin ezbere bildiği dünya başka bir yerden kurulur.
+
+- **Sapma:** Her bölümde en çok iki hayat hikâyesi. Her adım bir öncekinin mantıklı ama saçma sonucu olur.
+- **Dönüş:** Hikâyeden kalan bir eşya, huy ya da söz aynı bölümde veya ileride işe yarar. İşe yaramayan sapma silinir. (Hoca'nın tuzu Doruk'un suyuna ayna tutar, sahneden emekli iskelet selam verirken devrilir.)
+- **Tuhaf ama gerçek bilgi:** Bölüm başına en çok bir tane ve doğrulanmış (amber gerçekten balinadan gelir). Uydurma ile gerçek notlarda ayrılır.
+- Hayat hikâyesinden hemen sonra kaza gelir ki çocuk kopmasın.
+- Anar'ın kendi olayları ve karakterleri alınmaz, yalnız yöntem kullanılır.
