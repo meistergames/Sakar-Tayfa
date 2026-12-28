@@ -19,30 +19,33 @@ section>img{flex:none;object-fit:contain;display:block}.gece section>img{filter:
 p{margin:0;padding-bottom:.6em}.ses{font:800 1.7em/1.1 Baslik;color:var(--ses);padding:.1em 0 .4em}.ara{height:1.1em}
 h2{font:800 1.4em/1.15 Baslik;color:var(--sea);margin:0;padding-bottom:.6em;text-wrap:balance}
 #olc{position:absolute;visibility:hidden;left:0;top:0;pointer-events:none}
-.kapak,.son{justify-content:center;text-align:center;gap:14px;padding:0 20px}.kapak h1,.son h1{font:800 clamp(44px,13vmin,96px)/1 Baslik;color:var(--sea);margin:0}.kapak p,.son p{font-size:20px;padding:0}.kapak img{width:min(100vw,80vh);margin:0 -20px}@media(max-height:480px){.kapak,.son{gap:6px}.kapak img{width:60vh}}
+.son{justify-content:center;text-align:center;gap:18px;padding:0 24px}.son h1,.ev h1{font:800 clamp(36px,11vmin,72px)/1 Baslik;color:var(--sea);margin:0}.son p,.ev p{font-size:20px;padding:0}
+.ev{gap:14px;padding:18px 16px 14px;font-size:18px}.ev header{text-align:center}.ev h1{margin-bottom:6px}.ev>.dolu{flex:none;min-height:54px}
+.liste{width:100%;max-width:1000px;margin:auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 20px}.liste button{display:flex;align-items:center;gap:14px;text-align:left;min-height:58px;padding:5px 8px;border-radius:14px;font:800 18px/1.2 Baslik;color:var(--sea)}.liste img{width:80px;height:48px;object-fit:cover;border-radius:10px;flex:none}.gece .liste img{filter:brightness(.86)}.simdi{box-shadow:inset 0 0 0 2px var(--sea)}
 .dolu{background:var(--sea);color:var(--bg);border-radius:14px;padding:0 28px;font:800 20px Baslik}
 nav{flex:none;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--cizgi);padding:0 8px env(safe-area-inset-bottom);color:var(--sea)}
-nav button{font:800 30px/1 Baslik}#ic{font:800 17px Baslik;padding:0 18px}
+nav button{font:800 30px/1 Baslik}#ic,#ayarlar{font:800 17px Baslik;padding:0 18px}#ic small{display:block;font:14px/1.2 Andika}#ayarlar{position:absolute;left:50%;transform:translateX(-50%)}[hidden]{display:none!important}
 dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);width:min(92vw,460px);max-height:86dvh;padding:14px 18px 18px;overflow:auto}dialog::backdrop{background:#0009}
-#bol button{display:block;width:100%;text-align:left;font:800 18px/1.25 Baslik;color:var(--sea);padding:10px 0;border-top:1px solid var(--cizgi)}#bol small{display:block;font:14px/1.4 Andika;color:var(--ink);margin-top:4px}
-.ayar{display:flex;gap:8px;margin-bottom:12px}.ayar button{flex:1;border:2px solid var(--cizgi);border-radius:12px;font-size:16px}
+#bol{font-size:15px;line-height:1.4}.ayar{display:flex;gap:8px;margin-bottom:12px}.ayar button{flex:1;border:2px solid var(--cizgi);border-radius:12px;font-size:16px}
 </style></head><body>
 <main id="kitap" tabindex="0" aria-label="Kitap sayfaları"></main><div id="olc" aria-hidden="true"></div>
-<nav><button id="geri" aria-label="Önceki sayfa">‹</button><button id="ic"></button><button id="ileri" aria-label="Sonraki sayfa">›</button></nav>
-<dialog id="menu" aria-label="Bölümler ve ayarlar"><div class="ayar"><button id="kc">Yazı küçülsün</button><button id="by">Yazı büyüsün</button><button id="gc"></button></div><div id="bol"></div><div class="ayar" style="margin:12px 0 0"><button id="kapat">Kapat</button></div></dialog>
+<nav><button id="geri" aria-label="Önceki sayfa">‹</button><button id="ic"></button><button id="ayarlar">Ayarlar ve notlar</button><button id="ileri" aria-label="Sonraki sayfa">›</button></nav>
+<dialog id="menu" aria-label="Yazı ve renk"><div class="ayar"><button id="kc">Yazı küçülsün</button><button id="by">Yazı büyüsün</button><button id="gc"></button></div><div id="bol"></div><div class="ayar" style="margin:12px 0 0"><button id="kapat">Kapat</button></div></dialog>
 <script>
 const K=/*VERI*/[];const $=i=>document.getElementById(i),kitap=$('kitap'),olc=$('olc'),A='sakar-tayfa-oku';
 let D={b:-1,p:0,z:1,g:false};try{Object.assign(D,JSON.parse(localStorage.getItem(A)))}catch(e){}
 const yaz=()=>{try{localStorage.setItem(A,JSON.stringify(D))}catch(e){}};
-let S=[],no=0;
+let S=[],no=0,Y={b:-1,p:0},evD='';
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 // Bir resimden öbürüne kadar olan metni en az sayfaya, eşit dolulukta böler.
 function bol(h,i,son,ilk,obur){const dene=o=>{const s=[];let a=i,y=0,c=ilk*o;for(let j=i;j<son;j++){if(j>a&&y+h[j]>c){s.push([a,j]);a=j;y=0;c=obur*o}y+=h[j]}s.push([a,son]);return s};
  const en=dene(1);let r=en;for(let o=.95;o>.3;o-=.05){const s=dene(o);if(s.length>en.length)break;r=s}return r}
-function kur(){const W=kitap.clientWidth,H=kitap.clientHeight;if(!W||!H)return;const yan=W>H*1.15;
+function kur(){const W=kitap.clientWidth,H=kitap.clientHeight;if(!W||!H)return;evD=D.b+'/'+D.p;const yan=W>H*1.15;
  const f=Math.max(17,Math.min(30,(yan?H*.045:W*.054)))*D.z,TW=Math.min(yan?W*.44:W-44,f*30);
  kitap.style.fontSize=olc.style.fontSize=f+'px';olc.style.width=TW+'px';S=[];const F=document.createDocumentFragment();
- const kp=el('section','kapak','<h1>Sakar Tayfa</h1><p>Birinci kitap: Bir Bardak Su</p><img src="kapak.jpg" alt="Yamalı yelkenli Talih Kuşu gün batımında"><button class="dolu">Okumaya başla</button>');kp.querySelector('button').onclick=()=>git(1);F.append(kp);S.push({b:-1,p:0});
+ const kp=el('section','ev','<header><h1>Sakar Tayfa</h1><p>Bu akşam hangi bölüm?</p></header>'),ls=el('div','liste');
+ if(D.b>0||D.b===0&&D.p>0){const v=el('button','dolu',D.p?'Kaldığın yerden devam et':'Sıradaki bölümü oku');v.onclick=()=>git(bul(D.b,D.p),true);kp.append(v)}
+ K.forEach((b,i)=>{const t=el('button',D.b===i?'simdi':'','<img alt="" src="'+(i?(Object.values(b.r).find(r=>!r.k)||Object.values(b.r)[0]).r:'kapak.jpg')+'"><span>'+b.ad+'</span>');t.onclick=()=>git(bul(i,0),true);ls.append(t)});kp.append(ls);F.append(kp);S.push({b:-1,p:0});
  K.forEach((b,bi)=>{olc.innerHTML='<h2>'+b.ad+'</h2>'+b.p.join('');const h=[...olc.children].map(e=>e.getBoundingClientRect().height),bh=h.shift();
   const bas=[...new Set([0,...Object.keys(b.r).map(Number)])].sort((x,y)=>x-y);
   bas.forEach((i,n)=>{const r=b.r[i],son=bas[n+1]??b.p.length;let rw=0,rh=0;
@@ -51,18 +54,21 @@ function kur(){const W=kitap.clientWidth,H=kitap.clientHeight;if(!W||!H)return;c
    bol(h,i,son,ilk,H-26).forEach(([a,z],q)=>{const s=el('section',yan?'yan':'');
     if(r&&!q){const g=el('img');g.src=r.r;g.alt='';g.loading='lazy';g.style.width=rw+'px';g.style.height=yan?'100%':rh+'px';s.append(g)}
     let p=b.p.slice(a,z);while(p.length&&p[0].includes('"ara"'))p.shift();while(p.length&&p[p.length-1].includes('"ara"'))p.pop();if(!p.length)return;
-    const m=el('div','m',(a?'':'<h2>'+b.ad+'</h2>')+p.join(''));m.style.width=TW+'px';s.append(m);F.append(s);S.push({b:bi,p:a})})})});
- olc.textContent='';const sn=el('section','son','<h1>SON</h1><p>Sakar Tayfa yeni maceralarda yine buluşacak.</p><button class="dolu">Baştan oku</button>');sn.querySelector('button').onclick=()=>git(0);F.append(sn);S.push({b:K.length,p:0});
- kitap.replaceChildren(F);let n=0;S.forEach((s,i)=>{if(s.b<D.b||s.b===D.b&&s.p<=D.p)n=i});git(n,true)}
-function goster(){$('ic').textContent=no?no+' / '+(S.length-1):'Bölümler';$('ic').setAttribute('aria-label','Bölümler ve ayarlar, sayfa '+no);$('geri').style.visibility=no?'':'hidden';$('ileri').style.visibility=no<S.length-1?'':'hidden'}
-function git(n,ani){n=Math.max(0,Math.min(S.length-1,n));no=n;kitap.scrollTo({left:n*kitap.clientWidth,behavior:ani||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});D.b=S[n].b;D.p=S[n].p;yaz();goster()}
-let zm;kitap.addEventListener('scroll',()=>{clearTimeout(zm);zm=setTimeout(()=>{const n=Math.round(kitap.scrollLeft/kitap.clientWidth);if(S[n]&&n!==no){no=n;D.b=S[n].b;D.p=S[n].p;yaz();goster()}},90)},{passive:true});
+    const m=el('div','m',(a?'':'<h2>'+b.ad+'</h2>')+p.join(''));m.style.width=TW+'px';s.append(m);F.append(s);S.push({b:bi,p:a})})});
+  if(bi<K.length-1){const s=el('section','son','<h1>İyi geceler!</h1><p>Bu bölüm bitti.<br>Sırada: '+K[bi+1].ad+'</p><button class="dolu">Bölümlere dön</button>');s.querySelector('button').onclick=()=>git(0,true);F.append(s);S.push({b:bi,p:1e6,s:1})}});
+ olc.textContent='';const sn=el('section','son','<h1>SON</h1><p>Sakar Tayfa yeni maceralarda yine buluşacak.</p><button class="dolu">Bölümlere dön</button>');sn.querySelector('button').onclick=()=>git(0);F.append(sn);S.push({b:K.length,p:0});
+ kitap.replaceChildren(F);git(bul(Y.b,Y.p),true)}
+const bul=(b,p)=>{let n=0;S.forEach((s,i)=>{if(s.b<b||s.b===b&&s.p<=p)n=i});return n};
+// Y: şu an açık sayfa. D: bir sonraki açılışta önerilecek yer. Açılış ekranı ve SON, D'yi bozmaz.
+function not(n){no=n;const s=S[n];Y={b:s.b,p:s.p};if(s.s){D.b=s.b+1;D.p=0}else if(s.b>=K.length){D.b=-1;D.p=0}else if(s.b>=0){D.b=s.b;D.p=s.p}yaz();goster();if(!n&&evD!==D.b+'/'+D.p){evD=D.b+'/'+D.p;kur()}}
+function goster(){const s=S[no],l=S.filter(x=>x.b===s.b&&!x.s);$('ic').innerHTML='Bölümler'+(s.b>=0&&s.b<K.length&&!s.s?'<small>'+(l.indexOf(s)+1)+' / '+l.length+'</small>':'');$('ic').style.visibility=no?'':'hidden';$('ayarlar').hidden=!!no;$('geri').style.visibility=no?'':'hidden';$('ileri').style.visibility=no&&no<S.length-1?'':'hidden'}
+function git(n,ani){n=Math.max(0,Math.min(S.length-1,n));kitap.scrollTo({left:n*kitap.clientWidth,behavior:ani||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});not(n)}
+let zm;kitap.addEventListener('scroll',()=>{clearTimeout(zm);zm=setTimeout(()=>{const n=Math.round(kitap.scrollLeft/kitap.clientWidth);if(S[n]&&n!==no)not(n)},90)},{passive:true});
 $('geri').onclick=()=>git(no-1);$('ileri').onclick=()=>git(no+1);
 addEventListener('keydown',e=>{if($('menu').open)return;if(['ArrowRight','PageDown'].includes(e.key)){e.preventDefault();git(no+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();git(no-1)}});
 const gece=()=>{document.documentElement.classList.toggle('gece',D.g);$('gc').textContent=D.g?'Gündüz rengi':'Gece rengi'};gece();
 $('gc').onclick=()=>{D.g=!D.g;gece();yaz()};const boy=k=>{D.z=Math.max(.8,Math.min(1.5,D.z+k));yaz();kur()};$('kc').onclick=()=>boy(-.1);$('by').onclick=()=>boy(.1);
-K.forEach((b,i)=>{const t=el('button','',b.ad+(b.notu?'<small>'+b.notu+'</small>':''));t.onclick=()=>{$('menu').close();git(S.findIndex(s=>s.b===i),true)};$('bol').append(t)});
-$('ic').onclick=()=>$('menu').showModal();$('kapat').onclick=()=>$('menu').close();$('menu').onclick=e=>{if(e.target===$('menu'))$('menu').close()};
+K.forEach(b=>{if(b.notu)$('bol').append(el('p','','<b>'+b.ad+'</b><br>'+b.notu))});$('ic').onclick=()=>git(0,true);$('ayarlar').onclick=()=>$('menu').showModal();$('kapat').onclick=()=>$('menu').close();$('menu').onclick=e=>{if(e.target===$('menu'))$('menu').close()};
 // Okurken ekran sönmesin (destekleyen telefonlarda).
 let kilit;const uyanik=async()=>{try{if(!kilit||kilit.released)kilit=await navigator.wakeLock.request('screen')}catch(e){}};addEventListener('pointerup',uyanik);
 let bk;new ResizeObserver(()=>{clearTimeout(bk);bk=setTimeout(kur,120)}).observe(kitap);
